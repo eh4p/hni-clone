@@ -207,20 +207,6 @@ export function ServiceOnboardingPrograms() {
                   </div>
                 </Carousel>
               </div>
-              <Carousel
-                className="site-carousel owl-carousel has-ccols has-ccols-spacing ccols-xl-1 ccols-lg-1 ccols-md-1 ccols-sm-1 ccols-1 numbered-dots custom-step-items design-c4fed88"
-                options={{
-                  margin: 10,
-                  autoplayTimeout: 5000,
-                  items: 1,
-                  xl: 1,
-                  lg: 1,
-                  md: 1,
-                  sm: 1,
-                  xs: 1,
-                  dots: true,
-                }}
-              ></Carousel>
             </Column>
             <Column className="col-md-6">
               <div className="section-row layout-row inner-row row tw:mb-[20px]! tw:pt-[40px]! tw:pr-[20px]! tw:pb-[20px]! tw:pl-[20px]! tw:bg-[#ffffff]! tw:rounded-[25px]! section-row-has-fill">
