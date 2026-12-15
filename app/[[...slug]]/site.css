@@ -1,0 +1,172 @@
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw) source("../");
+
+.video-banner {
+  width: calc(100vw - var(--site-scroll-w, 0px));
+  height: min(round(up, 42.857vw, 1px), 600px);
+  font:
+    500 min(2.5vw, 35px) / 1.4 var(--font-poppins),
+    sans-serif;
+}
+
+.video-caption {
+  --start: 1490ms;
+  --angle: 90deg;
+  inset: 29.25% 0 auto;
+  letter-spacing: min(0.285714vw, 4px);
+}
+
+.video-caption > div:nth-child(2) {
+  --start: 2840ms;
+  --angle: -90deg;
+  margin-top: min(0.5357vw, 7.5px);
+  letter-spacing: min(0.142857vw, 2px);
+  font-size: min(3.42857vw, 48px);
+  line-height: 1.125;
+}
+
+.video-caption a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: min(2.143vw, 30px);
+  padding-inline: 1.46em;
+  height: 2.16667em;
+  border: clamp(1px, 0.143vw, 2px) solid white;
+  border-radius: 30px;
+  color: white;
+  font-size: min(1.71429vw, 24px);
+  line-height: 1;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0.04167em;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.video-caption a:is(:hover, :focus-visible) {
+  background: white;
+  color: black;
+  text-decoration: none;
+}
+
+.video-caption i {
+  -webkit-text-stroke: 0.08em currentColor;
+  width: 0;
+  opacity: 0;
+  transition: width 0.2s, margin 0.2s, opacity 0.2s;
+}
+
+.video-caption a:is(:hover, :focus-visible) i {
+  width: 0.8em;
+  margin-left: 0.7em;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .video-caption span {
+    display: inline-block;
+    animation: caption-in 1.75s cubic-bezier(0.83, 0, 0.17, 1) backwards;
+  }
+  .video-caption > a {
+    animation: button-in 1s 8.38s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  @keyframes caption-in {
+    from {
+      opacity: 0;
+      transform: perspective(600px) rotateX(var(--angle));
+    }
+  }
+  @keyframes button-in {
+    from {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(0.8);
+    }
+  }
+}
+
+[data-appear-animation].appeared {
+  opacity: 1;
+  animation-fill-mode: both;
+}
+[data-full-width]:not(.site_stretch_css) {
+  width: calc(100vw - var(--site-scroll-w, 0px));
+  margin-left: calc(50% - 50vw + var(--site-scroll-w, 0px) / 2);
+}
+#header .mega-menu > li.wide > .popup {
+  display: block;
+}
+#header .mega-menu > li:is(:hover, :focus-within) > .popup {
+  top: 100%;
+  visibility: visible;
+  opacity: 1;
+}
+#header .search-toggle.opened + .searchform {
+  display: block;
+}
+#side-nav-panel .open > ul.sub-menu,
+.toggle.active > .toggle-content,
+.sidebar-menu li.open > .popup {
+  display: block;
+}
+.site-modal-trigger {
+  cursor: pointer;
+}
+#header .wide .site-wide-sub-menu > li {
+  width: 25%;
+}
+#header .wide.col-6 .site-wide-sub-menu > li {
+  width: 33.333333%;
+}
+#header .site-wide-sub-menu > li:empty {
+  display: none;
+}
+.IconServ .company-stats .owl-item {
+  padding: 0;
+}
+.company-stats .counterBox:hover .stats-number {
+  transform: none;
+}
+.company-stats .owl-stage-outer,
+.service-cards .owl-stage-outer {
+  padding-block: 12px;
+  margin-block: -12px;
+}
+.IconServ.service-cards .owl-item {
+  padding-inline: 11px;
+}
+.service-cards.owl-carousel .owl-nav {
+  top: calc(50% + 19px);
+}
+.service-cards .owl-nav button:disabled {
+  opacity: 0.5 !important;
+  cursor: default;
+}
+.company-stats .owl-stage-outer {
+  padding-inline: 14px;
+}
+.service-cards .hni-card .site-sicon-img.site-u-circle {
+  background: var(--site-tertiary-color);
+}
+.service-cards .owl-stage-outer {
+  overflow: clip;
+  overflow-clip-margin: 16px;
+}
+@media (max-width: 575px) {
+  .video-banner {
+    height: round(up, 42.916667vw, 1px);
+  }
+  .video-caption > div:first-child {
+    font-size: round(nearest, 2.5vw, 1px);
+  }
+  .video-caption > div:nth-child(2) {
+    font-size: round(nearest, 3.42857vw, 1px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-appear-animation],
+  .logo-scrol .owl-stage {
+    animation: none !important;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,1332 @@
+{
+  "/trainingprograms/performance-management/": {
+    "title": "Performance Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/performance-management-course-560x560.webp",
+      "alt": "Emirati manager and employee reviewing performance goals on a tablet",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/powerful-negotations/": {
+    "title": "Powerful Negotations",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/powerful-negotiations-course-560x560.webp",
+      "alt": "Emirati negotiator in discussion with a business counterpart across a meeting table",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/managing-difficult-conversations/": {
+    "title": "Managing Difficult Conversations",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/managing-difficult-conversations-course-560x560.webp",
+      "alt": "Emirati manager in a calm, respectful conversation with an employee",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/design-thinking/": {
+    "title": "Design Thinking",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/design-thinking-course-560x560.webp",
+      "alt": "Emirati woman presenting a paper prototype to colleagues in a design thinking workshop",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-writing/": {
+    "title": "Business Writing",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/business-writing-course-560x560.webp",
+      "alt": "Emirati woman professional in a black abaya drafting a business email on a laptop",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-process-reengineering/": {
+    "title": "Business Process Re-engineering",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/business-process-re-engineering-course-560x560.webp",
+      "alt": "Emirati process lead redrawing a process flow on a glass wall with colleagues",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-acumen/": {
+    "title": "Business Acumen",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/business-acumen-course-560x560.webp",
+      "alt": "Emirati executive and colleague analysing financial dashboards on a large screen",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/be-the-coach/": {
+    "title": "Be The Coach",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/be-the-coach-course-560x560.webp",
+      "alt": "Emirati manager practising a coaching conversation with a colleague",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/critical-and-analytical-thinking/": {
+    "title": "Critical And Analytical Thinking",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/critical-and-analytical-thinking-course-560x560.webp",
+      "alt": "Emirati analyst mapping evidence on a glass board with a colleague",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/impressive-presenter/": {
+    "title": "Impressive Presenter",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/impressive-presenter-course-560x560.webp",
+      "alt": "Emirati woman presenting confidently on stage in a conference room",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/collaboration-and-teamwork/": {
+    "title": "Collaboration and Teamwork",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/collaboration-and-teamwork-course-560x560.webp",
+      "alt": "Emirati colleagues and a teammate assembling a puzzle model together",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-etiquette/": {
+    "title": "Business Etiquette",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/business-etiquette-course-560x560.webp",
+      "alt": "Emirati host in a white kandura offering Arabic coffee to a multinational guest in a UAE office",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/career-development-and-succession-planning/": {
+    "title": "Career Development and Succession Planning",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/career-development-succession-planning-course-560x560.webp",
+      "alt": "Senior Emirati mentor and young professional looking at a career path on a glass wall",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/the-professional-planning/": {
+    "title": "The Professional Planning",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/the-professional-planning-course-560x560.webp",
+      "alt": "Emirati professional in a white kandura planning his quarter in a leather planner and on a tablet",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/the-goal-scorer/": {
+    "title": "The Goal Scorer",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/the-goal-scorer-course-560x560.webp",
+      "alt": "Emirati woman in a black abaya celebrating a goal milestone with her women teammates",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/train-the-trainer/": {
+    "title": "Train The Trainer",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/train-the-trainer-course-560x560.webp",
+      "alt": "Emirati trainer delivering a practice session at a flip chart while peers give feedback",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/instructional-design-content-development/": {
+    "title": "Instructional Design & Content Development",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/instructional-design-content-development-course-560x560.webp",
+      "alt": "Emirati instructional designer sketching a course storyboard on a tablet",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/creativity-and-innovation/": {
+    "title": "Creativity and Innovation",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/creativity-and-innovation-course-560x560.webp",
+      "alt": "Emirati man and woman in a glass-walled studio sketching new ideas with colorful notes",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/leadership-skills/": {
+    "title": "Leadership Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/leadership-skills-course-560x560.webp",
+      "alt": "Emirati leader guiding his team at the head of a meeting table",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/report-writing/": {
+    "title": "Report Writing",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/report-writing-course-560x560.webp",
+      "alt": "Emirati analyst in a white kandura writing a structured business report on a laptop",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/leadership-development/": {
+    "title": "Leadership Development",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/Leadership-Development-4-560x560.png",
+      "alt": "Leadership Development",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/emerging-leaders-program/": {
+    "title": "Emerging Leaders Program",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/Emerging-Leaders-Program-2-560x560.png",
+      "alt": "Emerging Leaders Program",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/first-time-managers/": {
+    "title": "First Time Managers",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/First-Time-Managers-560x560.webp",
+      "alt": "First-Time Managers",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/leadership-with-ai/": {
+    "title": "Leadership with AI",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/Leadership-with-AI-3-560x560.png",
+      "alt": "Leadership with AI",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/fresh-graduates-development/": {
+    "title": "Fresh Graduates Development",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/Fresh-Graduates-Development-3-560x560.png",
+      "alt": "Fresh Graduates Development",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/first-time-supervisors/": {
+    "title": "First Time Supervisors",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/First-Line-Supervisors-3-560x560.png",
+      "alt": "First Line Supervisors",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/job-readiness-program/": {
+    "title": "Job Readiness Program",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/First-Time-First-Managers-6-560x560.webp",
+      "alt": "Job Readiness Program",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/hni-connect-communication-skills/": {
+    "title": "HNI Connect — Communication Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/HNI-Connect-—-Communication-Skills-3-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/emotion-in-motion-emotional-intelligence/": {
+    "title": "Emotion in Motion — Emotional Intelligence",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Emotion-in-Motion-—-Emotional-Intelligence-2-560x560.png",
+      "alt": "Emotion in Motion — Emotional Intelligence",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/voice-up-presentation-skills/": {
+    "title": "Voice Up — Presentation Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Voice-Up-—-Presentation-Skills-2-560x560.png",
+      "alt": "Voice Up — Presentation Skills",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-spark-creativity-innovation/": {
+    "title": "The Spark — Creativity & Innovation",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/The-Spark-—-Creativity-Innovation-6-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-solutionist-problem-solving-decision-making/": {
+    "title": "The Solutionist — Problem Solving & Decision Making",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/The-Solutionist-—-Problem-Solving-3-560x560.png",
+      "alt": "The Solutionist — Problem Solving (3)",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/hr-consulting/": {
+    "title": "HR Consultancy",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/hr-consultancy-01-featured-560x560.webp",
+      "alt": "Emirati HR consultant presenting a competency framework to an HR director in a Dubai boardroom",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/e-learning/": {
+    "title": "E-Learning",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/e-learning-01-featured-560x560.webp",
+      "alt": "Emirati professional using a tablet for e-learning in a modern Dubai office lounge",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/ld-academy/": {
+    "title": "L&D Academy",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/ld-academy-01-featured-560x560.webp",
+      "alt": "Emirati academy director welcoming employees into a modern corporate learning centre in Abu Dhabi",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/content-design-and-gamifications/": {
+    "title": "Content Design and Gamifications​",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/content-design-01-featured-560x560.webp",
+      "alt": "Emirati and international colleagues playing a corporate learning board game",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/coaching/": {
+    "title": "Coaching",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/coaching-01-featured-560x560.webp",
+      "alt": "Emirati executive in a one-to-one coaching session with his coach in a Dubai office lounge",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/onboarding-programs/": {
+    "title": "Onboarding Programs",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/onboarding-01-featured-560x560.webp",
+      "alt": "Emirati HR colleague welcoming a new employee with a welcome kit at a Dubai office reception",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/prompt-engineering/": {
+    "title": "Prompt Engineering",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-28-560x560.webp",
+      "alt": "Prompt Engineering",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/human-ai-collaboration/": {
+    "title": "Human-AI Collaboration",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-30-560x560.webp",
+      "alt": "Human-AI Collaboration",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-for-hr/": {
+    "title": "AI for HR",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-31-560x560.webp",
+      "alt": "AI for HR",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/introduction-to-ai-in-financial-services/": {
+    "title": "Introduction to AI in Financial Services",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-32-560x560.webp",
+      "alt": "Introduction to AI in Financial Services: AI Where the Data Is Regulated",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/artificial-intelligence-in-marketing-and-events/": {
+    "title": "Artificial Intelligence in Marketing and Events",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-36-560x560.webp",
+      "alt": "AI in Marketing and Events",
+      "sizes": "(max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/data-analysis-ai-integration/": {
+    "title": "Data Analysis & AI Integration",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-33-560x560.webp",
+      "alt": "Data Analysis & AI Integration",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/leading-ai-change-management/": {
+    "title": "Leading AI Change Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-35-560x560.webp",
+      "alt": "Leading AI Change Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/effective-meetings/": {
+    "title": "Effective Meetings",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/effective-meetings-course-560x560.webp",
+      "alt": "Emirati chair leading a short focused meeting around a table with colleagues in a Dubai office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/risk-management/": {
+    "title": "Risk Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/risk-management-course-560x560.webp",
+      "alt": "Emirati woman in a black abaya reviewing a risk heat map with colleagues in a Dubai office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/office-management/": {
+    "title": "Office Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/office-management-course-560x560.webp",
+      "alt": "Emirati office manager in a black abaya overseeing a tidy office with a tablet",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/customer-experience/": {
+    "title": "Customer Experience",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/7678-1-30-5-12-16-560x560.webp",
+      "alt": "Customer Experience",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/advance-ms-excel/": {
+    "title": "Advanced Ms Excel",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/advance-ms-excel-course-560x560.webp",
+      "alt": "Emirati financial analyst in a white kandura building an advanced spreadsheet model on two monitors",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-for-everyone/": {
+    "title": "AI For Everyone",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-25-560x560.webp",
+      "alt": "AI For Everyone",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-for-productivity/": {
+    "title": "AI for Productivity",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-24-560x560.webp",
+      "alt": "AI for Productivity",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-skills-for-business/": {
+    "title": "AI Skills for Business",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-23-560x560.webp",
+      "alt": "AI Skills for Business",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-for-leaders/": {
+    "title": "AI For Leaders",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-27-560x560.webp",
+      "alt": "AI For Leaders",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/intro-to-claude/": {
+    "title": "Intro to Claude",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-26-560x560.webp",
+      "alt": "Intro to Claude",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-strategy-for-boards-c-suite/": {
+    "title": "AI Strategy for Boards & C-Suite",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-18-560x560.webp",
+      "alt": "Future of AI Leadership",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/bpmn-2-0-for-process-automation/": {
+    "title": "BPMN 2.0 for Process Automation",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-19-560x560.webp",
+      "alt": "BPMN 2.0 for Process Automation",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-in-big-data-analytics/": {
+    "title": "AI in Big Data Analytics",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-20-560x560.webp",
+      "alt": "AI in Big Data Analytics",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-risk-bias-model-governance/": {
+    "title": "AI Risk, Bias & Model Governance",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-21-560x560.webp",
+      "alt": "AI Risk, Bias & Model Governance",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ai-champion-masterclass/": {
+    "title": "AI Champion Masterclass",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/7678-1-30-5-12-22-560x560.webp",
+      "alt": "AI Champion Masterclass",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/emotionally-intelligent-leader/": {
+    "title": "Emotionally Intelligent Leader",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/emotionally-intelligent-leader-course-560x560.webp",
+      "alt": "Emirati woman manager listening with empathy to a team member",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/build-a-collaborative-team/": {
+    "title": "Build a Collaborative Team",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/build-a-collaborative-team-course-560x560.webp",
+      "alt": "Multinational team sharing ideas at a wall of sticky notes",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/personal-branding/": {
+    "title": "Personal Branding",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/personal-branding-course-560x560.webp",
+      "alt": "Young Emirati professional recording a video message with a smartphone on a tripod",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/data-driven-decision-making/": {
+    "title": "Data Driven Decision Making",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/data-driven-decision-making-course-560x560.webp",
+      "alt": "Emirati manager pointing to a rising trend on a data screen with colleagues",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/effective-communication/": {
+    "title": "Effective Communication",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/effective-communication-course-560x560.webp",
+      "alt": "Emirati woman in an abaya explaining an idea to a colleague in a Dubai office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/problem-solving-and-decision-making/": {
+    "title": "Problem Solving and Decision Making",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/problem-solving-and-decision-making-course-560x560.webp",
+      "alt": "Emirati team mapping out a decision tree on a glass board in a Dubai office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/power-bi/": {
+    "title": "Power BI",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/power-bi-course-560x560.webp",
+      "alt": "Emirati analyst presenting an interactive business dashboard on a large monitor",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/intro-to-digital-transformation/": {
+    "title": "Intro to Digital Transformation",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/intro-to-digital-transformation-course-560x560.webp",
+      "alt": "Emirati leader explaining a digital transformation journey on a touchscreen to his team",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/the-digital-savvy/": {
+    "title": "The Digital Savvy",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/the-digital-savvy-course-560x560.webp",
+      "alt": "Young Emirati professional working safely on a laptop and phone",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/emotional-intelligence/": {
+    "title": "Emotional Intelligence",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/emotional-intelligence-course-560x560.webp",
+      "alt": "Emirati colleagues sharing a warm, reflective conversation at work",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-coping-with-change/": {
+    "title": "Business Coping With Change",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/business-coping-with-change-course-560x560.webp",
+      "alt": "Emirati employees settling into a newly redesigned open-plan office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/stress-management/": {
+    "title": "Stress Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/stress-management-course-560x560.webp",
+      "alt": "Emirati professional taking a calm breathing break in a quiet office corner",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/accountability-and-agility/": {
+    "title": "Accountability and Agility",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/accountability-and-agility-course-560x560.webp",
+      "alt": "Emirati team lead giving a progress update at a board of completed tasks",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/public-speaking/": {
+    "title": "Public Speaking",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/public-speaking-course-560x560.webp",
+      "alt": "Emirati speaker presenting confidently at a podium to an audience",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/resilience/": {
+    "title": "Resilience",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/resilience-course-560x560.webp",
+      "alt": "Emirati professional woman climbing a spiral staircase with determination",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/motivating-and-influencing-others/": {
+    "title": "Motivating and Influencing Others",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/motivating-and-influencing-others-course-560x560.webp",
+      "alt": "Emirati leader energising his team in a morning huddle",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/lead-the-change/": {
+    "title": "Lead The Change",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/lead-the-change-course-560x560.webp",
+      "alt": "Emirati woman leader explaining a change roadmap on a glass wall to her team",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/delegation-and-empowerment/": {
+    "title": "Delegation and Empowerment",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/delegation-and-empowerment-course-560x560.webp",
+      "alt": "Emirati manager handing a project tablet to a young team member",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/strategic-thinking-and-planning/": {
+    "title": "Strategic Thinking And Planning",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/strategic-thinking-and-planning-course-560x560.webp",
+      "alt": "Emirati executive team planning around a strategy map on a table",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/resilient-leader/": {
+    "title": "Resilient Leader",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/resilient-leader-course-560x560.webp",
+      "alt": "Emirati woman leader standing calmly by an office window at dawn",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/crisis-management/": {
+    "title": "Crisis Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/crisis-management-course-560x560.webp",
+      "alt": "Emirati leader coordinating a response from an operations room",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/six-sigma-yellow-belt/": {
+    "title": "Six Sigma Yellow Belt",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/six-sigma-yellow-belt-course-560x560.webp",
+      "alt": "Emirati professionals reviewing a Six Sigma process chart on a whiteboard in a modern Dubai training room",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/six-sigma-green-belt/": {
+    "title": "Six Sigma Green Belt",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/six-sigma-green-belt-course-560x560.webp",
+      "alt": "Emirati woman project lead analysing control charts on a laptop with her team in a Dubai office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/process-management/": {
+    "title": "Process Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/process-management-course-560x560.webp",
+      "alt": "Emirati process owner pointing to a clean process map on a large screen with colleagues",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/quality-control-management/": {
+    "title": "Quality Control/Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/quality-control-management-course-560x560.webp",
+      "alt": "Emirati man in a white kandura inspecting product samples against a checklist tablet in a bright facility",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/agile-mindset/": {
+    "title": "Agile Mindset",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/agile-mindset-course-560x560.webp",
+      "alt": "Emirati professional rearranging task cards as a teammate gives a thumbs-up",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/contract-management/": {
+    "title": "Contract Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/contract-management-course-560x560.webp",
+      "alt": "Emirati contracts manager reviewing a contract with highlighted clauses",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/contract-negotiation/": {
+    "title": "Contract Negotiation",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/contract-negotiation-course-560x560.webp",
+      "alt": "Emirati executive shaking hands with a partner over a signed agreement",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/the-sales-achiever/": {
+    "title": "The Sales Achiever",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/the-sales-achiever-course-560x560.webp",
+      "alt": "Emirati saleswoman in a black abaya presenting a sales plan to a client in a bright office",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/key-account-management/": {
+    "title": "Key Account Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/key-account-management-course-560x560.webp",
+      "alt": "Emirati man in a white kandura and a colleague reviewing key account documents across a table",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/digital-marketing/": {
+    "title": "Digital Marketing",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/digital-marketing-course-560x560.webp",
+      "alt": "Emirati woman and man in a modern office working at screens on digital marketing campaigns",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/agile-project-management/": {
+    "title": "Agile Project Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/agile-project-management-course-560x560.webp",
+      "alt": "Emirati project lead placing a task card on a glass board with two colleagues",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/intermediate-ms-excel/": {
+    "title": "Intermediate Ms Excel",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/intermediate-ms-excel-course-560x560.webp",
+      "alt": "Emirati woman in a black abaya organising data in a spreadsheet and turning it into a bar chart",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ms-powerpoint/": {
+    "title": "Ms Powerpoint",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/11/ms-powerpoint-course-560x560.webp",
+      "alt": "Emirati professional in a white kandura designing a slide deck on a laptop with a large screen behind him",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/feasibility-study/": {
+    "title": "Feasibility Study",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/feasibility-study-course-560x560.webp",
+      "alt": "Emirati consultants reviewing a feasibility study beside an architectural model",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/driving-an-agile-organization/": {
+    "title": "Driving an Agile Organization",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/driving-an-agile-organization-course-560x560.webp",
+      "alt": "Emirati scrum lead moving a card on a kanban board during an agile stand-up",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/operational-excellence/": {
+    "title": "Operational Excellence",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/operational-excellence-course-560x560.webp",
+      "alt": "Emirati operations manager checking KPIs on a tablet in a logistics facility",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/team-conflict-management/": {
+    "title": "Team Conflict Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/team-conflict-management-course-560x560.webp",
+      "alt": "Emirati facilitator mediating between two colleagues at a round table",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/time-wise-time-management/": {
+    "title": "Time Wise — Time Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Time-Wise-—-Time-Management-5-560x560.png",
+      "alt": "Time Wise — Time Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-power-of-we-teamwork/": {
+    "title": "The Power of We — Teamwork",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/The-Power-of-We-—-Teamwork-3-560x560.png",
+      "alt": "The Power of We — Teamwork",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-leaderverse-leadership-skills/": {
+    "title": "The Leaderverse — Leadership Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/85-560x560.jpg",
+      "alt": "Leadership with AI",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/strategix-strategic-planning/": {
+    "title": "Strategix — Strategic Planning",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Strategix-—-Strategic-Planning-4-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-coach-craft-coaching-skills/": {
+    "title": "The Coach Craft — Coaching Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/The-Coach-Craft-—-Coaching-Skills-2-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/performance-management-masterclass/": {
+    "title": "Performance Management Masterclass",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Performance-Management-Masterclass-4-560x560.png",
+      "alt": "Performance Management Masterclass",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-service-code-customer-service-skills/": {
+    "title": "The Service Code — Customer Service Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/85-560x560.jpg",
+      "alt": "Leadership with AI",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/sell-smart-sales-skills/": {
+    "title": "Sell Smart — Sales Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Sell-Smart-—-Sales-Skills-2-560x560.png",
+      "alt": "Sell Smart — Sales Skills",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-deal-makers-negotiation-skills/": {
+    "title": "The Deal Makers — Negotiation Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/The-Deal-Makers1-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/project-management-masterclass/": {
+    "title": "Project Management Masterclass",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/HNI-Project-Management-Masterclass-2-560x560.png",
+      "alt": "HNI Project Management Masterclass",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/finance-simplified-finance-for-non-financials/": {
+    "title": "Finance Simplified — Finance for Non-Financials",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/Finance-Simplified-—-Finance-for-Non-Financials2-2-560x560.jpeg",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/masterclass-train-the-trainer/": {
+    "title": "HNI TOT Masterclas Train The Trainer",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/HNI-TOT-Masterclas-560x560.png",
+      "alt": "HNI TOT Masterclas",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/signatureprograms/the-shift-change-management-leading-change/": {
+    "title": "The Shift: Change Management: Leading Change",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/09/The-Shift-Change-Management-560x560.png",
+      "alt": "The Shift Change Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/project-management-fundamentals/": {
+    "title": "Project Management Fundamentals",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/0-1-560x560.jpg",
+      "alt": "Project Management Fundamentals",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/project-management-professional-pmp/": {
+    "title": "Project Management Professional (PMP)",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/00-560x560.jpg",
+      "alt": "Project Management Professional (PMP)",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/product-management/": {
+    "title": "Product Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/211-560x560.jpg",
+      "alt": "Product Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/sales-marketing/": {
+    "title": "Sales & Marketing",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/9-1-560x560.jpg",
+      "alt": "Training Programs List",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/quality-management/": {
+    "title": "Quality Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/ms-office/": {
+    "title": "Ms Office",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/administration-skills/": {
+    "title": "Administration Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/business-skills/": {
+    "title": "Business Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/hni-ai-programs/": {
+    "title": "HNI AI Programs",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/human-resource/": {
+    "title": "Human Resource",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/h-1-560x560.jpg",
+      "alt": "Human Resource",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/leadership-management/": {
+    "title": "Leadership & Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/Untitled-3-560x560.jpg",
+      "alt": "Leadership & Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/operational-excellence-list/": {
+    "title": "Operational Excellence list",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/4-560x560.jpg",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/procurement-management/": {
+    "title": "Procurement Management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/6-560x560.jpg",
+      "alt": "Procurement Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/project-management/": {
+    "title": "project-management",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/08/First-Time-First-Managers-6-9-560x560.webp",
+      "alt": "Time Wise — Time Management",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/team-collaboration/": {
+    "title": "Team & Collaboration",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/unnamed-file-1-560x560.jpg",
+      "alt": "Team & Collaboration",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/digital-awareness/": {
+    "title": "Digital Awareness",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/08/كم-560x560.jpg",
+      "alt": "Digital Awareness",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/interpersonal-skills/": {
+    "title": "Interpersonal Skills",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/9-1-560x560.jpg",
+      "alt": "Training Programs List",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/trainingprograms/conflict-handling-master/": {
+    "title": "Conflict Handling Master",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/conflict-handling-master-course-560x560.webp",
+      "alt": "Two Emirati colleagues sketching a compromise and reaching agreement",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/team-building/": {
+    "title": "Team Building",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2025/06/Team-Building-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/assessment-centers/": {
+    "title": "Assessment Centers",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/10/assessment-01-featured-560x560.webp",
+      "alt": "Emirati assessor observing a role-play exercise at an assessment centre in Dubai",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/youth-camps/": {
+    "title": "Youth Camps",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/07/magnific_all-people-in-every-image-are-teenagers_SytzbhwUb8-e1794587444148-560x560.png",
+      "alt": "",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  },
+  "/service/training-needs-analysis/": {
+    "title": "Training Needs Analysis",
+    "image": {
+      "width": 560,
+      "height": 560,
+      "src": "/media/2026/07/Training-Needs-Analysis-2-560x560.png",
+      "alt": "Training Needs Analysis",
+      "sizes": "auto, (max-width: 560px) 100vw, 560px"
+    }
+  }
+}
