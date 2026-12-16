@@ -182,6 +182,18 @@
   background-color: #fff !important;
   color: #91195a !important;
 }
+:is(.ksa-awards, .ksa-news) .ui-btn3-style-outline-custom:is(:hover, :focus-visible) {
+  background-color: #91195a !important;
+  color: #fff !important;
+}
+
+/* Override the shared carousel display rule only on desktop. */
+@media (min-width: 992px) {
+  .ksa-awards .ksa-awards-car :is(.owl-nav, .owl-dots):not(.disabled) {
+    display: flex !important;
+  }
+}
+
 .owl-carousel .owl-stage {
   transition: transform 250ms ease;
 }
