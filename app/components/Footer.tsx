@@ -16,6 +16,7 @@ export function Footer() {
                     <div className="column-content">
                       <div className="ui-single_image-wrapper">
                         <Image
+                          unoptimized
                           className="ui-single_image-img"
                           src="/media/2022/04/logo-hni-4224x1392-1-scaled-250x82.png"
                           width={250}
@@ -65,7 +66,7 @@ export function Footer() {
                             <ul id="menu-quick-links-footer" className="menu">
                               <li
                                 id="menu-item-23900"
-                                className="menu-item menu-item-home current-menu-item page_item page-item-21785 current_page_item menu-item-23900"
+                                className="menu-item menu-item-home current-menu-item page_item page-item-24198 current_page_item menu-item-23900"
                               >
                                 <Link href="/" aria-current="page">
                                   Home
@@ -117,17 +118,18 @@ export function Footer() {
                             method="post"
                             className="contact-form-form init"
                             aria-label="Contact form"
-                            noValidate
                           >
                             <div className="widget_wysija_cont widget_wysija">
                               <div className="wysija-paragraph">
                                 <span className="contact-form-form-control-wrap">
                                   <input
+                                    required
                                     size={40}
                                     maxLength={400}
                                     className="contact-form-form-control contact-form-email contact-form-validates-as-required contact-form-text contact-form-validates-as-email form-control wysija-input"
                                     aria-required="true"
                                     aria-invalid="false"
+                                    aria-label="Email address"
                                     placeholder="Email address"
                                     defaultValue=""
                                     type="email"
@@ -157,7 +159,10 @@ export function Footer() {
                 <Column className="col-md-12 design-d0a001d">
                   <TextBlock>
                     <p className="tw:text-[#eeeeee]! tw:text-[11px]! tw:text-center!">
-                      © 2026 <strong>HNI</strong> | All Rights Reserved
+                      © 2026 <strong>HNI</strong> | All Rights Reserved | Powered by{" "}
+                      <Link href="https://imsolutionz.com/" target="_blank" rel="noopener" style={{ color: "#eeeeee" }}>
+                        IM Solutions
+                      </Link>
                     </p>
                   </TextBlock>
                 </Column>

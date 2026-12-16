@@ -170,3 +170,18 @@
     opacity: 1;
   }
 }
+
+#main.boxed .sections > [data-full-width] {
+  padding-inline: max(0px, calc((100vw - var(--site-scroll-w, 0px) - 100%) / 2 - 12px));
+}
+.ui-tta-accordion {
+  --vc-tta-spacing: 10px;
+  --vc-tta-gap: 10px;
+}
+.ui-btn3-style-outline-custom:hover {
+  background-color: #fff !important;
+  color: #91195a !important;
+}
+.owl-carousel .owl-stage {
+  transition: transform 250ms ease;
+}

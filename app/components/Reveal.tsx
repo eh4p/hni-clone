@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 type RevealProps = {
   className: string;
+  style?: React.CSSProperties;
   children?: React.ReactNode;
   "data-appear-animation"?: string;
   "data-appear-animation-delay"?: string;
@@ -59,7 +60,7 @@ export default function Reveal({ as: tag, children, className, href, ...props }:
       ref.current = element;
     },
     className: className + effect,
-    style: timing,
+    style: { ...props.style, ...timing },
   };
   if (tag === "a")
     return (

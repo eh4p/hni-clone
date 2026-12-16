@@ -4,6 +4,7 @@ import Link from "next/link";
 type PageFrameProps = {
   title?: string;
   subtitle?: string;
+  homeHref?: string;
   breadcrumbs?: React.ReactNode;
   current?: React.ReactNode;
   boxed?: boolean;
@@ -17,6 +18,7 @@ type PageFrameProps = {
 export function PageFrame({
   title,
   subtitle,
+  homeHref,
   breadcrumbs,
   current,
   boxed,
@@ -46,7 +48,7 @@ export function PageFrame({
                 >
                   <ul className="breadcrumb">
                     <li className="home">
-                      <Link href="/">
+                      <Link href={homeHref ?? "/"} title={homeHref ? "Go to Home Page" : undefined}>
                         <span>Home</span>
                       </Link>
                       <i className="delimiter" />
@@ -226,7 +228,7 @@ export function Sidebar({ section, active }: { section: NonNullable<PageFramePro
                 }
               >
                 <Link prefetch={false} href="#">
-                  Media
+                  Insights
                 </Link>
                 <span tabIndex={0} className="arrow" aria-label="Open Submenu" />
                 <div className="popup">

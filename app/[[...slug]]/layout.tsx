@@ -1,10 +1,13 @@
+import { ArabicHeader, ArabicFooter, ArabicMenu } from "@/app/components/ArabicNavigation";
 import Link from "next/link";
 import { Header, MobileMenu } from "@/app/components/Header";
 import { Footer } from "@/app/components/Footer";
-import { Playfair_Display, Poppins, Roboto } from "next/font/google";
+import { Playfair_Display, Poppins, Roboto, Tajawal } from "next/font/google";
 import { getRoute, routes } from "@/app/content/routes";
 import Interactions from "@/app/components/Interactions";
 import "./site.css";
+
+const tajawal = Tajawal({ variable: "--font-tajawal", subsets: ["arabic"], weight: ["400", "500", "700"] });
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -34,33 +37,41 @@ export function generateStaticParams() {
 
 export default async function RootLayout({ children, params }: LayoutProps<"/[[...slug]]">) {
   const { slug = [] } = await params;
-  const { styles, className } = getRoute(slug);
+  const { className } = getRoute(slug);
 
+  const arabic = slug[0] === "ar" && slug.length > 1;
+  const prefix = arabic ? "rtl-" : "";
   return (
-    <html lang="en-US" className={`${poppins.variable} ${playfair.variable} ${roboto.variable}`}>
+    <html
+      lang={arabic ? "ar" : "en-US"}
+      dir={arabic ? "rtl" : undefined}
+      className={`${poppins.variable} ${playfair.variable} ${roboto.variable} ${tajawal.variable}`}
+    >
       <head>
-        <link rel="stylesheet" href="/styles/base.css" />
-        <link rel="stylesheet" href="/styles/site.css" />
-        <link rel="stylesheet" href="/styles/pages.css" />
-        <link rel="stylesheet" href="/styles/sections.css" />
+        <link rel="stylesheet" href={`/styles/${prefix}base.css`} />
+        <link rel="stylesheet" href={`/styles/${prefix}site.css`} />
+        <link rel="stylesheet" href={`/styles/${prefix}pages.css`} />
+        <link rel="stylesheet" href={`/styles/${prefix}sections.css`} />
       </head>
-      <body data-style={styles} className={className}>
+      <body className={className}>
         <div className="page-wrapper">
-          <Header />
+          {arabic ? <ArabicHeader /> : <Header />}
           {children}
-          <Footer />
+          {arabic ? <ArabicFooter /> : <Footer />}
         </div>
-        <MobileMenu />
+        {arabic ? <ArabicMenu /> : <MobileMenu />}
         <Interactions />
-        <Link
-          className="tw:fixed! tw:bottom-[5%] tw:left-[2%] tw:z-[9999] tw:grid! tw:place-items-center tw:size-[56px] tw:rounded-[100px_100px_0]! tw:bg-[#25d366]! tw:text-white! tw:text-[20px]! tw:shadow-[0_2px_6px_1px_rgb(0_0_0_/_20%)] tw:transition-transform! tw:duration-200! tw:hover:no-underline! tw:hover:scale-105"
-          href="https://wa.me/971504472373"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Contact HNI on WhatsApp"
-        >
-          <i className="fab fa-whatsapp" aria-hidden="true" />
-        </Link>
+        <div className="cfbxd-whatsapp-button cfbxd-free-version cfbxd-position-left">
+          <Link
+            className="cfbxd-wa-link"
+            href="https://wa.me/+966551750906"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contact HNI on WhatsApp"
+          >
+            <i className="fab fa-whatsapp" aria-hidden="true" />
+          </Link>
+        </div>
       </body>
     </html>
   );

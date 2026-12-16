@@ -1,141 +1,313 @@
-import { Column, ContainerRow, TextBlock } from "@/app/components/Sections";
-import Image from "next/image";
+import { Column, ContainerRow, TextBlock, SectionImage, InfoList } from "@/app/components/Sections";
 import { PageFrame } from "@/app/components/PageFrame";
-
+import Link from "next/link";
 export function OurOffices() {
   return (
-    <PageFrame title="Our Offices" article="post-8618 page type-page hentry">
+    <PageFrame article="post-8618 page type-page hentry" sidebar="category">
       <div className="sections">
-        <div className="section-row layout-row top-row tw:pt-[80px]! tw:pr-[5%]! tw:pb-0! tw:pl-[5%]! site-inner-container design-f46b441">
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-hero spacing-6ed7bf9 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-7 spacing-4d46119">
+              <TextBlock className="spacing-dac3a74 design-31c9290">
+                <p style={{ color: "#ffffff", fontSize: "14px" }}>
+                  <Link href="/" style={{ color: "#ffffff" }}>
+                    Home
+                  </Link>{" "}
+                   / {" "}
+                  <Link href="/about/" style={{ color: "#ffffff" }}>
+                    About HNI
+                  </Link>{" "}
+                   /  Our Offices
+                </p>
+              </TextBlock>
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-8267dd9">
+                Our Offices
+              </div>
+              <h1 className="ui-custom_heading ui-do_custom_heading spacing-dac3a74 design-43bb8bd align-left type-6da7de1">
+                HNI Offices in Saudi Arabia and the Region
+              </h1>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-e64f589 design-43bb8bd align-left type-52e0880">
+                We serve organizations across the Kingdom from our office in Riyadh, supported by a regional team in the
+                UAE, Egypt and Qatar.
+              </p>
+              <div className="section-row layout-row inner-row row section-row-o-equal-height section-row-flex">
+                <Column className="col-md-2-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
+                    <Link
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ backgroundColor: "#ffffff", color: "#91195A" }}
+                      href="https://www.google.com/maps/search/?api=1&amp;query=Abi%20Bakr%20Al%20Siddiq%20Rd%2C%20Al%20Narjis%2C%20Riyadh%2C%20Saudi%20Arabia"
+                      title="Get Directions"
+                    >
+                      Get Directions <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                    </Link>
+                  </div>
+                </Column>
+                <Column className="col-md-3-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
+                    <Link
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-outline-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ borderColor: "#ffffff", color: "#ffffff" }}
+                      href="https://wa.me/966551750906"
+                      title="Talk on WhatsApp"
+                      target="_blank"
+                    >
+                      Talk on WhatsApp <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                    </Link>
+                  </div>
+                </Column>
+              </div>
+            </Column>
+            <Column className="col-md-5">
+              <SectionImage
+                className="spacing-b28e1d7 ksa-img-hero"
+                src="/media/2026/12/ksa-our-offices-hero.webp"
+                alt="Exterior or lobby of a modern office building in Al Narjis, Riyadh, with people arriving."
+                width={1200}
+                height={1000}
+              />
+              <p className="ui-custom_heading ui-do_custom_heading spacing-17b78ce design-43bb8bd type-7d8ac97">
+                Four offices across the region
+              </p>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-split spacing-fc0df97 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-6 spacing-454c27f">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                Our Network
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd align-left type-71e982a">
+                Local Presence, Regional Strength
+              </h2>
+              <TextBlock className="design-31c9290">
+                <p>
+                  HNI began in 2010 with two people and a single project. Today we work through four offices in Saudi
+                  Arabia, the UAE, Egypt and Qatar, with operations extending to Oman, Kuwait, Iraq and the USA.
+                </p>
+                <p>
+                  Our team of more than 100 professionals, including expert trainers and senior consultants, serves
+                  sectors such as oil and gas, banking, aviation, government and multinationals. From Riyadh, we bring
+                  that regional experience to organizations across the Kingdom.
+                </p>
+              </TextBlock>
+            </Column>
+            <Column className="col-md-6">
+              <SectionImage
+                className="spacing-662ab52 ksa-img-overview"
+                src="/media/2026/12/The-Future-of-Leadership-7-Skills-Every-Executive-Must-Master-in-2026-1-scaled-1.webp"
+                alt="The Future of Leadership: 7 Skills Every Executive Must Master in 2026"
+                width={1024}
+                height={576}
+              />
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-offices spacing-91d0a52 section-row-has-fill site-inner-container design-f46b441"
+        >
           <ContainerRow>
-            <Column>
-              <div className="site-sicon-box design-84e6a21 style_1 top-icon">
-                <div className="site-sicon-header">
-                  <h2 className="site-sicon-title tw:[color:var(--site-primary-color)]!">Our HNI Offices</h2>
-                  <p>
-                    From humble beginnings in 2010 with just two people and a single project, HNI has become a leading
-                    force in the corporate training landscape. Today, HNI operates through four offices across Egypt,
-                    UAE, KSA and Qatar with operations extending to Oman, Kuwait, and Iraq.
+            <Column className="col-md-12">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd text-uppercase type-4d73a09">
+                Where We Are
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd type-44bea37">
+                Our Offices
+              </h2>
+              <div className="section-row layout-row inner-row row section-row-o-equal-height section-row-flex">
+                <Column className="col-md-4 spacing-8efe262">
+                  <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                    Saudi Arabia
+                  </div>
+                  <h3 className="ui-custom_heading ui-do_custom_heading spacing-a7d0da5 design-43bb8bd align-left type-ed47d26">
+                    Riyadh Office
+                  </h3>
+                  <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd align-left type-ebe169f">
+                    Our home in the Kingdom, serving clients in Riyadh, Jeddah, the Eastern Province and across Saudi
+                    Arabia.
                   </p>
-                </div>
-                <div className="site-sicon-description">
-                  Our team has grown to over 100 passionate professionals, including L&amp;D expert trainers and senior
-                  consultants. This impressive growth allows us to serve top industries like Oil &amp; Gas, Banks,
-                  Aviation, Government Sectors, and Multinationals, empowering them through our comprehensive training
-                  solutions.
+                  <ul className="site-info-list list-57472a1 design-ab6b0bf">
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-phone-alt"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Phone</small>
+                        <br />
+                        <strong>
+                          <Link href="tel:+966551750906">+966 55 175 0906</Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fab fa-whatsapp"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>WhatsApp</small>
+                        <br />
+                        <strong>
+                          <Link href="https://wa.me/966551750906" target="_blank" rel="noopener">
+                            +966 55 175 0906
+                          </Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-envelope"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Email</small>
+                        <br />
+                        <strong>
+                          <Link href="mailto:cr@hni.com.sa">cr@hni.com.sa</Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-map-marker-alt"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Riyadh Office</small>
+                        <br />
+                        <strong>
+                          <Link
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Abi%20Bakr%20Al%20Siddiq%20Rd%2C%20Al%20Narjis%2C%20Riyadh%2C%20Saudi%20Arabia"
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            Office 1, Building No. 2698, Abi Bakr Al Siddiq Rd., Al Narjis District, Riyadh
+                          </Link>
+                        </strong>
+                      </div>
+                    </li>
+                  </ul>
+                </Column>
+                <Column className="col-md-4 spacing-aec7d2f">
+                  <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                    Regional Office
+                  </div>
+                  <h3 className="ui-custom_heading ui-do_custom_heading spacing-a7d0da5 design-43bb8bd align-left type-ed47d26">
+                    United Arab Emirates
+                  </h3>
+                  <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd align-left type-ebe169f">
+                    Serving clients across the Emirates and the wider Gulf region.
+                  </p>
+                </Column>
+                <Column className="col-md-4 spacing-aec7d2f">
+                  <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                    Regional Office
+                  </div>
+                  <h3 className="ui-custom_heading ui-do_custom_heading spacing-a7d0da5 design-43bb8bd align-left type-ed47d26">
+                    Egypt
+                  </h3>
+                  <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd align-left type-ebe169f">
+                    Part of our regional team serving clients in Egypt and across MENA.
+                  </p>
+                </Column>
+                <Column className="col-md-4 spacing-aec7d2f">
+                  <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                    Regional Office
+                  </div>
+                  <h3 className="ui-custom_heading ui-do_custom_heading spacing-a7d0da5 design-43bb8bd align-left type-ed47d26">
+                    Qatar
+                  </h3>
+                  <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd align-left type-ebe169f">
+                    Serving clients in Qatar and neighbouring Gulf markets.
+                  </p>
+                </Column>
+              </div>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-chips-row spacing-fc0df97 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-12">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd text-uppercase type-4d73a09">
+                Also Operating In
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd type-44bea37">
+                Programs Delivered Beyond Our Offices
+              </h2>
+              <InfoList
+                className="site-info-list ksa-chips list-d7a412c design-754d11f"
+                itemClass="site-info-list-item design-26e5de5"
+                icon="site-info-icon fas fa-check-circle"
+                items={["Oman", "Kuwait", "Iraq", "USA"]}
+              />
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-map spacing-91d0a52 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-12">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd text-uppercase type-4d73a09">
+                Visit Us
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd type-44bea37">
+                Find Our Riyadh Office
+              </h2>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd type-bcf9f24">
+                Office 1, Building No. 2698, Abi Bakr Al Siddiq Rd., Al Narjis District, Riyadh
+              </p>
+              <div className="block-gmaps_widget block-content_element">
+                <div className="column-content">
+                  <div className="block-map_wraper">
+                    <iframe
+                      src="https://maps.google.com/maps?q=Abi%20Bakr%20Al%20Siddiq%20Rd%2C%20Al%20Narjis%2C%20Riyadh%2C%20Saudi%20Arabia&amp;z=15&amp;output=embed"
+                      width="100%"
+                      height="420"
+                      style={{ border: "0" }}
+                      allowFullScreen
+                      title="Location"
+                    ></iframe>
+                  </div>
                 </div>
               </div>
             </Column>
           </ContainerRow>
         </div>
-        <div className="section-row layout-row row top-row site_stretch_css stretch_row_content_no_spaces_css design-f46b441">
-          <Column>
-            <div className="block-raw_code block-raw_html block-content_element">
-              <div className="column-content">
-                <div className="hni-map">
-                  <Image
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                    src="/media/offices.webp"
-                    alt="HNI offices map: Egypt, Saudi Arabia, Qatar, UAE"
-                    width={1730}
-                    height={742}
-                  />
-                  <div className="hni-pin hni-center tw:left-[39.191%]! tw:top-[54.501%]!" tabIndex={0}>
-                    <svg viewBox="-26 -77 52 77" aria-hidden="true">
-                      <path
-                        d="M0,0 C-5,-12 -25,-38 -25,-50 A25,25 0 1 1 25,-50 C25,-38 5,-12 0,0 Z"
-                        fill="#8e1b5c"
-                      ></path>
-                      <circle cx="0" cy="-51" r="12.5" fill="#fff"></circle>
-                      <g fill="#8e1b5c">
-                        <circle cx="-5.6" cy="-56.5" r="1.9"></circle>
-                        <circle cx="0" cy="-57.5" r="1.9"></circle>
-                        <circle cx="5.6" cy="-56.5" r="1.9"></circle>
-                        <rect x="-7.4" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                        <rect x="-1.8" y="-54.4" width="3.6" height="9.4" rx="1.8"></rect>
-                        <rect x="3.8" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                      </g>
-                    </svg>
-                    <div className="hni-tip" role="tooltip">
-                      <strong>Egypt</strong>
-                      <span>Plot No. 14-15, Building 6, Al Nasr Street, Second Floor, New Maadi, Cairo, Egypt</span>
-                    </div>
-                  </div>
-                  <div className="hni-pin hni-center tw:left-[69.347%]! tw:top-[67.790%]!" tabIndex={0}>
-                    <svg viewBox="-26 -77 52 77" aria-hidden="true">
-                      <path
-                        d="M0,0 C-5,-12 -25,-38 -25,-50 A25,25 0 1 1 25,-50 C25,-38 5,-12 0,0 Z"
-                        fill="#8e1b5c"
-                      ></path>
-                      <circle cx="0" cy="-51" r="12.5" fill="#fff"></circle>
-                      <g fill="#8e1b5c">
-                        <circle cx="-5.6" cy="-56.5" r="1.9"></circle>
-                        <circle cx="0" cy="-57.5" r="1.9"></circle>
-                        <circle cx="5.6" cy="-56.5" r="1.9"></circle>
-                        <rect x="-7.4" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                        <rect x="-1.8" y="-54.4" width="3.6" height="9.4" rx="1.8"></rect>
-                        <rect x="3.8" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                      </g>
-                    </svg>
-                    <div className="hni-tip" role="tooltip">
-                      <strong>Saudi Arabia</strong>
-                      <span>
-                        Office 1, Building No. 2698, Abi Bakr Al Siddiq Rd., Al Narjis District, Riyadh, Saudi Arabia
-                      </span>
-                    </div>
-                  </div>
-                  <div className="hni-pin hni-center tw:left-[78.509%]! tw:top-[64.919%]!" tabIndex={0}>
-                    <svg viewBox="-26 -77 52 77" aria-hidden="true">
-                      <path
-                        d="M0,0 C-5,-12 -25,-38 -25,-50 A25,25 0 1 1 25,-50 C25,-38 5,-12 0,0 Z"
-                        fill="#8e1b5c"
-                      ></path>
-                      <circle cx="0" cy="-51" r="12.5" fill="#fff"></circle>
-                      <g fill="#8e1b5c">
-                        <circle cx="-5.6" cy="-56.5" r="1.9"></circle>
-                        <circle cx="0" cy="-57.5" r="1.9"></circle>
-                        <circle cx="5.6" cy="-56.5" r="1.9"></circle>
-                        <rect x="-7.4" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                        <rect x="-1.8" y="-54.4" width="3.6" height="9.4" rx="1.8"></rect>
-                        <rect x="3.8" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                      </g>
-                    </svg>
-                    <div className="hni-tip" role="tooltip">
-                      <strong>Qatar</strong>
-                      <span>Level 21, Doha Tower, West Bay, Doha, Qatar</span>
-                    </div>
-                  </div>
-                  <div className="hni-pin hni-right tw:left-[85.601%]! tw:top-[65.350%]!" tabIndex={0}>
-                    <svg viewBox="-26 -77 52 77" aria-hidden="true">
-                      <path
-                        d="M0,0 C-5,-12 -25,-38 -25,-50 A25,25 0 1 1 25,-50 C25,-38 5,-12 0,0 Z"
-                        fill="#8e1b5c"
-                      ></path>
-                      <circle cx="0" cy="-51" r="12.5" fill="#fff"></circle>
-                      <g fill="#8e1b5c">
-                        <circle cx="-5.6" cy="-56.5" r="1.9"></circle>
-                        <circle cx="0" cy="-57.5" r="1.9"></circle>
-                        <circle cx="5.6" cy="-56.5" r="1.9"></circle>
-                        <rect x="-7.4" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                        <rect x="-1.8" y="-54.4" width="3.6" height="9.4" rx="1.8"></rect>
-                        <rect x="3.8" y="-53.4" width="3.6" height="8.4" rx="1.8"></rect>
-                      </g>
-                    </svg>
-                    <div className="hni-tip" role="tooltip">
-                      <strong>UAE</strong>
-                      <span>Dubai Media City, Business Central Towers, Tower B, Office 704, Dubai, UAE</span>
-                    </div>
-                  </div>
-                </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-cta spacing-3cb9dd0 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-8">
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-09a33c7 design-43bb8bd align-left type-479a186">
+                Meet Our Riyadh Team
+              </h2>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-5c44ad0 design-43bb8bd align-left type-b026fff">
+                Book a meeting to discuss your training and development plans.
+              </p>
+            </Column>
+            <Column className="col-md-4">
+              <div className="ui-btn3-container ui-btn3-right ui-do_btn">
+                <Link
+                  className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-custom design-a896861 ui-btn3-icon-right btn"
+                  style={{ backgroundColor: "#ffffff", color: "#91195A" }}
+                  href="/get-in-touch/"
+                  title="Get in Touch"
+                >
+                  Get in Touch <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                </Link>
               </div>
-            </div>
-            <TextBlock>
-              <div className="HighBox">Also operating in USA – Oman – Kuwait – Iraq</div>
-            </TextBlock>
-          </Column>
+            </Column>
+          </ContainerRow>
         </div>
+        <div className="section-row-full-width ui-clearfix"></div>
       </div>
     </PageFrame>
   );

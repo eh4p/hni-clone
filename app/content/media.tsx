@@ -1,837 +1,465 @@
-import { Column, ContainerRow } from "@/app/components/Sections";
-import Link from "next/link";
-import Image from "next/image";
+import { Column, ContainerRow, TextBlock, SectionImage } from "@/app/components/Sections";
 import { PageFrame } from "@/app/components/PageFrame";
-
-export function Gallery() {
+import Image from "next/image";
+import Link from "next/link";
+export function Media() {
   return (
-    <PageFrame title="Gallery" article="post-8528 page type-page hentry">
+    <PageFrame article="post-8528 page type-page hentry" sidebar="category">
       <div className="sections">
-        <div className="section-row layout-row row top-row tw:pt-[80px]! tw:pb-[40px]! design-f46b441">
-          <Column>
-            <div className="site-gallery has-ccols ccols-1 has-ccols-spacing ccols-sm-2 ccols-md-3 ccols-lg-4 design-6651715 site-gallery-grid align-items-center lightbox">
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/Option-3-scaled-1.jpg">
-                <figure>
-                  <Image
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/Option-3-scaled-1-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="(max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/option-2-1-scaled-1.jpg">
-                <figure>
-                  <Image
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/option-2-1-scaled-1-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="(max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/coaching-1-1.jpg">
-                <figure>
-                  <Image
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/coaching-1-1-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="(max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/IMG_0205.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/IMG_0205-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678867340652.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678867340652-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678617887169.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678617887169-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678799319675.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678799319675-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678799320037.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678799320037-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678799321025.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678799321025-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678867340322.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678867340322-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1678617887093.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1678617887093-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1677731289480.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1677731289480-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1676562486860.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1676562486860-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1676562459119.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1676562459119-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1676562374338.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1676562374338-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1676292314329.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1676292314329-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1675575075887.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1675575075887-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1675575077283.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1675575077283-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1675575077390.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1675575077390-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1675575077397.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1675575077397-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1675575078388.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1675575078388-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1676292313922.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1676292313922-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1674705916364.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1674705916364-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1669734291784.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1669734291784-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1668613757222.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1668613757222-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1668613756787.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1668613756787-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1668423916421.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1668423916421-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-              <Link prefetch={false} className="hover-effect-dir" href="/media/2025/06/1668423916300.jpg">
-                <figure>
-                  <Image
-                    loading="lazy"
-                    decoding="async"
-                    width={463}
-                    height={348}
-                    src="/media/2025/06/1668423916300-463x348.jpg"
-                    className="attachment-blog-medium size-blog-medium"
-                    alt=""
-                    sizes="auto, (max-width: 463px) 100vw, 463px"
-                  />
-                  <div className="fill">
-                    <i className="centered-icon fa fa-plus" />
-                  </div>
-                </figure>
-              </Link>
-            </div>
-          </Column>
-        </div>
-      </div>
-    </PageFrame>
-  );
-}
-
-export function News() {
-  return (
-    <PageFrame title="News" article="post-8498 page type-page hentry">
-      <div className="sections">
-        <div className="section-row layout-row top-row mt-5 pt-1 mb-5 pb-5 site-inner-container design-f46b441">
-          <ContainerRow>
-            <div className="mb-3 column col-md-12">
-              <div className="column-content column-inner" />
-            </div>
-          </ContainerRow>
-        </div>
-      </div>
-    </PageFrame>
-  );
-}
-
-export function Podcast() {
-  return (
-    <PageFrame title="Podcast" article="post-20287 page type-page hentry">
-      <div className="sections">
-        <div className="section-row layout-row top-row tw:mt-[100px]! tw:mb-[30px]! site-inner-container design-f46b441">
-          <ContainerRow>
-            <div className="podcast-card column col-md-4">
-              <div className="column-content column-inner">
-                <div className="site-lightbox-container">
-                  <div className="lightbox bord-podcast">
-                    <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                      <div className="column-content">
-                        <Link href="https://www.youtube.com/watch?v=DkCNH6_hyW4" aria-label="Zoom the image">
-                          <div className="ui-single_image-wrapper ui-box_rounded">
-                            <Image
-                              loading="eager"
-                              fetchPriority="high"
-                              decoding="async"
-                              width={1280}
-                              height={720}
-                              src="/media/2026/04/maxresdefault-1.jpg"
-                              className="ui-single_image-img attachment-full"
-                              alt=""
-                              sizes="(max-width: 1280px) 100vw, 1280px"
-                            />
-                          </div>
-                        </Link>
-                      </div>
-                    </div>
-                    <h2 className="ui-custom_heading ui-do_custom_heading podcast-title tw:text-[20px]! tw:text-center!">
-                      <Link href="https://www.youtube.com/watch?v=DkCNH6_hyW4">Episode 1 | Nicholas Ashkar</Link>
-                    </h2>
-                  </div>
-                </div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-hero spacing-6ed7bf9 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-7 spacing-4d46119">
+              <TextBlock className="spacing-dac3a74 design-31c9290">
+                <p style={{ color: "#ffffff", fontSize: "14px" }}>
+                  <Link href="/" style={{ color: "#ffffff" }}>
+                    Home
+                  </Link>{" "}
+                   /  Media
+                </p>
+              </TextBlock>
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-8267dd9">
+                Media
               </div>
-            </div>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=GELAsfhmgE8" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-2.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="(max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=GELAsfhmgE8">Episode 2 | Hanan Nagi</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=dfWJReoFBIw" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-3.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="(max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=dfWJReoFBIw">Episode 3 | Moe Ash</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-          </ContainerRow>
-        </div>
-        <div className="section-row layout-row top-row tw:mb-[30px]! site-inner-container design-f46b441">
-          <ContainerRow>
-            <div className="podcast-card column col-md-4">
-              <div className="column-content column-inner">
-                <div className="site-lightbox-container">
-                  <div className="lightbox bord-podcast">
-                    <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                      <div className="column-content">
-                        <Link href="https://www.youtube.com/watch?v=zvZPlAj8CL0" aria-label="Zoom the image">
-                          <div className="ui-single_image-wrapper ui-box_rounded">
-                            <Image
-                              loading="lazy"
-                              decoding="async"
-                              width={1280}
-                              height={720}
-                              src="/media/2026/04/maxresdefault-4.jpg"
-                              className="ui-single_image-img attachment-full"
-                              alt=""
-                              sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                            />
-                          </div>
-                        </Link>
-                      </div>
-                    </div>
-                    <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                      <Link href="https://www.youtube.com/watch?v=zvZPlAj8CL0">Episode 4 | Béatrice Frank-Fahle</Link>
-                    </h2>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=IfVabramEFg" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-5.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=IfVabramEFg">Episode 5 | Waleed Farid</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=ap5lcNC5ImQ" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-6.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=ap5lcNC5ImQ">Episode 6 - Marisa Kamall</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-          </ContainerRow>
-        </div>
-        <div className="section-row layout-row top-row tw:mb-[30px]! site-inner-container design-f46b441">
-          <ContainerRow>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=lreDMaRQ7vU" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-7.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=lreDMaRQ7vU">Episode 7 - Paul Michael Gledhill</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=XLgf7R_Heek" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault-8.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=XLgf7R_Heek">Episode 8 - Amina Khalifa</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=HopOLk8v_ts" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={480}
-                            height={267}
-                            src="/media/2026/04/hqdefault-1.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 480px) 100vw, 480px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=HopOLk8v_ts">episode 9- Briar Jacques</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-          </ContainerRow>
-        </div>
-        <div className="section-row layout-row top-row tw:mb-[100px]! site-inner-container design-f46b441">
-          <ContainerRow>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=6tItMTsgEfk" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/04/maxresdefault.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=6tItMTsgEfk">Episode 10 - Yasmine Al Zaben</Link>
-                  </h2>
-                </div>
-              </div>
-            </Column>
-            <Column className="col-md-4">
-              <div className="site-lightbox-container">
-                <div className="lightbox bord-podcast">
-                  <div className="block-single_image block-content_element ui-align_left tw:mb-[10px]!">
-                    <div className="column-content">
-                      <Link href="https://www.youtube.com/watch?v=6tItMTsgEfk" aria-label="Zoom the image">
-                        <div className="ui-single_image-wrapper ui-box_rounded">
-                          <Image
-                            loading="lazy"
-                            decoding="async"
-                            width={1280}
-                            height={720}
-                            src="/media/2026/10/maxresdefault-9.jpg"
-                            className="ui-single_image-img attachment-full"
-                            alt=""
-                            sizes="auto, (max-width: 1280px) 100vw, 1280px"
-                          />
-                        </div>
-                      </Link>
-                    </div>
-                  </div>
-                  <h2 className="ui-custom_heading ui-do_custom_heading tw:text-[20px]! tw:text-center!">
-                    <Link href="https://www.youtube.com/watch?v=LVVMsfDK84M">
-                      Episode 11 - Shady Willam &amp; Peter Aziz
+              <h1 className="ui-custom_heading ui-do_custom_heading spacing-dac3a74 design-43bb8bd align-left type-6da7de1">
+                HNI in Action
+              </h1>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-e64f589 design-43bb8bd align-left type-52e0880">
+                Moments from our training programs, workshops, team building events and youth camps.
+              </p>
+              <div className="section-row layout-row inner-row row section-row-o-equal-height section-row-flex">
+                <Column className="col-md-2-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
+                    <Link
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ backgroundColor: "#ffffff", color: "#91195A" }}
+                      href="/get-in-touch/"
+                      title="Plan Your Program"
+                    >
+                      Plan Your Program <i className="ui-btn3-icon fas fa-arrow-right"></i>
                     </Link>
-                  </h2>
+                  </div>
+                </Column>
+                <Column className="col-md-3-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
+                    <Link
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-outline-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ borderColor: "#ffffff", color: "#ffffff" }}
+                      href="https://wa.me/966551750906"
+                      title="Talk on WhatsApp"
+                      target="_blank"
+                    >
+                      Talk on WhatsApp <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                    </Link>
+                  </div>
+                </Column>
+              </div>
+            </Column>
+            <Column className="col-md-5">
+              <SectionImage
+                className="spacing-b28e1d7 ksa-img-hero"
+                src="/media/2026/12/ksa-media-hero.webp"
+                alt="A lively training event with participants engaged in a group activity."
+                width={1200}
+                height={1000}
+              />
+              <p className="ui-custom_heading ui-do_custom_heading spacing-17b78ce design-43bb8bd type-7d8ac97">
+                Photo gallery
+              </p>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-gallery spacing-fc0df97 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-12">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd text-uppercase type-4d73a09">
+                Gallery
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd type-44bea37">
+                From Our Programs
+              </h2>
+              <div className="block-gallery block-content_element ui-clearfix">
+                <div className="column-content">
+                  <div className="block-gallery_slides block-image_grid">
+                    <ul className="block-image_grid_ul">
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/Option-3-scaled-1-1024x576.jpg">
+                          <Image
+                            src="/media/2025/06/Option-3-scaled-1-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="Option-3-scaled"
+                            title="Option-3-scaled"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/option-2-1-scaled-1-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/option-2-1-scaled-1-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="option-2-1-scaled"
+                            title="option-2-1-scaled"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/coaching-1-1-1024x576.jpg">
+                          <Image
+                            src="/media/2025/06/coaching-1-1-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="coaching-1-1"
+                            title="coaching-1-1"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/IMG_0205-1024x593.jpg">
+                          <Image
+                            src="/media/2025/06/IMG_0205-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="IMG_0205"
+                            title="IMG_0205"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678867340652-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678867340652-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678867340652"
+                            title="1678867340652"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678617887169-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678617887169-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678617887169"
+                            title="1678617887169"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678799319675-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678799319675-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678799319675"
+                            title="1678799319675"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678799320037-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678799320037-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678799320037"
+                            title="1678799320037"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678799321025-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678799321025-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678799321025"
+                            title="1678799321025"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678867340322-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678867340322-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678867340322"
+                            title="1678867340322"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1678617887093-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1678617887093-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1678617887093"
+                            title="1678617887093"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1677731289480-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1677731289480-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1677731289480"
+                            title="1677731289480"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1676562486860-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1676562486860-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1676562486860"
+                            title="1676562486860"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1676562459119-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1676562459119-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1676562459119"
+                            title="1676562459119"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1676562374338-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1676562374338-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1676562374338"
+                            title="1676562374338"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1676292314329-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1676292314329-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1676292314329"
+                            title="1676292314329"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1675575075887-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1675575075887-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1675575075887"
+                            title="1675575075887"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1675575077283-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1675575077283-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1675575077283"
+                            title="1675575077283"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1675575077390-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1675575077390-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1675575077390"
+                            title="1675575077390"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1675575077397-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1675575077397-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1675575077397"
+                            title="1675575077397"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1675575078388-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1675575078388-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1675575078388"
+                            title="1675575078388"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1676292313922-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1676292313922-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1676292313922"
+                            title="1676292313922"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1674705916364-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1674705916364-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1674705916364"
+                            title="1674705916364"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1669734291784-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1669734291784-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1669734291784"
+                            title="1669734291784"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1668613757222-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1668613757222-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1668613757222"
+                            title="1668613757222"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1668613756787-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1668613756787-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1668613756787"
+                            title="1668613756787"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1668423916421-1024x685.jpg">
+                          <Image
+                            src="/media/2025/06/1668423916421-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1668423916421"
+                            title="1668423916421"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                      <li className="isotope-item">
+                        <Link href="/media/2025/06/1668423916300-1024x683.jpg">
+                          <Image
+                            src="/media/2025/06/1668423916300-360x270.jpg"
+                            width="360"
+                            height="270"
+                            alt="1668423916300"
+                            title="1668423916300"
+                            unoptimized
+                          />
+                        </Link>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </Column>
-            <Column className="col-md-4" />
           </ContainerRow>
         </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-cta spacing-3cb9dd0 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-8">
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-09a33c7 design-43bb8bd align-left type-479a186">
+                Create Moments Like These
+              </h2>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-5c44ad0 design-43bb8bd align-left type-b026fff">
+                Bring engaging, practical learning experiences to your teams.
+              </p>
+            </Column>
+            <Column className="col-md-4">
+              <div className="ui-btn3-container ui-btn3-right ui-do_btn">
+                <Link
+                  className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-custom design-a896861 ui-btn3-icon-right btn"
+                  style={{ backgroundColor: "#ffffff", color: "#91195A" }}
+                  href="/get-in-touch/"
+                  title="Get in Touch"
+                >
+                  Get in Touch <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                </Link>
+              </div>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
       </div>
     </PageFrame>
   );
