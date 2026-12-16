@@ -1,0 +1,577 @@
+{
+  "/member/shatha-alhashmi/": {
+    "name": "Shatha Alhashmi",
+    "className": "site-tb-item member post-10534 type-member has-post-thumbnail hentry member_cat-advisors",
+    "image": {
+      "src": "/media/2025/07/8582.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": ""
+    },
+    "categories": [
+      {
+        "href": "/member_cat/advisors/",
+        "label": "Advisors"
+      }
+    ]
+  },
+  "/member/andrew-mayo/": {
+    "name": "Andrew Mayo",
+    "className": "site-tb-item member post-10527 type-member has-post-thumbnail hentry member_cat-advisors",
+    "image": {
+      "src": "/media/2025/07/88.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Andrew Mayo"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/advisors/",
+        "label": "Advisors"
+      }
+    ]
+  },
+  "/member/mohamed-gamal/": {
+    "name": "Mohamed Gamal",
+    "className": "site-tb-item member post-10524 type-member has-post-thumbnail hentry member_cat-e-learning",
+    "image": {
+      "src": "/media/2025/07/1121.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Mohamed Gamal"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/e-learning/",
+        "label": "E-Learning"
+      }
+    ]
+  },
+  "/member/ayman-rizk/": {
+    "name": "Ayman Rizk",
+    "className": "site-tb-item member post-10523 type-member has-post-thumbnail hentry member_cat-hr",
+    "image": {
+      "src": "/media/2025/07/6778.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Ayman Rizk"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/hr/",
+        "label": "HR"
+      }
+    ]
+  },
+  "/member/shahenda-elghndokly/": {
+    "name": "Shahenda Elghndokly",
+    "className": "site-tb-item member post-10520 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/Untitled-12.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Shahenda Elghndokly"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/nadia-ali/": {
+    "name": "Nadia Ali",
+    "className": "site-tb-item member post-10517 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/999.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Nadia Ali"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/hanan-nagi/": {
+    "name": "HANAN NAGI",
+    "className": "site-tb-item member post-2517 type-member has-post-thumbnail hentry member_cat-ceo",
+    "image": {
+      "src": "/media/2022/04/1121.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "HANAN NAGI"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ceo/",
+        "label": "CEO"
+      }
+    ]
+  },
+  "/member/salma-adel/": {
+    "name": "Salma Adel",
+    "className": "site-tb-item member post-10507 type-member has-post-thumbnail hentry member_cat-e-learning",
+    "image": {
+      "src": "/media/2025/07/6666.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Salma Adel"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/e-learning/",
+        "label": "E-Learning"
+      }
+    ]
+  },
+  "/member/youstena-youssef/": {
+    "name": "Youstena Youssef",
+    "className": "site-tb-item member post-10474 type-member has-post-thumbnail hentry member_cat-e-learning",
+    "image": {
+      "src": "/media/2025/07/323.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Youstena Youssef"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/e-learning/",
+        "label": "E-Learning"
+      }
+    ]
+  },
+  "/member/hend-hegazy/": {
+    "name": "Hend Hegazy",
+    "className": "site-tb-item member post-10470 type-member has-post-thumbnail hentry member_cat-fianance",
+    "image": {
+      "src": "/media/2025/07/899.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Hend Hegazy"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/fianance/",
+        "label": "Fianance"
+      }
+    ]
+  },
+  "/member/avainsh-iyer/": {
+    "name": "Avainsh Iyer ",
+    "dataTitle": "Avainsh  Iyer ",
+    "className": "site-tb-item member post-10465 type-member has-post-thumbnail hentry member_cat-fianance",
+    "image": {
+      "src": "/media/2025/07/7787.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Avinash Iyer "
+    },
+    "categories": [
+      {
+        "href": "/member_cat/fianance/",
+        "label": "Fianance"
+      }
+    ]
+  },
+  "/member/asmaa-refaat/": {
+    "name": "Asmaa Refaat",
+    "className": "site-tb-item member post-10486 type-member has-post-thumbnail hentry member_cat-hr",
+    "image": {
+      "src": "/media/2025/07/9ه9ه.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Asmaa Refaat"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/hr/",
+        "label": "HR"
+      }
+    ]
+  },
+  "/member/amira-gohnim/": {
+    "name": "Amira Gohnim",
+    "className": "site-tb-item member post-10515 type-member has-post-thumbnail hentry member_cat-ld-experts-ar member_cat-rd",
+    "image": {
+      "src": "/media/2025/07/098.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Amira Ghoneim"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      },
+      {
+        "href": "/member_cat/rd/",
+        "label": "R&D"
+      }
+    ]
+  },
+  "/member/abdallah-ramzy/": {
+    "name": "Abdallah Ramzy",
+    "className": "site-tb-item member post-10514 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/66767.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Abdullah Ramzy"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/aya-emad/": {
+    "name": "Aya Emad",
+    "className": "site-tb-item member post-10505 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/776.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Aya Emad"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/mai-sami/": {
+    "name": "Mai Sami",
+    "className": "site-tb-item member post-10497 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/3w3e.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Mai Sami"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/ahmed-rabie/": {
+    "name": "Ahmed Rabie",
+    "className": "site-tb-item member post-10491 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/009.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Ahmed Rabie"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/menna-nashaat/": {
+    "name": "Menna Nashaat",
+    "className": "site-tb-item member post-10487 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/78790.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Menna Nashat"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/maryam-elgaby/": {
+    "name": "Maryam Elgaby",
+    "className": "site-tb-item member post-10472 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/ثصيق.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Maryam Elgaby"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/mona-shaheen/": {
+    "name": "Mona Shaheen",
+    "className": "site-tb-item member post-10461 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/عععع.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Mona"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/mohamed-abdallah/": {
+    "name": "Mohamed Abdallah",
+    "className": "site-tb-item member post-10458 type-member has-post-thumbnail hentry member_cat-ld-experts-ar",
+    "image": {
+      "src": "/media/2025/07/4545.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Mohamed Abdallah"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/ld-experts-ar/",
+        "label": "L&D Experts"
+      }
+    ]
+  },
+  "/member/nevine-mohamed/": {
+    "name": "Nevine Mohamed",
+    "className": "site-tb-item member post-10510 type-member has-post-thumbnail hentry member_cat-marcom",
+    "image": {
+      "src": "/media/2025/07/898.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Nevine Mohamed"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/marcom/",
+        "label": "Marcom"
+      }
+    ]
+  },
+  "/member/marwan-aboleila/": {
+    "name": "Marwan Aboleila",
+    "className": "site-tb-item member post-10481 type-member has-post-thumbnail hentry member_cat-marcom",
+    "image": {
+      "src": "/media/2025/07/3434.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Marwan Abo Leila"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/marcom/",
+        "label": "Marcom"
+      }
+    ]
+  },
+  "/member/heba-mohamed/": {
+    "name": "Heba Mohamed",
+    "className": "site-tb-item member post-10477 type-member has-post-thumbnail hentry member_cat-marcom",
+    "image": {
+      "src": "/media/2025/07/2214.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Heba Mohamed"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/marcom/",
+        "label": "Marcom"
+      }
+    ]
+  },
+  "/member/engy-barakat/": {
+    "name": "Engy Barakat",
+    "className": "site-tb-item member post-10467 type-member has-post-thumbnail hentry member_cat-marcom",
+    "image": {
+      "src": "/media/2025/07/مخ09.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Engy Barakat"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/marcom/",
+        "label": "Marcom"
+      }
+    ]
+  },
+  "/member/marwa-samy/": {
+    "name": "Marwa Samy",
+    "className": "site-tb-item member post-10506 type-member has-post-thumbnail hentry member_cat-operations",
+    "image": {
+      "src": "/media/2025/07/2323.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Marwa Samy"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/operations/",
+        "label": "Operations"
+      }
+    ]
+  },
+  "/member/hosam-fawzy/": {
+    "name": "Hosam Fawzy",
+    "className": "site-tb-item member post-10488 type-member has-post-thumbnail hentry member_cat-operations",
+    "image": {
+      "src": "/media/2025/07/3224.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Hossam Fawzy"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/operations/",
+        "label": "Operations"
+      }
+    ]
+  },
+  "/member/nermin-abdelnaser/": {
+    "name": "Nermin Abdelnaser",
+    "className": "site-tb-item member post-10478 type-member has-post-thumbnail hentry member_cat-operations",
+    "image": {
+      "src": "/media/2025/07/4366.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Nermin Abdelnaser"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/operations/",
+        "label": "Operations"
+      }
+    ]
+  },
+  "/member/abdullah-alduraywish/": {
+    "name": "Abdullah Alduraywish",
+    "className": "site-tb-item member post-10466 type-member has-post-thumbnail hentry member_cat-operations",
+    "image": {
+      "src": "/media/2025/06/665.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Abdullah Alduraywish"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/operations/",
+        "label": "Operations"
+      }
+    ]
+  },
+  "/member/merna-terny/": {
+    "name": "Merna Terny",
+    "className": "site-tb-item member post-10513 type-member has-post-thumbnail hentry member_cat-proposal",
+    "image": {
+      "src": "/media/2025/07/wws.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Mirna Terny"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/proposal/",
+        "label": "Proposal"
+      }
+    ]
+  },
+  "/member/merna-medhat/": {
+    "name": "Merna Medhat",
+    "className": "site-tb-item member post-10498 type-member hentry member_cat-proposal",
+    "categories": [
+      {
+        "href": "/member_cat/proposal/",
+        "label": "Proposal"
+      }
+    ]
+  },
+  "/member/rasha-ghazi/": {
+    "name": "Rasha Ghazi",
+    "className": "site-tb-item member post-10499 type-member has-post-thumbnail hentry member_cat-rd",
+    "image": {
+      "src": "/media/2025/07/77.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Rasha Ghazi"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/rd/",
+        "label": "R&D"
+      }
+    ]
+  },
+  "/member/geroge-mourkus/": {
+    "name": "Geroge Mourkus",
+    "className": "site-tb-item member post-10516 type-member has-post-thumbnail hentry member_cat-resources",
+    "image": {
+      "src": "/media/2025/07/3343.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Geroge Mourkus"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/resources/",
+        "label": "Resources"
+      }
+    ]
+  },
+  "/member/tarinm-adel/": {
+    "name": "Tarinm Adel",
+    "className": "site-tb-item member post-10502 type-member has-post-thumbnail hentry member_cat-sales",
+    "image": {
+      "src": "/media/2025/07/4454.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Tarinm Adel"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/sales/",
+        "label": "sales"
+      }
+    ]
+  },
+  "/member/sara-sadat/": {
+    "name": "Sara Sadat",
+    "className": "site-tb-item member post-10482 type-member has-post-thumbnail hentry member_cat-sales",
+    "image": {
+      "src": "/media/2025/07/0090.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Sara Sadat"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/sales/",
+        "label": "sales"
+      }
+    ]
+  },
+  "/member/amr-abdelaziz/": {
+    "name": "Amr Abdelaziz",
+    "className": "site-tb-item member post-10473 type-member has-post-thumbnail hentry member_cat-sales",
+    "image": {
+      "src": "/media/2025/07/098y.jpg",
+      "width": 2560,
+      "height": 2361,
+      "alt": "Amr Abd El Aziz"
+    },
+    "categories": [
+      {
+        "href": "/member_cat/sales/",
+        "label": "sales"
+      }
+    ]
+  }
+}

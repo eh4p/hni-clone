@@ -7,7 +7,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[[.
   const route = getRoute(slug);
   const query = slug?.[0] === "search" ? searchQuery(await searchParams) : "";
   return {
-    title: query ? `You searched for ${query} - HNI UAE` : route.title,
+    title: query ? `You searched for ${query} - HNI Saudi Arabia` : route.title,
     description: route.description,
     icons: { icon: "/media/icon.png" },
   };
@@ -15,6 +15,7 @@ export async function generateMetadata({ params, searchParams }: PageProps<"/[[.
 
 export default async function Page({ params, searchParams }: PageProps<"/[[...slug]]">) {
   const { slug } = await params;
-  const Content = await getRoute(slug).load();
-  return <Content searchParams={searchParams} />;
+  const { load, path } = getRoute(slug);
+  const Content = await load();
+  return <Content path={path} searchParams={searchParams} />;
 }

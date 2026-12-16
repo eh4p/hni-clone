@@ -21,7 +21,7 @@ export const menus = {
     { href: "/service/e-learning/", label: "E-Learning" },
     { href: "/service/hr-consulting/", label: "HR Consultancy​" },
     { href: "#", label: "Project Management & Operations​", isNew: true },
-    { href: "/service/ld-academy/", label: "L&D Academy" },
+    { href: "/service/ld-academy/", label: "Marketing Services for L&D projects​" },
   ],
   management: [
     { href: "/trainingprograms/human-resource/", label: "Human Resources" },
@@ -51,6 +51,7 @@ export const menus = {
   ],
   graduates: [
     { href: "/signatureprograms/fresh-graduates-development/", label: "Fresh Graduates Development" },
+    { href: "/signatureprograms/first-line-supervisors/", label: "First Line Supervisors" },
     { href: "/signatureprograms/first-time-supervisors/", label: "First Time Supervisors" },
     { href: "/signatureprograms/job-readiness-program/", label: "Job Readiness Program" },
   ],
@@ -75,8 +76,8 @@ export const menus = {
     { href: "/signatureprograms/masterclass-train-the-trainer/", label: "HNI TOT Masterclass" },
   ],
   media: [
-    { href: "/podcast/", label: "Podcast" },
-    { href: "/gallery/", label: "Gallery" },
+    { href: "/podcasts/", label: "Podcasts" },
+    { href: "/media/", label: "Studio" },
     { href: "/blog/", label: "Blog" },
   ],
 } satisfies Record<string, MenuItem[]>;
@@ -118,7 +119,7 @@ export function Header() {
             <div className="section-row layout-row top-row nav design-6f2e7cb no-padding section-row-has-fill site-inner-container design-f46b441">
               <ContainerRow className="align-items-center">
                 <Column className="flex-1">
-                  <Link aria-label="+971504472373" className="site-sicon-box-link" href="tel:+971504472373">
+                  <Link aria-label="+966551750906" className="site-sicon-box-link" href="tel:+966551750906">
                     <div className="site-sicon-box design-6b47780 custom-icon-weight mb-0 design-4bca9d1 style_1 default-icon">
                       <div className="site-sicon-default">
                         <div className="site-just-icon-wrapper site-icon none tw:text-white! tw:text-[16.8px]! tw:mr-[8px]!">
@@ -126,12 +127,12 @@ export function Header() {
                         </div>
                       </div>
                       <div className="site-sicon-header">
-                        <h6 className="site-sicon-title">+971504472373</h6>
+                        <h6 className="site-sicon-title">+966551750906</h6>
                       </div>
                     </div>
                   </Link>
                   <span className="separator d-none d-sm-block tw:[border-left-width:1px]! tw:h-[16px]! tw:[border-left-color:rgba(255,255,255,0.25)]!" />
-                  <Link aria-label="cr@hni.ae" className="site-sicon-box-link" href="mailto:cr@hni.ae">
+                  <Link aria-label="cr@hni.com.sa" className="site-sicon-box-link" href="mailto:cr@hni.com.sa">
                     <div className="site-sicon-box design-a5fd961 custom-icon-weight mb-0 design-4bca9d1 style_1 default-icon">
                       <div className="site-sicon-default">
                         <div className="site-just-icon-wrapper site-icon none tw:text-white! tw:text-[16.8px]! tw:mr-[8px]!">
@@ -139,7 +140,7 @@ export function Header() {
                         </div>
                       </div>
                       <div className="site-sicon-header">
-                        <h6 className="site-sicon-title">cr@hni.ae</h6>
+                        <h6 className="site-sicon-title">cr@hni.com.sa</h6>
                       </div>
                     </div>
                   </Link>
@@ -151,21 +152,21 @@ export function Header() {
                       className="share-youtube"
                       href="https://www.youtube.com/@HNI-Learning"
                       aria-label="Youtube"
-                    ></Link>
+                    ></Link>{" "}
                     <Link
                       target="_blank"
                       rel="nofollow noopener noreferrer"
                       className="share-instagram"
                       href="https://www.instagram.com/human_network_international/"
                       aria-label="Instagram"
-                    ></Link>
+                    ></Link>{" "}
                     <Link
                       target="_blank"
                       rel="nofollow noopener noreferrer"
                       className="share-linkedin"
                       href="http://www.linkedin.com/company/hni-training-&amp;-coaching"
                       aria-label="LinkedIn"
-                    ></Link>
+                    ></Link>{" "}
                   </div>
                 </Column>
                 <Column className="flex-auto d-none d-md-block">
@@ -174,7 +175,7 @@ export function Header() {
                     className="design-5c2e8da secondary-menu main-menu mega-menu menu-hover-line menu-hover-underline show-arrow"
                   >
                     <li className="menu-item narrow">
-                      <Link href="/gallery/">Gallery</Link>
+                      <Link href="/media/">Studio</Link>
                     </li>
                     <li className="menu-item narrow">
                       <Link href="/blog/">Blog</Link>
@@ -189,14 +190,15 @@ export function Header() {
             <div className="section-row layout-row top-row header-main design-6239f40 no-padding section-row-has-fill site-inner-container design-f46b441">
               <ContainerRow className="align-items-center">
                 <Column className="flex-auto design-afcf430">
-                  <div className="logo">
+                  <div className="logo logo-transition">
                     <Link aria-label="Site Logo" href="/" rel="home">
                       <Image
+                        unoptimized
                         className="img-responsive standard-logo retina-logo"
                         width={1024}
                         height={327}
                         src="/media/2025/03/Chosen-logo-ai-1-e1678902838330-1024x327-1.png"
-                        alt="HNI UAE"
+                        alt="HNI Saudi Arabia"
                       />
                     </Link>
                   </div>
@@ -246,6 +248,7 @@ export function Header() {
                                           />
                                         </div>
                                         <Image
+                                          unoptimized
                                           alt="All Services"
                                           width={1600}
                                           height={1600}
@@ -362,6 +365,7 @@ export function Header() {
                                           />
                                         </div>
                                         <Image
+                                          unoptimized
                                           alt=""
                                           width={1392}
                                           height={1696}
@@ -466,6 +470,7 @@ export function Header() {
                                           />
                                         </div>
                                         <Image
+                                          unoptimized
                                           alt=""
                                           width={928}
                                           height={1152}
@@ -510,7 +515,7 @@ export function Header() {
                     </li>
                     <li className="menu-item menu-item-has-children has-sub narrow">
                       <Link prefetch={false} href="#">
-                        Media
+                        Insights
                       </Link>
                       <div className="popup">
                         <div className="inner">
@@ -521,7 +526,7 @@ export function Header() {
                       </div>
                     </li>
                   </ul>
-                  <div className="ui-btn3-container butGetQuote ui-btn3-inline design-3a4ffa1 ui-do_btn">
+                  <div className="ui-btn3-container butGetQuote ui-btn3-left design-3a4ffa1 ui-do_btn">
                     <Link
                       className="ui-btn3 ui-btn3-shape-round btn-hover-text-effect hover-text-switch-up btn btn-md btn-primary"
                       href="/get-in-touch/"
@@ -531,7 +536,7 @@ export function Header() {
                       </span>
                     </Link>
                   </div>
-                  <div className="searchform-popup search-popup design-af931ff mt-1 me-1 me-sm-3 search-popup-center simple-popup simple-search-layout search-dropdown search-rounded">
+                  <div className="searchform-popup search-popup design-d5cd24b mt-1 me-1 me-sm-3 simple-popup simple-search-layout search-dropdown search-rounded">
                     <Link prefetch={false} className="search-toggle" role="button" aria-label="Search Toggle" href="#">
                       <i className="site-icon-magnifier" />
                       <span className="search-text">Search</span>
@@ -561,7 +566,7 @@ export function Header() {
                     aria-label="Mobile Menu"
                     aria-expanded="false"
                     href="#"
-                    className="mobile-toggle"
+                    className="mobile-toggle design-b3aff91"
                   >
                     <i className="fas fa-bars" />
                   </Link>
@@ -715,7 +720,7 @@ export function MobileMenu() {
                 </li>
                 <li className="menu-item menu-item-has-children has-sub">
                   <Link prefetch={false} href="#">
-                    Media
+                    Insights
                   </Link>
                   <span tabIndex={0} aria-label="Open Submenu" className="arrow" role="button" />
                   <ul className="sub-menu">
@@ -727,7 +732,7 @@ export function MobileMenu() {
             <div role="tabpanel" className="menu-wrap tab-pane" data-tab="menu-secondary">
               <ul id="menu-quick-links-1" className="mobile-menu accordion-menu">
                 <li className="menu-item">
-                  <Link href="/gallery/">Gallery</Link>
+                  <Link href="/media/">Studio</Link>
                 </li>
                 <li className="menu-item">
                   <Link href="/blog/">Blog</Link>

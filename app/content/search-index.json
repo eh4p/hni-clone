@@ -1,1424 +1,1484 @@
 [
   {
-    "title": "HNI: Human Network International",
-    "href": "/about/",
-    "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
-  },
-  {
-    "title": "HNI Awards & Recognition | Learning and Development UAE",
-    "href": "/awards/",
-    "image": "",
-    "description": "HNI's awards and recognition, including Visionary of the Year 2025 by Entrepreneur Middle East and best use of technology to drive learning."
-  },
-  {
-    "title": "HNI Blog | Corporate Training & HR Insights for the UAE",
-    "href": "/blog/",
-    "image": "",
-    "description": "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region."
-  },
-  {
-    "title": "10 Skills Every Employee Should Master | HNI",
-    "href": "/blog/10-skills-every-employee-should-master-and-how-corporate-training-makes-it-happen/",
-    "image": "/media/2024/10/10-Skills-Every-Employee-Should-Master—And-How-Corporate-Training-Makes-It-Happen.png",
-    "description": "Employees need more than technical expertise. Discover 10 skills every employee should master, from communication and time management to problem-solving."
-  },
-  {
-    "title": "4 Training Programs to Empower Millennial Employees | HNI",
-    "href": "/blog/4-innovative-training-programs-to-empower-your-new-millennial-employees/",
-    "image": "/media/2024/10/4-Innovative-Training-Programs-to-Empower-Your-New-Millennial-Employees.png",
-    "description": "Training new hires helps them integrate and contribute. Four training programs for millennial employees, from business etiquette to public speaking."
-  },
-  {
-    "title": "20 Advanced Excel Formulas Every Professional Needs | HNI",
-    "href": "/blog/advanced-excel-formulas-professionals/",
-    "image": "/media/2026/12/image-9.jpg",
-    "description": "20 advanced Excel formulas with examples: XLOOKUP, IFS, TEXTSPLIT, NETWORKDAYS, FILTER, SUMIFS and more, plus when to move to Power BI."
-  },
-  {
-    "title": "Leadership Training & Team Building for Stronger Teams | HNI",
-    "href": "/blog/beyond-the-classroom-how-leadership-training-and-team-building-strengthen-corporate-teams/",
-    "image": "/media/2025/04/2-2-1024x576-1.jpg",
-    "description": "Training alone isn't enough. See how team building reinforces leadership training by improving communication, collaboration and quick thinking."
-  },
-  {
-    "title": "Build a Productive Workforce With HNI Training",
-    "href": "/blog/build-a-productive-workforce-with-hni/",
-    "image": "/media/2026/07/Stop-Chasing-Deadlines-Build-a-Productive-Workforce-with-HNIs-Time-Management-Training-Course-Duba.png",
-    "description": "Why do teams keep missing deadlines? From poor planning to unclear ownership, see what holds a workforce back and how to build a productive one."
-  },
-  {
-    "title": "Annual Leave Calculation UAE: Part-Time Employees Guide | HNI",
-    "href": "/blog/calculating-annual-leave-for-part-time-employees/",
-    "image": "/media/2026/01/Calculating-Annual-Leave-for-Part-Time-Employees-in-UAE-Step-by-Step.webp",
-    "description": "Annual leave calculation in the UAE for part-time employees: the prorata formula, worked examples and common mistakes HR teams should avoid."
-  },
-  {
-    "title": "Best Training Programs: What Sets Them Apart | HNI",
-    "href": "/blog/companies-with-best-training-and-development-programs-what-sets-them-apart/",
-    "image": "/media/2026/04/companies-with-best-training-and-development-1-2.jpg",
-    "description": "What sets companies with the best training and development programs apart: retaining and empowering talent, building leaders and staying competitive."
-  },
-  {
-    "title": "Public Speaking Courses in Dubai for Your Team | HNI",
-    "href": "/blog/conquering-the-stage-how-public-speaking-courses-in-dubai-can-empower-your-team/",
-    "image": "/media/2024/08/Conquering-the-Stage-How-Public-Speaking-Courses-in-Dubai-Can-Empower-Your-Team.webp",
-    "description": "Public speaking courses in Dubai go beyond stage fright. See how training tailored to every level helps your team communicate with confidence."
-  },
-  {
-    "title": "Corporate Training Myths Busted: What Really Works | HNI",
-    "href": "/blog/corporate-training-myths-busted-what-really-works-in-building-a-great-team/",
-    "image": "/media/2026/04/Corporate-Training-Myths-Busted-What-Really-Works-in-Building-a-Great-Team-1.png",
-    "description": "Corporate training myths busted: training is not one-size-fits-all, one workshop is not enough and it is not only for new employees."
-  },
-  {
-    "title": "Courses to Take If You Aspire to Become a CEO | HNI",
-    "href": "/blog/courses-to-take-if-you-aspire-to-become-a-ceo/",
-    "image": "/media/2026/04/Courses-to-Take-if-You-Aspire-to-Become-a-CEO.png",
-    "description": "Becoming a CEO takes leadership and strategic thinking. Explore courses to take, from business administration and agile management to operations."
-  },
-  {
-    "title": "Creative Thinking Techniques for Work: 10 Methods | HNI",
-    "href": "/blog/creative-thinking-techniques-at-work/",
-    "image": "/media/2026/12/image-7.jpg",
-    "description": "10 creative thinking techniques for work, from brainstorming and SCAMPER to Six Thinking Hats and design thinking sprints, plus culture tips."
-  },
-  {
-    "title": "15 Customer Service Skills Every Team Needs | HNI",
-    "href": "/blog/customer-service-skills-frontline-teams/",
-    "image": "/media/2026/12/image-10.jpg",
-    "description": "15 customer service skills every frontline team needs, with practical examples on listening, empathy, complaints and staying calm under pressure."
-  },
-  {
-    "title": "Employee Onboarding Process: 90-Day Plan | HNI",
-    "href": "/blog/employee-onboarding-process-90-day-plan-uae/",
-    "image": "/media/2026/12/image-6.jpg",
-    "description": "Employee onboarding process: a 90-day plan for UAE companies with a copyable checklist, the manager's role and ways to measure onboarding success."
-  },
-  {
-    "title": "From Employee Development to Business Performance | HNI",
-    "href": "/blog/from-employee-development-to-business-performance/",
-    "image": "/media/2026/07/LD-Consulting-in-UAE-From-Employee-Development-to-Business-Performanc.png",
-    "description": "Signs your company needs L&D consulting, from flat performance to managers who struggle to lead, and how employee development drives results."
-  },
-  {
-    "title": "From Employee to Leader: How Training Bridges the Gap | HNI",
-    "href": "/blog/from-employee-to-leader-how-training-bridges-the-gap/",
-    "image": "/media/2024/11/From-Employee-to-Leader-How-Training-Bridges-the-Gap.png",
-    "description": "Becoming a leader takes new skills and a growth mindset. See how corporate training helps employees move from team member to leader."
-  },
-  {
-    "title": "From Theory to Practice: Applying Corporate Training | HNI",
-    "href": "/blog/from-theory-to-practice-ensuring-real-world-application-of-corporate-training/",
-    "image": "/media/2026/04/From-theory-to-practice.png",
-    "description": "Training only pays off when it is applied. Explore methods for ensuring practical application of corporate training, and how HNI bridges the gap."
-  },
-  {
-    "title": "Hanan Nagi: Helping Egyptian Women Believe in More | HNI",
-    "href": "/blog/hanan-nagi-a-story-that-makes-egyptian-women-believe-in-more/",
-    "image": "/media/2026/10/Hanan-Nagi-A-Story-That-Makes-Egyptian-Women-Believe-in-More.webp",
-    "description": "For many people, she is the Founder and CEO of HNI. She is a leader, a learning and development professional, a speaker, an entrepreneur and a woman who has built a career across the Middle East."
-  },
-  {
-    "title": "HNI Launches New Branch in Saudi Arabia",
-    "href": "/blog/hanan-nagi-founder-and-ceo-human-network-international-with-her-team/",
-    "image": "/media/2022/04/HNI_17f4a27ce1e_large.jpg",
-    "description": "Dubai-based HNI announces a new branch office in Saudi Arabia, expanding the training and consultancy firm's footprint in the region."
-  },
-  {
-    "title": "HR Consultancy Dubai: Services for Your Business | HNI",
-    "href": "/blog/high-quality-hr-consultancy-dubai-top-rated-services-for-your-business/",
-    "image": "/media/2025/07/High-Quality-HR-Consultancy-Dubai-Top-Rated-Services-for-Your-Business.jpg",
-    "description": "What a high quality HR consultancy in Dubai offers: strategic human resource consulting and core services that help your business adapt."
-  },
-  {
-    "title": "HNI Launches Metaverse Training Programme",
-    "href": "/blog/hni-launches-metaverse-training-programme/",
-    "image": "/media/2022/04/Metavers.jpg",
-    "description": "HNI announces an interactive training course that helps businesses understand the benefits and opportunities of the Metaverse."
-  },
-  {
-    "title": "HNI Wins Silver at Employee Happiness Summit Awards",
-    "href": "/blog/hni-wins-silver-prize-at-employee-happiness-summit-awards/",
-    "image": "/media/2026/04/image.jpg",
-    "description": "HNI wins the silver prize at the Employee Happiness Summit & Awards, recognizing the best use of technology to drive learning initiatives."
-  },
-  {
-    "title": "How Leadership, HR and Management Depend on Each Other | HNI",
-    "href": "/blog/how-leadership-hr-and-management-depend-on-each-other/",
-    "image": "/media/2026/04/HNI-blog-template-copy-1-1-450x231.jpg",
-    "description": "When work feels heavier than it should, the ecosystem is out of balance. See how leadership, management and HR depend on each other."
-  },
-  {
-    "title": "How to Become a Confident Public Speaker | HNI",
-    "href": "/blog/how-to-become-a-confident-public-speaker/",
-    "image": "/media/2024/10/How-to-Become-a-Confident-Public-Speaker.png",
-    "description": "Public speaking terrifies many people, but mastering it can change your personal and professional life. Learn how to become a confident speaker."
-  },
-  {
-    "title": "How to Build a Leadership Development Program | HNI",
-    "href": "/blog/how-to-build-leadership-development-program/",
-    "image": "/media/2026/12/image-5-450x231.jpg",
-    "description": "Build a leadership development program in 7 steps: define capabilities, assess leaders, choose participants, mix learning and measure behaviour change."
-  },
-  {
-    "title": "How to Measure the Success of Corporate Training | HNI",
-    "href": "/blog/how-to-measure-the-success-of-your-corporate-training-5-key-indicators/",
-    "image": "/media/2026/04/5.jpg",
-    "description": "Measure the success of your corporate training with 5 key indicators, including employee performance, engagement and feedback."
-  },
-  {
-    "title": "How to Set Up an HR Department in the UAE | HNI",
-    "href": "/blog/how-to-set-up-a-human-resources-department-in-the-uae/",
-    "image": "/media/2025/07/How-to-Set-Up-a-Human-Resources-Department-in-the-UAE.png",
-    "description": "How to set up a human resources department as your business expands: why you need a formal HR function and how to make HR a strategic partner."
-  },
-  {
-    "title": "How to Write an Employee Performance Report | HNI",
-    "href": "/blog/how-to-write-a-report-on-employee-performance-a-simple-guide-for-managers/",
-    "image": "/media/2026/04/how-to-write-a-report-on-employee-performance-1-1.jpg",
-    "description": "A simple guide for managers on writing employee performance reports: why they matter for feedback, promotions and development."
-  },
-  {
-    "title": "Corporate Learning Trends: Innovation in Training | HNI",
-    "href": "/blog/innovation-in-training-exploring-the-latest-trends-in-corporate-learning/",
-    "image": "/media/2026/04/Innovation-in-Training.png",
-    "description": "The latest trends in corporate learning: how VR, AR and AI are changing training and why innovative methods matter for staying ahead."
-  },
-  {
-    "title": "Leadership Training in Dubai: What to Know | HNI",
-    "href": "/blog/leadership-training-in-dubai/",
-    "image": "/media/2026/04/Empowering-Leaders-The-Key-to-Business-Success-in-the-UAE-1024x576-1.png",
-    "description": "Why leadership training in Dubai and the UAE is a must: build a strong leadership pipeline, sharpen decision-making and improve engagement."
-  },
-  {
-    "title": "Lean Six Sigma Green Belt: Guide & Exam | HNI",
-    "href": "/blog/lean-six-sigma-green-belt-guide/",
-    "image": "/media/2026/12/image-4.jpg",
-    "description": "Lean Six Sigma Green Belt guide: the DMAIC method, Yellow vs Green vs Black Belt, the ASQ, IASSC and CSSC exams, and the career value in the UAE."
-  },
-  {
-    "title": "List of Training Programs for Employee Development | HNI",
-    "href": "/blog/list-of-training-programs-for-employees-development-unlocking-workforce-potential/",
-    "image": "/media/2026/04/list-of-training-programsn-2.jpg",
-    "description": "A practical list of 25 training programs for employee development in the UAE, from onboarding and leadership to Emirati talent and digital skills."
-  },
-  {
-    "title": "Why Time Management Training Matters for Business | HNI",
-    "href": "/blog/mastering-time-why-time-management-training-is-essential-for-corporate-success/",
-    "image": "/media/2026/04/1.jpg",
-    "description": "The cost of poor time management, and how time management training transforms teams through prioritization techniques and better focus."
-  },
-  {
-    "title": "HR Consultancy & Training in Dubai: What's Changing | HNI",
-    "href": "/blog/navigate-the-evolving-landscape-hr-consultancy-training-in-dubai/",
-    "image": "/media/2026/04/Navigate-the-Evolving-Landscape-HR-Consultancy-Training-in-Dubai.png",
-    "description": "Why invest in HR consultancy training in Dubai, and how the role of HR consultants is evolving in a fast-changing business environment."
-  },
-  {
-    "title": "Negotiation Skills: 10 Techniques for Business | HNI",
-    "href": "/blog/negotiation-skills-business-deals/",
-    "image": "/media/2026/12/image-3.jpg",
-    "description": "Negotiation skills: 10 techniques for better business deals, including BATNA, anchoring, conditional concessions and negotiating in the Gulf."
-  },
-  {
-    "title": "HNI Opens New Office in Doha, Qatar",
-    "href": "/blog/new-branch-marks-latest-milestone-in-regional-expansion/",
-    "image": "/media/2026/04/HNI-logo-colored-e167460.png",
-    "description": "Dubai-headquartered HNI announces the latest milestone in its regional expansion with the launch of a new office in Doha, Qatar."
-  },
-  {
-    "title": "Project Management Fundamentals: Phases & Tools | HNI",
-    "href": "/blog/project-management-fundamentals/",
-    "image": "/media/2026/12/image-2.jpg",
-    "description": "Project management fundamentals: the five phases, key project roles, Waterfall vs Agile, essential tools and the learning path from CAPM to PMP."
-  },
-  {
-    "title": "30 Team Building Activities for Employees | HNI",
-    "href": "/blog/team-building-activities-for-employees/",
-    "image": "/media/2026/12/image-8.jpg",
-    "description": "30 team building activities for employees: indoor, outdoor and virtual ideas, quick icebreakers, and a step-by-step plan for running a team building day."
-  },
-  {
-    "title": "Best Corporate Training Companies in Dubai: Guide | HNI",
-    "href": "/blog/the-best-corporate-training-companies-in-dubai/",
-    "image": "/media/2026/07/How-the-Best-Corporate-Training-Companies-in-Dubai-Close-the-Training-Ga.png",
-    "description": "Comparing corporate training companies in Dubai or the UAE? Use this 10-point checklist, key questions and red flags to choose the right training partner."
-  },
-  {
-    "title": "Training Needs Analysis: Closing the Capability Gap | HNI",
-    "href": "/blog/the-capability-gap-growing-inside-uae-organizations/",
-    "image": "/media/2026/06/The-Capability-Gap-Growing-Inside-UAE-Organizations-And-Why-Its-Becoming-a-Strategic-Risk.webp",
-    "description": "How a training needs analysis helps UAE organizations find and close capability gaps: what it is, how to run one, and how it differs from skills gap analysis."
-  },
-  {
-    "title": "Busy Manager vs Effective Manager: The Difference | HNI",
-    "href": "/blog/the-difference-between-a-busy-manager-and-an-effective-one/",
-    "image": "/media/2026/04/The-Difference-Between-a-Busy-Manager-and-an-Effective-One-2.webp",
-    "description": "Busy looks productive until you look closer. The difference between a busy manager and an effective one who creates clarity for the team."
-  },
-  {
-    "title": "The Emotional Weight HR Carries Behind the Scenes | HNI",
-    "href": "/blog/the-emotional-weight-hr-carries-behind-the-scenes/",
-    "image": "/media/2026/04/The-Emotional-Weight-HR-Carries-Behind-the-Scenes.webp",
-    "description": "HR carries an emotional load most people never see. A look at the conversations HR has behind the scenes and why HR burnout looks different."
-  },
-  {
-    "title": "Future of Corporate Training in UAE: Staying Ahead | HNI",
-    "href": "/blog/the-future-of-corporate-training-in-uae-staying-ahead-in-a-competitive-market/",
-    "image": "/media/2025/04/6.jpg",
-    "description": "The growing importance of corporate training in the UAE and the trends shaping it, starting with personalized and adaptive learning."
-  },
-  {
-    "title": "The Hidden Costs of Ineffective Corporate Training | HNI",
-    "href": "/blog/the-hidden-costs-of-ineffective-corporate-training-programs/",
-    "image": "/media/2026/04/The-Hidden-Costs-of-Ineffective-Corporate-Training-Programs.png",
-    "description": "Poorly designed training can do more harm than good. The hidden costs of ineffective corporate training: lost productivity and falling morale."
-  },
-  {
-    "title": "The Hidden Execution Gap in UAE Companies | HNI",
-    "href": "/blog/the-hidden-execution-gap-in-uae-companies/",
-    "image": "/media/2026/06/The-Hidden-Execution-Gap-in-UAE-Companies-Why-Strategy-Sounds-Clear-but-Results-Still-Lag.webp",
-    "description": "In many UAE organizations, strategy is not the problem. See what the execution gap looks like and where execution starts to break down."
-  },
-  {
-    "title": "How Corporate Training Affects Employee Morale | HNI",
-    "href": "/blog/the-impact-of-corporate-training-on-employee-morale-and-company-culture/",
-    "image": "/media/2024/10/The-Impact-of-Corporate-Training-on-Employee-Morale-and-Company-Culture.png",
-    "description": "How corporate training keeps employees motivated and engaged, boosting morale and strengthening company culture."
-  },
-  {
-    "title": "Why Customer Support Training Matters for Your Team | HNI",
-    "href": "/blog/the-importance-of-giving-customer-support-training-to-your-employees/",
-    "image": "/media/2026/04/The-Importance-of-Giving-Customer-Support-Training-to-Your-Employees.png",
-    "description": "Providing top-notch products or services is important, but how your team interacts with customers may have a significant impact. This is what your employees will learn in this customer support training."
-  },
-  {
-    "title": "Why Your Team Needs Digital Awareness Training | HNI",
-    "href": "/blog/the-importance-of-giving-your-team-training-on-digital-awareness/",
-    "image": "/media/2026/04/The-Importance-of-Giving-Your-Team-Training-on-digital-awareness.png",
-    "description": "Why digital awareness training matters: help your team adapt to digital transformation and work with more efficiency and productivity."
-  },
-  {
-    "title": "How Corporate Training Is Reshaping UAE Businesses | HNI",
-    "href": "/blog/the-learning-revolution-how-corporate-training-is-reshaping-uae-businesses/",
-    "image": "/media/2026/04/7.png",
-    "description": "Why corporate training is more critical than ever for UAE businesses, from rapid shifts in business and technology to employee retention."
-  },
-  {
-    "title": "Management Training in Dubai: The Hidden Crisis | HNI",
-    "href": "/blog/the-management-crisis-nobody-talks-about-in-uae-organizations/",
-    "image": "/media/2026/06/The-Management-Crisis-Nobody-Talks-About-in-UAE-Organizations-1.webp",
-    "description": "Managers in UAE organizations are under more pressure than ever. The signs of a hidden management crisis, and what management training in Dubai should cover."
-  },
-  {
-    "title": "Corporate Learning in the UAE: Beyond Training | HNI",
-    "href": "/blog/the-new-role-of-corporate-learning-in-the-uae/",
-    "image": "/media/2026/06/The-New-Role-of-Corporate-Learning-in-the-UAE-From-Training-Programs-to-Capability-Architecture.webp",
-    "description": "How corporate learning in the UAE is shifting from one-off training programs to capability architecture, and what it means for HR and L&D leaders."
-  },
-  {
-    "title": "Corporate Training and Team Building: The Balance | HNI",
-    "href": "/blog/the-perfect-balance-how-corporate-training-and-team-building-strengthen-your-workforce/",
-    "image": "/media/2025/04/3.jpg",
-    "description": "Why corporate training alone isn't enough, the role of team building in corporate development and the top team building activities to try."
-  },
-  {
-    "title": "The Power of Soft Skills in Corporate Success | HNI",
-    "href": "/blog/the-power-of-soft-skills-emotional-intelligence-and-communication-in-corporate-success/",
-    "image": "/media/2024/10/The-Power-of-Soft-Skills.png",
-    "description": "The power of soft skills: why emotional intelligence matters and why communication is the glue that holds teams together."
-  },
-  {
-    "title": "The Power of Team Building Getaways | HNI",
-    "href": "/blog/the-power-of-team-building-getaways/",
-    "image": "/media/2026/07/Beyond-the-Meeting-Room-The-Power-of-Team-Building-Getaway.png",
-    "description": "What teams can learn during team building getaways in Dubai: communication under pressure, trust, accountability and problem-solving."
-  },
-  {
-    "title": "Choosing the Right Training Companies in Dubai | HNI",
-    "href": "/blog/the-right-training-companies-in-dubai/",
-    "image": "/media/2026/07/Your-Team-Has-Potential-The-Right-Training-Companies-in-Dubai-Helps-Unlock-i-1.png",
-    "description": "Dubai's market moves fast, workplaces are diverse and competition is high. See how to choose the right training companies in Dubai."
-  },
-  {
-    "title": "Time and Attendance Policy: UAE HR Guide + Template | HNI",
-    "href": "/blog/time-and-attendance-policy-for-employees-a-simple-guide-for-better-workplaces/",
-    "image": "/media/2026/04/time-and-attendance-policy-for-employees-image-2.jpg",
-    "description": "How to write a time and attendance policy for UAE employees: working hours, lateness, absence, hybrid work, disciplinary steps and a free template."
-  },
-  {
-    "title": "Top Corporate Training Companies in Dubai & UAE | HNI",
-    "href": "/blog/top-corporate-training-companies-dubai-uae/",
-    "image": "/media/2026/12/image-1.jpg",
-    "description": "Compare the top corporate training companies in Dubai and the UAE for 2027: what they offer, delivery formats and what to ask before you hire a provider."
-  },
-  {
-    "title": "Project Management Training Programs | HNI Blog",
-    "href": "/blog/training-programs-project-management/",
-    "image": "/media/2026/07/The-Time-Management-Training-Dubai-Reset-How-Dubai-Companies-Can-Rebuild-Better-Work-Habit.png",
-    "description": "Signs your company needs a time management reset, such as deadlines that keep moving, and what a reset means for teams in Dubai."
-  },
-  {
-    "title": "Training Your Team Like a Pro: Expert Tips | HNI",
-    "href": "/blog/training-your-team-like-a-pro-tips-from-the-experts/",
-    "image": "/media/2026/04/Training-Your-Team-Like-a-Pro-Tips-From-the-Experts.png",
-    "description": "Train your team like a pro: identify clear objectives, customize your training programs and blend theory with practical learning."
-  },
-  {
-    "title": "Turning Employee Development Into Business Growth | HNI",
-    "href": "/blog/turning-employee-development-into-business-growth/",
-    "image": "/media/2026/07/Humanity-Resources-in-Action-Turning-Employee-Development-Into-Business-Growt.png",
-    "description": "Employees are more than resources. The cost of ignoring your people, from poor communication to lost motivation, and how development drives growth."
-  },
-  {
-    "title": "Types of Leadership: 8 Styles and When to Use Them | HNI",
-    "href": "/blog/types-of-leadership-styles/",
-    "image": "/media/2026/12/image-11-450x231.jpg",
-    "description": "8 types of leadership and when each works, from transformational and servant to situational leadership, with tips to find your own style."
-  },
-  {
-    "title": "Benefits of Corporate Training & How to Measure ROI | HNI",
-    "href": "/blog/what-actually-changes-inside-a-company-after-real-corporate-training/",
-    "image": "/media/2026/06/What-Actually-Changes-Inside-a-Company-After-Real-Corporate-Training-And-Why-Most-Programs-Dont-Reach-That-Point.webp",
-    "description": "What really changes inside a company after effective corporate training, and how to measure training ROI so programs deliver results you can see."
-  },
-  {
-    "title": "What CEOs Regret Most About Corporate Training | HNI",
-    "href": "/blog/what-ceos-regret-the-most-about-corporate-trainings/",
-    "image": "/media/2024/11/What-CEOs-Regret-the-Most-About-Corporate-Trainings.png",
-    "description": "What CEOs regret most about corporate training, from lack of alignment with business goals to ignoring team-specific needs."
-  },
-  {
-    "title": "What Does an HR Consultant Do? Services & Costs | HNI",
-    "href": "/blog/what-does-an-hr-consultant-do/",
-    "image": "/media/2026/12/image.jpg",
-    "description": "What does an HR consultant do? Learn the core services, how HR consulting projects work, what they cost in the UAE and when to hire one."
-  },
-  {
-    "title": "Role of a Human Resource Manager in an Organization | HNI",
-    "href": "/blog/what-is-the-role-of-a-human-resource-manager-in-an-organization/",
-    "image": "/media/2025/07/What-Is-the-Role-of-a-Human-Resource-Manager-in-an-Organization.jpg",
-    "description": "What is the role of a human resource manager in an organization? Key responsibilities, skills and the strategic impact of HR managers, explained for UAE teams."
-  },
-  {
-    "title": "When Leadership Is Silent: Actions Speak Louder | HNI",
-    "href": "/blog/when-leadership-is-silent/",
-    "image": "/media/2026/04/FFD-new-450x231.jpg",
-    "description": "In leadership, silence is never empty. See what teams learn when leaders don't speak up, and why actions create culture faster than words."
-  },
-  {
-    "title": "Why Business Writing Matters for Professional Success | HNI",
-    "href": "/blog/why-business-writing-is-the-cornerstone-of-professional-success/",
-    "image": "/media/2026/04/Why-Business-Writing-is-the-Cornerstone-of-Professional-Success.png",
-    "description": "Why business writing is the cornerstone of professional success: the art of clear communication and a stronger professional image."
-  },
-  {
-    "title": "Why Busy Teams Still Fall Behind | HNI",
-    "href": "/blog/why-busy-teams-still-fall-behind/",
-    "image": "/media/2026/07/The-Time-Trap-Why-Busy-Teams-Still-Fall-Behin.png",
-    "description": "Why busy teams in the UAE still fall behind: how poor time management leads to missed deadlines, delayed approvals and repeated follow-ups."
-  },
-  {
-    "title": "Corporate Training in Abu Dhabi: The New Advantage | HNI",
-    "href": "/blog/why-corporate-training-in-abu-dhabi-is-the-new-competitive-advantage/",
-    "image": "/media/2026/07/Why-Corporate-Training-in-Abu-Dhabi-Is-the-New-Competitive-Advantag.png",
-    "description": "Abu Dhabi's market is changing fast. See what makes corporate training in Abu Dhabi different and why hiring alone is not enough."
-  },
-  {
-    "title": "Why Corporate Training Is Key to Thriving in the UAE | HNI",
-    "href": "/blog/why-corporate-training-is-the-key-to-thriving-in-the-uaes-business-landscape/",
-    "image": "/media/2026/04/8.jpg",
-    "description": "Why corporate training is key in the UAE's rapidly evolving business landscape, and how the rise of digital transformation raises the stakes."
-  },
-  {
-    "title": "Employee Retention Strategies Beyond Training | HNI",
-    "href": "/blog/why-employees-leave-even-when-companies-invest-in-training/",
-    "image": "/media/2026/06/Why-Employees-Leave-Even-When-Companies-Invest-in-Training.webp",
-    "description": "Why employees leave even when companies invest in training, and the employee retention strategies that work: career paths, better managers, real growth."
-  },
-  {
-    "title": "Leadership Development for Fast-Growing UAE Companies | HNI",
-    "href": "/blog/why-fast-growing-uae-companies-suddenly-outgrow-their-leaders/",
-    "image": "/media/2026/06/Why-Fast-Growing-UAE-Companies-Suddenly-Outgrow-Their-Leaders.webp",
-    "description": "Why fast-growing UAE companies outgrow their leaders, the early warning signs, and how leadership development keeps leadership in step with growth."
-  },
-  {
-    "title": "Strategic HR in Dubai: Why HR Is No Longer Just HR | HNI",
-    "href": "/blog/why-hr-in-dubai-is-no-longer-just-hr/",
-    "image": "/media/2026/06/Why-HR-in-Dubai-Is-No-Longer-Just-HR-Its-the-Engine-Behind-Organizational-Capability.webp",
-    "description": "HR in Dubai is shifting from administration to strategic HR. What strategic HR means, why it matters for UAE organizations, and how HR builds capability."
-  },
-  {
-    "title": "Leadership and Management Development Programs | HNI",
-    "href": "/blog/why-leadership-and-management-development-must-work-together/",
-    "image": "/media/2026/06/From-Vision-to-Execution-Why-Leadership-and-Management-Development-Must-Work-Together-450x231.webp",
-    "description": "Why a leadership development program should build management skills too, and how combining both helps UAE organizations turn strategy into results."
-  },
-  {
-    "title": "Leadership Training in Dubai: Why It Fails & What Works | HNI",
-    "href": "/blog/why-most-leadership-training-in-dubai-fails-to-change-organizations/",
-    "image": "/media/2026/06/Why-Most-Leadership-Training-in-Dubai-Fails-to-Change-Organizations-And-What-Actually-Works-450x231.webp",
-    "description": "Why leadership training in Dubai often fails to change organizations, and what effective programs do differently: strategy links, coaching and follow-up."
-  },
-  {
-    "title": "Corporate Training Programs That Transform Companies | HNI",
-    "href": "/blog/why-some-corporate-training-programs-transform-companies-while-others-are-forgotten-in-weeks/",
-    "image": "/media/2026/06/Why-Some-Corporate-Training-Programs-Transform-Companies-While-Others-Are-Forgotten-in-Weeks.webp",
-    "description": "Why some corporate training programs transform companies while others are forgotten within weeks, and what effective programs do differently."
-  },
-  {
-    "title": "HNI Gallery | Training Programs and Events in Pictures",
-    "href": "/gallery/",
-    "image": "",
-    "description": "Browse the HNI gallery: moments from our training programs, workshops, team building activities and events."
-  },
-  {
-    "title": "Contact HNI | Corporate Training Company in UAE",
-    "href": "/get-in-touch/",
-    "image": "",
-    "description": "Get in touch with HNI. Clients can ask about training and development solutions, and consultants and trainers can apply to work with us."
-  },
-  {
-    "title": "Best Corporate Training Companies In UAE | HNI",
     "href": "/",
+    "title": "Corporate Training Company in Saudi Arabia | HNI",
     "image": "",
-    "description": "Develop your passion in your career and learn new skills in HNI, one of the best corporate learning companies in UAE."
+    "description": "HNI delivers corporate training and HR consulting in Riyadh and across Saudi Arabia: leadership, soft skills, AI and L&D programs in Arabic and English."
   },
   {
-    "title": "HNI Vacancies and Professional Development Opportunities - HNI UAE",
-    "href": "/join-us/",
+    "href": "/about/",
+    "title": "About HNI Saudi Arabia | Corporate Training in Riyadh",
     "image": "",
-    "description": "Explore exciting HNI vacancies and join a team that fosters collaboration, learning, and professional growth."
+    "description": "HNI is a corporate training and HR consulting company with an office in Riyadh, serving organizations across Saudi Arabia since 2010 with 100+ L&D professionals."
   },
   {
-    "title": "Member Archive - HNI UAE",
-    "href": "/member/",
+    "href": "/home/",
+    "title": "Home-7 - HNI Saudi Arabia",
     "image": "",
     "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/ar/",
+    "title": "Corporate Training Company in Saudi Arabia | HNI",
+    "image": "",
+    "description": "HNI delivers corporate training and HR consulting in Riyadh and across Saudi Arabia: leadership, soft skills, AI and L&D programs in Arabic and English."
+  },
+  {
+    "href": "/awards/",
+    "title": "HNI Awards | Recognition for Learning and Leadership",
+    "image": "",
+    "description": "Awards and recognition for HNI, including Employee Happiness Summit silver awards, Entrepreneur Middle East honors and the Women in Tech Award."
+  },
+  {
+    "href": "/blog/",
+    "title": "Blog - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/blog/being-the-smartest-in-the-room-is-no-longer-enough-for-leaders-in-saudi-organizations/",
+    "title": "Being the Smartest in the Room Is No Longer Enough for Leaders in Saudi Organizations | HNI Saudi Arabia",
+    "image": "/media/2026/12/Being-the-Smartest-in-the-Room-Is-No-Longer-Enough.jpg-scaled-1.jpeg",
+    "description": "One reason leadership development is difficult is that it touches identity. Many leaders built their careers on being the expert. Letting go of that role can feel like losing value."
+  },
+  {
+    "href": "/blog/communication-skills/",
+    "title": "4 Innovative Training Programs to Empower Your New Millennial Employees",
+    "image": "/media/2026/12/4-Innovative-Training-Programs-to-Empower-Your-New-Millennial-Employees.webp",
+    "description": "Training new hires is key to ensuring they integrate smoothly into your company and contribute to its growth."
+  },
+  {
+    "href": "/blog/communication-skills-course/",
+    "title": "From Employee to Leader: How Training Bridges the Gap",
+    "image": "/media/2026/12/From-Employee-to-Leader-How-Training-Bridges-the-Gap.png",
+    "description": "Becoming a leader involves a unique set of skills and a growth mentality in addition to technical expertise."
+  },
+  {
+    "href": "/blog/conquering-the-stage-how-public-speaking-courses-in-dubai-can-empower-your-team/",
+    "title": "Conquering the Stage: How Public Speaking Courses in Dubai Can Empower Your Team - HNI Saudi Arabia",
+    "image": "/media/2024/08/Conquering-the-Stage-How-Public-Speaking-Courses-in-Dubai-Can-Empower-Your-Team.webp",
+    "description": ""
+  },
+  {
+    "href": "/blog/corporate-companies-in-saudi-arabia/",
+    "title": "How Corporate Training is Reshaping Saudi Arabia Businesses",
+    "image": "/media/2026/12/The-Learning-Revolution-How-Corporate-Training-is-Reshaping-UAE-Businesses.png",
+    "description": "The business world is changing at a rate never seen before. Corporate companies in Saudi Arabia are realizing that investing in employee growth is not only beneficial but also crucial in a business environment that is constantly changing."
+  },
+  {
+    "href": "/blog/corporate-training/",
+    "title": "The Hidden Costs of Ineffective Corporate Training Programs",
+    "image": "/media/2026/12/The-Hidden-Costs-of-Ineffective-Corporate-Training-Programs.png",
+    "description": "Corporate training is a vital investment for any organization, but poorly designed training programs can do more harm than good."
+  },
+  {
+    "href": "/blog/corporate-training-2/",
+    "title": "5 Keys on How to Measure the Success of Your Corporate Training",
+    "image": "/media/2026/12/How-to-Measure-the-Success-of-Your-Corporate-Training-5-Key-Indicators.png",
+    "description": "Investing in corporate training is essential for improving employee skills, boosting productivity, and driving business success."
+  },
+  {
+    "href": "/blog/corporate-training-3/",
+    "title": "The Future of Corporate Training in UAE",
+    "image": "/media/2026/12/The-Future-of-Corporate-Training-in-UAE-Staying-Ahead-in-a-Competitive-Market.png",
+    "description": "Corporate training is now a strategic need for companies striving to stay competitive, not only as a way of employee development."
+  },
+  {
+    "href": "/blog/corporate-training-companies-in-uae/",
+    "title": "The Impact of Corporate Training on Employee Morale and Company Culture",
+    "image": "/media/2026/12/The-Impact-of-Corporate-Training-on-Employee-Morale-and-Company-Culture.png",
+    "description": "In today’s fast-paced business world, keeping employees motivated and engaged is crucial. Corporate training is among the finest ways to accomplish this."
+  },
+  {
+    "href": "/blog/corporate-training-companies-in-uae-2/",
+    "title": "Corporate Training Myths Busted: What Really Works in Building a Great Team",
+    "image": "/media/2026/12/Corporate-Training-Myths-Busted-What-Really-Works-in-Building-a-Great-Team-1.png",
+    "description": "Myths frequently undermine the potential of corporate training, despite the fact that it is essential for any organization."
+  },
+  {
+    "href": "/blog/customer-service/",
+    "title": "The Importance of Giving Customer Support Training to Your Employees",
+    "image": "/media/2026/12/The-Importance-of-Giving-Customer-Support-Training-to-Your-Employees.png",
+    "description": "In today's competitive corporate world, providing exceptional customer service is more crucial than ever."
+  },
+  {
+    "href": "/blog/digital-technologies/",
+    "title": "The Importance of Giving Your Team Training on Digital Awareness",
+    "image": "/media/2026/12/The-Importance-of-Giving-Your-Team-Training-on-digital-awareness.png",
+    "description": "Staying ahead of digital technologies is essential for businesses striving to stay competitive in today's fast-paced digital world."
+  },
+  {
+    "href": "/blog/emotional-intelligence/",
+    "title": "The Power of Soft Skills: Emotional Intelligence and Communication in Corporate Success",
+    "image": "/media/2026/12/The-Power-of-Soft-Skills-1.png",
+    "description": "In today’s hyper-competitive business landscape, technical skills can only get you so far. The real game-changers? both communication and emotional intelligence."
+  },
+  {
+    "href": "/blog/from-theory-to-practice-ensuring-real-world-application-of-corporate-training/",
+    "title": "From Theory to Practice: Ensuring Real-World Application of Corporate Training - HNI Saudi Arabia",
+    "image": "/media/2026/04/From-theory-to-practice.png",
+    "description": ""
+  },
+  {
+    "href": "/blog/from-vision-to-execution-why-most-business-strategies-fail/",
+    "title": "From Vision to Execution: Why Most Business Strategies Fail | HNI Saudi Arabia",
+    "image": "/media/2026/12/From-Vision-to-Execution_-Why-Most-Business-Strategies-Fail.webp",
+    "description": "Understanding why business strategies fail is the first step toward improving execution.The gap between vision and execution is not inevitable—it can be closed with the right leadership approach, clear communication, and a focus on accountability."
+  },
+  {
+    "href": "/blog/hni-launches-metaverse-training-programme/",
+    "title": "HNI launches Metaverse Training Program - HNI Saudi Arabia",
+    "image": "/media/2022/04/Metavers.jpg",
+    "description": ""
+  },
+  {
+    "href": "/blog/hni-wins-silver-prize-at-employee-happiness-summit-awards/",
+    "title": "HNI Wins Silver Prize at Employee Happiness Summit & Awards - HNI Saudi Arabia",
+    "image": "/media/2026/04/image.jpg",
+    "description": ""
+  },
+  {
+    "href": "/blog/how-great-leaders-build-high-performance-teams-that-last/",
+    "title": "How Great Leaders Build High-Performance Teams That Last | HNI Saudi Arabia",
+    "image": "/media/2026/12/How-Great-Leaders-Build-High-Performance-Teams-That-Last-scaled-1.webp",
+    "description": "In a world where change is constant, the ability to build and sustain strong teams is one of the most valuable leadership skills."
+  },
+  {
+    "href": "/blog/human-network-international-launches-ksa-branch/",
+    "title": "Human Network International launches KSA branch | HNI Saudi Arabia",
+    "image": "/media/2026/12/Metavers.png",
+    "description": ""
+  },
+  {
+    "href": "/blog/innovation-in-training-exploring-the-latest-trends-in-corporate-learning/",
+    "title": "Innovation in Training: Exploring the Latest Trends in Corporate Learning - HNI Saudi Arabia",
+    "image": "/media/2026/04/Innovation-in-Training.png",
+    "description": ""
+  },
+  {
+    "href": "/blog/leadership-in-saudi-organizations-is-under-pressure-even-when-no-one-says-it-out-loud/",
+    "title": "Leadership in Saudi Organizations Is Under Pressure, Even When No One Says It Out Loud",
+    "image": "/media/2026/12/Leadership-in-Saudi-Organizations-Is-Under-Pressure.jpg-scaled-1.jpeg",
+    "description": "Organizations that invest in relevant Leadership training in Saudi Arabia, grounded leadership courses, and thoughtfully designed leadership programs aren’t chasing trends."
+  },
+  {
+    "href": "/blog/leadership-training-in-saudi-arabia/",
+    "title": "Empowering Leaders: The Key to Business Success in Saudi Arabia",
+    "image": "/media/2026/12/Empowering-Leaders-The-Key-to-Business-Success-in-the-UAE.png",
+    "description": "Companies in Saudi Arabiaare realizing that great leaders are made, not born, in the constantly shifting business world of today."
+  },
+  {
+    "href": "/blog/navigate-the-evolving-landscape-hr-consultancy-training-in-dubai/",
+    "title": "Navigate the Evolving Landscape: HR Consultancy Training in Dubai - HNI Saudi Arabia",
+    "image": "/media/2026/04/Navigate-the-Evolving-Landscape-HR-Consultancy-Training-in-Dubai.png",
+    "description": ""
+  },
+  {
+    "href": "/blog/professional-email-writing/",
+    "title": "Why Business Writing is the Cornerstone of Professional Success",
+    "image": "/media/2026/12/Why-Business-Writing-is-the-Cornerstone-of-Professional-Success.png",
+    "description": "Effective communication is more than just a talent in the fast-paced business world of today; it's a superpower."
+  },
+  {
+    "href": "/blog/public-speaking-skills/",
+    "title": "How to Become a Confident Public Speaker",
+    "image": "/media/2026/12/How-to-Become-a-Confident-Public-Speaker.png",
+    "description": "Many people find public speaking to be terrifying, but if you can get the hang of it, it may change both your personal and professional life."
+  },
+  {
+    "href": "/blog/saudi-managers-are-working-nonstop-so-why-does-work-still-feel-stuck/",
+    "title": "Saudi Managers Are Working Nonstop, So Why Does Work Still Feel Stuck? | HNI Saudi Arabia",
+    "image": "/media/2026/12/Saudi-Managers-Are-Working-Nonstop.jpg-1-scaled-1.jpeg",
+    "description": "Strong change management training gives managers language, framing, and confidence. It helps them lead change instead of absorbing frustration."
+  },
+  {
+    "href": "/blog/sharpen-your-sales-edge-why-sales-training-in-dubai-is-essential-for-success/",
+    "title": "Sharpen Your Sales Edge",
+    "image": "/media/2026/12/Sharpen-your-sales-edge.png",
+    "description": "Dubai, a hub of international trade and business, is known for its skill in closing deals. Having a competitive advantage is crucial in this fast-paced metropolis, particularly for those in sales."
+  },
+  {
+    "href": "/blog/strategic-thinking/",
+    "title": "Courses to Take if You Aspire to Become a CEO",
+    "image": "/media/2026/12/Courses-to-Take-if-You-Aspire-to-Become-a-CEO.png",
+    "description": "Becoming a CEO is a journey that calls for leadership, multidisciplinary experience, and strategic thinking."
+  },
+  {
+    "href": "/blog/strategic-thinking-in-uncertain-times-a-guide-for-decision-makers/",
+    "title": "Strategic Thinking in Uncertain Times: A Guide for Decision-Makers | HNI Saudi Arabia",
+    "image": "/media/2026/12/Strategic-Thinking-in-Uncertain-Times-A-Guide-for-Decision-Makers.webp",
+    "description": "Traditional strategic planning often assumes stability and predictability. Leaders create detailed long-term plans based on past data and expected trends."
+  },
+  {
+    "href": "/blog/team-building-activities/",
+    "title": "What CEOs Regret the Most About Corporate Trainings",
+    "image": "/media/2026/12/What-CEOs-Regret-the-Most-About-Corporate-Trainings.png",
+    "description": "Investing in employee training is critical for long-term success, yet many CEOs admit to regrets about how they’ve approached it."
+  },
+  {
+    "href": "/blog/the-future-of-leadership-7-skills-every-executive-must-master/",
+    "title": "The Future of Leadership: 7 Skills Every Executive Must Master in 2026 | HNI Saudi Arabia",
+    "image": "/media/2026/12/The-Future-of-Leadership-7-Skills-Every-Executive-Must-Master-in-2026-1-scaled-1.webp",
+    "description": "Companies that prioritize leadership development are more likely to retain top talent and maintain a competitive edge."
+  },
+  {
+    "href": "/blog/the-growing-gap-between-hr-strategy-and-employee-reality-in-saudi-organizations/",
+    "title": "The Growing Gap Between HR Strategy and Employee Reality in Saudi Organizations | HNI Saudi Arabia",
+    "image": "/media/2026/12/The-Growing-Gap-Between-HR-Strategy-and-Employee-Reality.jpg-scaled-1.jpeg",
+    "description": "The gap between HR strategy and employee reality is one of the most expensive problems Saudi organizations face today Not because strategies are weak, but because experience matters more than intention."
+  },
+  {
+    "href": "/blog/the-leadership-behaviors-holding-saudi-companies-back-without-anyone-noticing/",
+    "title": "The Leadership Behaviors Holding Saudi Companies Back Without Anyone Noticing | HNI Saudi Arabia",
+    "image": "/media/2026/12/The-Leadership-Behaviors-Holding-Saudi-Companies.jpg-scaled-1.jpeg",
+    "description": "This is one of the most uncomfortable truths organizations face today: Sometimes what holds them back is not poor leadership, but unexamined leadership habits. That realization is slowly reshaping leadership training in Saudi Arabia, moving the focus away from dramatic transformation and toward subtle, everyday impact."
+  },
+  {
+    "href": "/blog/the-management-blind-spot-slowing-execution-across-saudi-companies/",
+    "title": "The Management Blind Spot Slowing Execution Across Saudi Companies | HNI Saudi Arabia",
+    "image": "/media/2026/12/The-Management-Blind-Spot-Slowing-Execution.jpg-scaled-1.jpeg",
+    "description": "When leaders look closer, they often find capable people working hard, yet momentum is missing.This is where a difficult truth begins to surface:execution isn’t slowing because people lack effort, it’s slowing because managers are operating with a blind spot they don’t know they have"
+  },
+  {
+    "href": "/blog/time-management/",
+    "title": "10 Skills Every Employee Should Master—And How Corporate Training Makes It Happen",
+    "image": "/media/2026/12/10-Skills-Every-Employee-Should-Master—And-How-Corporate-Training-Makes-It-Happen.png",
+    "description": "Employees need more than just technical expertise to succeed in the fast-paced world of today."
+  },
+  {
+    "href": "/blog/training-programs/",
+    "title": "Training Your Team Like a Pro: Tips From the Experts",
+    "image": "/media/2026/12/Training-Your-Team-Like-a-Pro-Tips-From-the-Experts.png",
+    "description": "Employee training is a strategic investment in the future of your business, not just a task to be completed."
+  },
+  {
+    "href": "/blog/what-breaks-first-in-saudi-organizations-when-managers-arent-properly-developed/",
+    "title": "What Breaks First in Saudi Organizations When Managers Aren’t Properly Developed | HNI Saudi Arabia",
+    "image": "/media/2026/12/What-Breaks-First-in-Saudi-Organizations.jpg-scaled-1.jpeg",
+    "description": "Managers are expected to carry these changes while maintaining performance.When managers aren’t supported through change management training, change becomes something to survive rather than lead. Managers start protecting their teams emotionally by slowing things down, not out of resistance, but out of care."
+  },
+  {
+    "href": "/blog/why-hr-in-saudi-arabia-is-expected-to-fix-problems-it-didnt-create/",
+    "title": "Why HR in Saudi Arabia Is Expected to Fix Problems It Didn’t Create | HNI Saudi Arabia",
+    "image": "/media/2026/12/Why-HR-in-Saudi-Arabia-Is-Expected-to-Fix.jpg-scaled-1.jpeg",
+    "description": "This is one of the reasons leadership development coaching has become so critical. When leaders understand how their decisions ripple through people systems, fewer problems are passed downstream to HR"
+  },
+  {
+    "href": "/blog/why-hr-often-sees-organizational-problems-long-before-leadership-does-in-saudi-companies/",
+    "title": "Why HR Often Sees Organizational Problems Long Before Leadership Does in Saudi Companies | HNI Saudi Arabia",
+    "image": "/media/2026/12/Why-HR-Often-Sees-Organizational-Problems-Long-Before-Leadership-Does.jpg-scaled-1.webp",
+    "description": "This is one of the least acknowledged realities of organizational life, and one of the most important reasons human resource consulting has evolved beyond policy and compliance."
+  },
+  {
+    "href": "/blog/why-leadership-hr-and-management-training-must-be-designed-together-in-saudi-arabia/",
+    "title": "Why Leadership, HR, and Management Training Must Be Designed Together in Saudi Arabia | HNI Saudi Arabia",
+    "image": "/media/2026/12/Why-Leadership-HR-and-Management-Training.jpg-scaled-1.webp",
+    "description": "Yet training is often delivered as if they operate independently. Leadership programs talk about vision and influence. Management programs focus on execution and control.HR programs emphasize policies, processes, and frameworks."
+  },
+  {
+    "href": "/blog/why-saudi-organizations-no-longer-look-for-training-they-look-for-partners/",
+    "title": "Why Saudi Organizations No Longer Look for Training, They Look for Partners",
+    "image": "/media/2026/12/Why-Saudi-Organizations-No-Longer-Look-for-Training-They-Look-for-Partners.jpg-scaled-1.jpeg",
+    "description": "This shift is quietly redefining how organizations evaluate corporate training companies and why reputation, depth, and partnership matter more than ever."
+  },
+  {
+    "href": "/blog/why-sending-employees-to-training-without-changing-the-organization-rarely-works-in-saudi-arabia/",
+    "title": "Why Sending Employees to Training Without Changing the Organization Rarely Works in Saudi Arabia | HNI Saudi Arabia",
+    "image": "/media/2026/12/Why-Sending-Employees-to-Training-Without-Changing-the-Organization.jpg-scaled-1.webp",
+    "description": "In many Saudi organizations, Employee training is treated as a solution. A gap appears. Performance dips. Engagement weakens. So people are sent to training. Leadership programs. Management workshops. Business training courses focused on skills and behavior. People return motivated. They speak a new language. They want to do things differently."
+  },
+  {
+    "href": "/faq/",
+    "title": "FAQs Archive - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/faqs/",
+    "title": "FAQs | Corporate Training in Saudi Arabia | HNI",
+    "image": "",
+    "description": "Answers to common questions about HNI corporate training in Saudi Arabia: locations, Arabic delivery, customization, in-house and online programs."
+  },
+  {
+    "href": "/faq/1-tristique-sit-amet-condim-vel/",
+    "title": "1 - Tristique sit amet condim vel? - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/faq/2-cras-a-elit-sit-amet-leo-accumsan/",
+    "title": "2 - Cras a elit sit amet leo accumsan? - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/faq/3-hel-officitur-felis-ultricis-nan/",
+    "title": "3 - Hel officitur felis ultricis nan? - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/faq/4-wuspaisse-hendreirit-vehicula-leo/",
+    "title": "4 - Wuspaisse hendreirit vehicula leo? - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/faq/5-lintegers-aliquet-ullamcorper-dollor-quis-sollic-tudin/",
+    "title": "5 – Lintegers aliquet ullamcorper dollor, quis sollic tudin? - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/get-in-touch/",
+    "title": "Contact HNI Saudi Arabia | Training Company in Riyadh",
+    "image": "",
+    "description": "Contact HNI in Riyadh for corporate training, HR consulting and learning solutions. Call or WhatsApp +966 55 175 0906 or email cr@hni.com.sa."
+  },
+  {
+    "href": "/hni-services/",
+    "title": "HR and Learning Solutions in Saudi Arabia | HNI",
+    "image": "",
+    "description": "HNI solutions in KSA: training needs analysis, HR consulting, assessment centers, coaching, team building, onboarding, e-learning, gamification and L&D academies."
+  },
+  {
+    "href": "/join-us/",
+    "title": "Careers at HNI | Join Our Team in Saudi Arabia",
+    "image": "",
+    "description": "Join HNI as a freelance trainer, consultant or intern. A growing team built on collaboration, continuous learning and professional development."
+  },
+  {
+    "href": "/media/",
+    "title": "Media Gallery | HNI Training Programs and Events",
+    "image": "",
+    "description": "Photos from HNI training programs, workshops, team building events and youth camps for organizations in Saudi Arabia and the region."
+  },
+  {
+    "href": "/member/",
+    "title": "Member Archive - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/abdallah-ramzy/",
+    "title": "Abdallah Ramzy - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/abdullah-alduraywish/",
+    "title": "Abdullah Alduraywish - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "Andrew Mayo, Board Advisor | HNI",
+    "href": "/member/ahmed-rabie/",
+    "title": "Ahmed Rabie - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/amira-gohnim/",
+    "title": "Amira Gohnim - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/amr-abdelaziz/",
+    "title": "Amr Abdelaziz - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/andrew-mayo/",
-    "image": "/media/2025/07/88.jpg",
-    "description": "Andrew Mayo, Board Advisor at HNI, has many years of experience developing people and organizations, including as a Leader of Learning."
+    "title": "Andrew Mayo - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/member/asmaa-refaat/",
+    "title": "Asmaa Refaat - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/avainsh-iyer/",
+    "title": "Avainsh Iyer - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/aya-emad/",
+    "title": "Aya Emad - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/ayman-rizk/",
+    "title": "Ayman Rizk - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/engy-barakat/",
+    "title": "Engy Barakat - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "Hanan Nagi, Founder & CEO | HNI",
+    "href": "/member/geroge-mourkus/",
+    "title": "Geroge Mourkus - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/hanan-nagi/",
-    "image": "/media/2022/04/1121.jpg",
-    "description": "Hanan Nagi, CEO of HNI, is a renowned expert in human resources and learning and development with over 20 years of experience."
+    "title": "HANAN NAGI - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
     "href": "/member/heba-mohamed/",
+    "title": "Heba Mohamed - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/member/hend-hegazy/",
+    "title": "Hend Hegazy - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/hosam-fawzy/",
+    "title": "Hosam Fawzy - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/member/mai-sami/",
+    "title": "Mai Sami - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/marwa-samy/",
+    "title": "Marwa Samy - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
     "href": "/member/marwan-aboleila/",
+    "title": "Marwan Aboleila - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
     "href": "/member/maryam-elgaby/",
+    "title": "Maryam Elgaby - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
     "href": "/member/menna-nashaat/",
+    "title": "Menna Nashaat - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/member/merna-medhat/",
+    "title": "Merna Medhat - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/merna-terny/",
+    "title": "Merna Terny - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/mohamed-abdallah/",
+    "title": "Mohamed Abdallah - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/mohamed-gamal/",
+    "title": "Mohamed Gamal - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/mona-shaheen/",
+    "title": "Mona Shaheen - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
+    "href": "/member/nadia-ali/",
+    "title": "Nadia Ali - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/member/nermin-abdelnaser/",
+    "title": "Nermin Abdelnaser - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI: Human Network International",
     "href": "/member/nevine-mohamed/",
+    "title": "Nevine Mohamed - HNI Saudi Arabia",
     "image": "",
-    "description": "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI."
+    "description": ""
   },
   {
-    "title": "HNI News | Company Updates and Announcements",
+    "href": "/member/rasha-ghazi/",
+    "title": "Rasha Ghazi - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/salma-adel/",
+    "title": "Salma Adel - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/sara-sadat/",
+    "title": "Sara Sadat - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/shahenda-elghndokly/",
+    "title": "Shahenda Elghndokly - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/shatha-alhashmi/",
+    "title": "Shatha Alhashmi - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/tarinm-adel/",
+    "title": "Tarinm Adel - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/member/youstena-youssef/",
+    "title": "Youstena Youssef - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/news/",
+    "title": "HNI News | Updates From HNI Saudi Arabia",
     "image": "",
-    "description": "The latest news from HNI: company updates, new offices, awards and announcements."
+    "description": "Latest news from HNI: company announcements, awards and updates from our corporate training team in Riyadh and across the region."
   },
   {
-    "title": "Our Clients | 350+ Organizations Trust HNI",
+    "href": "/newwwww/",
+    "title": "newwwww - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/our-clients/",
+    "title": "Our Clients | Organizations That Trust HNI in KSA",
     "image": "",
-    "description": "Join 350+ clients who trust HNI for corporate training and learning and development solutions across the UAE and the region."
+    "description": "HNI clients in Saudi Arabia include SABIC, stc, Maaden, Al Rajhi Bank, SDAIA, GACA, Riyadh Airports and more, alongside leading organizations across the region."
   },
   {
-    "title": "Our Offices | HNI's offices across Egypt, UAE, KSA, and Qatar",
     "href": "/our-offices/",
+    "title": "HNI Offices | Riyadh Office and Regional Network",
     "image": "",
-    "description": "Empower your workforce across the region! HNI offers accessible corporate training solutions with offices across Egypt, the UAE, KSA, and Qatar"
+    "description": "Visit HNI in Al Narjis, Riyadh. Our Saudi office is supported by regional offices in the UAE, Egypt and Qatar, with operations in Oman, Kuwait, Iraq and the USA."
   },
   {
-    "title": "HNI Podcast | Watch and Listen to Every Episode",
-    "href": "/podcast/",
+    "href": "/podcasts/",
+    "title": "HNI Podcast | Leadership and Learning Conversations",
     "image": "",
-    "description": "The HNI Podcast: episodes featuring Nicholas Ashkar, Hanan Nagi, Moe Ash and more guests."
+    "description": "Watch the HNI Podcast: conversations with leaders and learning experts on leadership, L&D, workplace culture and the future of work."
   },
   {
-    "title": "Learning & Development Services in UAE | HNI",
+    "href": "/portfolio/",
+    "title": "Portfolios Archive - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/portfolio/hni-services/",
+    "title": "HNI Services - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/service/",
+    "title": "Services Archive - HNI Saudi Arabia",
     "image": "",
-    "description": "Explore HNI's learning and development services in the UAE: HR consultancy, coaching, e-learning, assessment centers, team building and more."
+    "description": ""
   },
   {
-    "title": "Assessment Centers",
     "href": "/service/assessment-centers/",
-    "image": "/media/2026/10/assessment-01-featured.webp",
-    "description": "HNI assessment centers help organizations assess talent with more clarity, fairness and confidence. Assessment and development centres in the UAE."
+    "title": "Assessment Centers in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/assessment-01-featured-560x560.webp",
+    "description": "Assessment and development centers in Saudi Arabia for hiring, promotion and succession, using international psychometric tools and expert assessors."
   },
   {
-    "title": "Coaching",
     "href": "/service/coaching/",
-    "image": "/media/2026/10/coaching-01-featured.webp",
-    "description": "Executive coaching in Dubai and the UAE from HNI. We help leaders, managers and high-potential employees build clearer thinking and leadership impact."
+    "title": "Executive Coaching in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/coaching-01-featured-560x560.webp",
+    "description": "Executive and leadership coaching in Riyadh for graduates, new managers and senior leaders, delivered by certified HNI coaches in Arabic or English."
   },
   {
-    "title": "Content Design and Gamifications​",
     "href": "/service/content-design-and-gamifications/",
-    "image": "/media/2026/10/content-design-01-featured.webp",
-    "description": "HNI designs learning content and gamified experiences that make training easier to understand, practice and remember. Gamification services in the UAE."
+    "title": "Training Content Design & Gamification | HNI KSA",
+    "image": "/media/2026/10/content-design-01-featured-560x560.webp",
+    "description": "HNI designs training content, simulations and gamified learning for Saudi organizations, in Arabic and English, from facilitator guides to serious games."
   },
   {
-    "title": "E-Learning",
     "href": "/service/e-learning/",
-    "image": "/media/2026/10/e-learning-01-featured.webp",
-    "description": "HNI builds e-learning solutions around real business needs: digital training that is easy to access, simple to follow and useful on the job."
+    "title": "E-Learning Solutions in Saudi Arabia | HNI",
+    "image": "/media/2026/10/e-learning-01-featured-560x560.webp",
+    "description": "Custom e-learning courses in Arabic and English for Saudi organizations: onboarding, compliance, leadership and soft skills, built by HNI in Riyadh."
   },
   {
-    "title": "HR Consultancy",
     "href": "/service/hr-consulting/",
-    "image": "/media/2026/10/hr-consultancy-01-featured.webp",
-    "description": "HR consultancy in Dubai and the UAE. HNI's HR consulting services cover competency frameworks, performance management, succession and workforce planning."
+    "title": "HR Consultancy in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/hr-consultancy-01-featured-560x560.webp",
+    "description": "HR consulting in Riyadh for organization design, competency frameworks, performance management, succession and employee engagement, by HNI."
   },
   {
-    "title": "L&D Academy",
     "href": "/service/ld-academy/",
-    "image": "/media/2026/10/ld-academy-01-featured.webp",
-    "description": "HNI helps large organizations set up their own internal learning, sales or leadership academies, partnering with you through the entire process."
+    "title": "Corporate Academy Setup in Saudi Arabia | HNI",
+    "image": "/media/2026/10/ld-academy-01-featured-560x560.webp",
+    "description": "HNI helps Saudi organizations set up internal L&D, sales and leadership academies, and markets L&D programs so employees enroll and engage."
   },
   {
-    "title": "Onboarding Programs",
     "href": "/service/onboarding-programs/",
-    "image": "/media/2026/10/onboarding-01-featured.webp",
-    "description": "Employee onboarding programs from HNI that help new hires feel welcomed, guided and ready to start with confidence. Build an onboarding process that works."
+    "title": "Employee Onboarding Programs in Saudi Arabia | HNI",
+    "image": "/media/2026/10/onboarding-01-featured-560x560.webp",
+    "description": "HNI designs employee onboarding programs for Saudi organizations: welcome journeys, graduate onboarding, manager toolkits and digital onboarding."
   },
   {
-    "title": "Team Building",
     "href": "/service/team-building/",
-    "image": "/media/2025/06/Team-Building.png",
-    "description": "Team building activities and retreats in Dubai and the UAE. HNI helps teams strengthen connections, build trust and improve collaboration."
+    "title": "Corporate Team Building in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2025/06/Team-Building-560x560.png",
+    "description": "Corporate team building activities in Riyadh and across Saudi Arabia: skills-based, personality-based and team bonding programs designed by HNI."
   },
   {
-    "title": "Training Needs Analysis",
     "href": "/service/training-needs-analysis/",
-    "image": "/media/2026/07/Training-Needs-Analysis-2.png",
-    "description": "Training needs analysis from HNI: know what your teams really need to learn before you build the course, and base training on real skill gaps."
+    "title": "Training Needs Analysis in Saudi Arabia | HNI",
+    "image": "/media/2026/07/Training-Needs-Analysis-2-560x560.png",
+    "description": "HNI runs training needs analysis for Saudi organizations, using surveys, interviews and competency data to build a focused, evidence-based training plan."
   },
   {
-    "title": "Youth Camps",
     "href": "/service/youth-camps/",
-    "image": "/media/2026/07/magnific_all-people-in-every-image-are-teenagers_SytzbhwUb8-e1794587444148.png",
-    "description": "HNI youth camps combine interactive workshops and hands-on activities that help young learners build communication, teamwork and presentation skills."
+    "title": "Youth Camps in Saudi Arabia | Summer & Winter | HNI",
+    "image": "/media/2026/10/youth-camps-kids-01-featured-560x560.webp",
+    "description": "HNI youth camps in Saudi Arabia build communication, leadership, STEM and entrepreneurship skills through hands-on, gamified summer and winter programs."
   },
   {
-    "title": "HNI Signature Tracks | Leadership Development Programs UAE",
     "href": "/signatureprograms/",
+    "title": "Signature Programs Archive - HNI Saudi Arabia",
     "image": "",
-    "description": "Explore HNI Signature Tracks: leadership development programs and skill-building journeys designed for organizations across the UAE and GCC."
+    "description": ""
   },
   {
-    "title": "Emerging Leaders Program",
+    "href": "/signatureprograms/business-essentials-bootcamps/",
+    "title": "Business Essentials Bootcamps in Saudi Arabia | HNI",
+    "image": "/media/2025/06/11-2-560x560.jpg",
+    "description": "HNI Business Essentials Bootcamps give Saudi graduates and new employees core workplace skills: communication, teamwork, problem solving and time management."
+  },
+  {
     "href": "/signatureprograms/emerging-leaders-program/",
-    "image": "/media/2025/06/Emerging-Leaders-Program-2.png",
-    "description": "HNI's Emerging Leaders Program prepares your next generation of leaders to move from managing tasks to leading people. Built for UAE organizations."
+    "title": "Emerging Leaders Program in Saudi Arabia | HNI",
+    "image": "/media/2025/06/Emerging-Leaders-Program-2-560x560.png",
+    "description": "HNI's Emerging Leaders Program prepares high-potential Saudi talent to lead people: transformational leadership, EI, coaching, conflict and decision making."
   },
   {
-    "title": "Emotion in Motion — Emotional Intelligence",
     "href": "/signatureprograms/emotion-in-motion-emotional-intelligence/",
-    "image": "/media/2026/08/Emotion-in-Motion-—-Emotional-Intelligence-2.png",
-    "description": "Emotion in Motion is HNI's emotional intelligence training, building self-awareness, emotional control and stronger workplace relationships."
+    "title": "Emotional Intelligence Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/Emotion-in-Motion-—-Emotional-Intelligence-2-560x560.png",
+    "description": "Emotion in Motion is an HNI emotional intelligence program in Riyadh covering self-awareness, self-regulation, empathy, relationships and resilience at work."
   },
   {
-    "title": "Finance Simplified — Finance for Non-Financials",
     "href": "/signatureprograms/finance-simplified-finance-for-non-financials/",
-    "image": "/media/2026/08/Finance-Simplified-—-Finance-for-Non-Financials2-2.jpeg",
-    "description": "Finance Simplified: finance for non finance managers. Learn to read the numbers, manage resources and make confident business decisions with HNI."
+    "title": "Finance for Non-Financial Managers KSA | HNI",
+    "image": "/media/2026/08/Finance-Simplified-—-Finance-for-Non-Financials2-2-560x560.jpeg",
+    "description": "Finance Simplified is HNI's finance for non-financial managers program in Riyadh: P&L, balance sheet, cash flow, budgeting, ratios and ROI in plain language."
   },
   {
-    "title": "First Time Managers",
+    "href": "/signatureprograms/first-line-supervisors/",
+    "title": "First Line Supervisor Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/First-Line-Supervisors-2-560x560.png",
+    "description": "HNI's First Line Supervisors program for manufacturing and oil and gas in Saudi Arabia combines leadership skills, HSSE, coaching and on-the-job assignments."
+  },
+  {
     "href": "/signatureprograms/first-time-managers/",
-    "image": "/media/2025/06/First-Time-Managers.webp",
-    "description": "First time manager training from HNI that turns strong individual contributors into managers who set clear expectations and lead with confidence."
+    "title": "First Time Managers Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/First-Time-Managers-560x560.webp",
+    "description": "HNI's First Time Managers track in Saudi Arabia builds the essentials: team dynamics, goals, performance, motivation, coaching and leading projects."
   },
   {
-    "title": "First Time Supervisors",
     "href": "/signatureprograms/first-time-supervisors/",
-    "image": "/media/2025/06/First-Line-Supervisors-3-879x1024.png",
-    "description": "Supervisory skills training for first-time supervisors. Build the confidence to set expectations, uphold standards and lead a team with HNI."
+    "title": "First Time Supervisors Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/First-Line-Supervisors-3-560x560.png",
+    "description": "HNI's First Time Supervisors program helps new supervisors in Saudi Arabia set expectations, keep standards, give feedback and lead their teams confidently."
   },
   {
-    "title": "Fresh Graduates Development",
     "href": "/signatureprograms/fresh-graduates-development/",
-    "image": "/media/2025/06/Fresh-Graduates-Development-3.png",
-    "description": "HNI's graduate development program helps fresh graduates build the workplace skills, mindset and confidence to perform from day one."
+    "title": "Graduate Development Program in Saudi Arabia | HNI",
+    "image": "/media/2025/06/Fresh-Graduates-Development-3-560x560.png",
+    "description": "ABC Success is HNI's development program for Saudi fresh graduates: essential and elective modules, on-the-job assignments, coaching and graduation."
   },
   {
-    "title": "HNI Connect — Communication Skills",
+    "href": "/signatureprograms/hayakum-tele-sales-development/",
+    "title": "Contact Center & Tele-Sales Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/74-560x560.jpg",
+    "description": "Hayakum is HNI's tele-sales and contact center program in Saudi Arabia, building service excellence, call handling and sales skills through simulations."
+  },
+  {
+    "href": "/signatureprograms/heya-women-development/",
+    "title": "Women Leadership Program in Saudi Arabia | Heya | HNI",
+    "image": "/media/2025/06/112-560x560.jpg",
+    "description": "Heya is HNI's six-month women leadership development program in Saudi Arabia, equipping women leaders with modern leadership tools and confidence."
+  },
+  {
     "href": "/signatureprograms/hni-connect-communication-skills/",
-    "image": "/media/2026/08/HNI-Connect-—-Communication-Skills-3.png",
-    "description": "HNI Connect is a communication skills course that helps teams build understanding, influence decisions and create stronger workplace connections."
+    "title": "Communication Skills Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/HNI-Connect-—-Communication-Skills-3-560x560.png",
+    "description": "HNI Connect builds workplace communication skills in Riyadh: clear messages, voice and body language, active listening, DISC styles and difficult conversations."
   },
   {
-    "title": "Job Readiness Program",
     "href": "/signatureprograms/job-readiness-program/",
-    "image": "",
-    "description": "HNI's Job Readiness Program equips graduates and job seekers with the skills and confidence to stand out in today's competitive job market."
+    "title": "Job Readiness Program in Saudi Arabia | Get Ready | HNI",
+    "image": "/media/2025/06/First-Time-First-Managers-6-560x560.webp",
+    "description": "Get Ready is HNI's job readiness program for Saudi graduates: CVs, interviews, workplace skills and the confidence to stand out in the job market."
   },
   {
-    "title": "Leadership Development",
     "href": "/signatureprograms/leadership-development/",
-    "image": "/media/2025/06/Leadership-Development-4-450x231.png",
-    "description": "A leadership development program that turns capable managers into leaders your organization can rely on, blending digital learning and workshops."
+    "title": "Leadership Development Program in Saudi Arabia | HNI",
+    "image": "/media/2025/06/Leadership-Development-4-560x560.png",
+    "description": "2Lead is HNI's blended leadership development program for middle managers in Saudi Arabia, combining e-learning, workshops, VR activities and coaching."
   },
   {
-    "title": "Leadership with AI",
     "href": "/signatureprograms/leadership-with-ai/",
-    "image": "/media/2025/06/Leadership-with-AI-3-450x231.png",
-    "description": "Leadership with AI: HNI's AI leadership training for GCC middle managers, building the confidence to lead teams in an AI-driven business."
+    "title": "AI Leadership Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/Leadership-with-AI-3-560x560.png",
+    "description": "Leadership with AI is a 3-day HNI program for managers in Saudi Arabia: AI implementation strategy, data-driven decisions and leading AI-shaped teams."
   },
   {
-    "title": "HNI TOT Masterclas Train The Trainer",
     "href": "/signatureprograms/masterclass-train-the-trainer/",
-    "image": "/media/2026/08/HNI-TOT-Masterclas.png",
-    "description": "HNI's TOT Masterclass is a train the trainer course that builds the skills trainers need to turn subject expertise into real learning."
+    "title": "Train the Trainer (TOT) Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/HNI-TOT-Masterclas-560x560.png",
+    "description": "HNI's TOT Masterclass in Riyadh builds internal trainers: adult learning, ADDIE design, learning objectives, facilitation skills and live teach-backs."
   },
   {
-    "title": "Performance Management Masterclass",
     "href": "/signatureprograms/performance-management-masterclass/",
-    "image": "/media/2026/08/Performance-Management-Masterclass-4-1024x1024.png",
-    "description": "Performance management training from HNI: a practical approach to goal-setting, feedback and performance conversations all year round."
+    "title": "Performance Management Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/Performance-Management-Masterclass-4-560x560.png",
+    "description": "HNI's Performance Management Masterclass in Riyadh: SMART goals, KPIs, behavior-based feedback, handling underperformance and better appraisal conversations."
   },
   {
-    "title": "Project Management Masterclass",
     "href": "/signatureprograms/project-management-masterclass/",
-    "image": "/media/2026/08/HNI-Project-Management-Masterclass-2-851x1024.png",
-    "description": "HNI's Project Management Masterclass is a project management course giving professionals practical tools to plan, run and deliver every project."
+    "title": "Project Management Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/HNI-Project-Management-Masterclass-2-560x560.png",
+    "description": "HNI's Project Management Masterclass in Riyadh covers the project lifecycle, scope, planning, budgets, risk management and agile principles in practice."
   },
   {
-    "title": "Sell Smart — Sales Skills",
     "href": "/signatureprograms/sell-smart-sales-skills/",
-    "image": "/media/2026/08/Sell-Smart-—-Sales-Skills-2.png",
-    "description": "Sell Smart is HNI's sales training program. Learn to uncover what customers really need, build trust in every conversation and win more business."
+    "title": "Sales Training in Saudi Arabia | Sell Smart | HNI",
+    "image": "/media/2026/08/Sell-Smart-—-Sales-Skills-2-560x560.png",
+    "description": "Sell Smart is HNI's consultative sales training in Riyadh: SPIN questioning, value-based positioning, objection handling and closing without pressure."
   },
   {
-    "title": "Strategix — Strategic Planning",
     "href": "/signatureprograms/strategix-strategic-planning/",
-    "image": "/media/2026/08/Strategix-—-Strategic-Planning-4-1024x1024.png",
-    "description": "Strategix is HNI's strategic planning course, helping professionals turn strategic thinking into clear priorities, practical plans and action."
+    "title": "Strategic Planning Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/Strategix-—-Strategic-Planning-4-560x560.png",
+    "description": "Strategix is HNI's strategic planning program in Riyadh: SWOT analysis, OKRs, the Balanced Scorecard and turning strategy into owned, reviewed action plans."
   },
   {
-    "title": "The Coach Craft — Coaching Skills",
+    "href": "/signatureprograms/sustainability-youth-camp/",
+    "title": "Sustainability Youth Camp in Saudi Arabia | HNI",
+    "image": "/media/2025/06/4582-560x560.jpg",
+    "description": "HNI's Sustainability Youth Camp for ages 12 to 17 in Saudi Arabia blends STEM labs, field trips and SDG simulations over 5 to 15 interactive days."
+  },
+  {
     "href": "/signatureprograms/the-coach-craft-coaching-skills/",
-    "image": "/media/2026/08/The-Coach-Craft-—-Coaching-Skills-2-853x1024.png",
-    "description": "The Coach Craft: coaching skills training that helps managers develop their teams through powerful questions and meaningful conversations."
+    "title": "Coaching Skills Training for Managers in KSA | HNI",
+    "image": "/media/2026/08/The-Coach-Craft-—-Coaching-Skills-2-560x560.png",
+    "description": "The Coach Craft teaches Saudi managers to coach with the GROW model: powerful questions, deep listening and conversations that build ownership and capability."
   },
   {
-    "title": "The Deal Makers — Negotiation Skills",
     "href": "/signatureprograms/the-deal-makers-negotiation-skills/",
-    "image": "/media/2026/08/The-Deal-Makers1.png",
-    "description": "The Deal Makers is HNI's negotiation skills course. Learn to negotiate with confidence, protect your interests and reach agreements that last."
+    "title": "Negotiation Skills Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/The-Deal-Makers1-560x560.png",
+    "description": "The Deal Makers is HNI's negotiation program in Riyadh: principled negotiation, BATNA, win-win strategies, negotiation styles and handling tough talks."
   },
   {
-    "title": "The Leaderverse — Leadership Skills",
     "href": "/signatureprograms/the-leaderverse-leadership-skills/",
-    "image": "/media/2025/06/85-450x231.jpg",
-    "description": "The Leaderverse is a leadership course from HNI that gives professionals a practical framework to adapt their leadership style to any situation."
+    "title": "Leadership Skills Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/85-560x560.jpg",
+    "description": "The Leaderverse is HNI's leadership skills program in Riyadh: leadership style, situational leadership, delegation, motivation and leading with accountability."
   },
   {
-    "title": "The Power of We — Teamwork",
     "href": "/signatureprograms/the-power-of-we-teamwork/",
-    "image": "/media/2026/08/The-Power-of-We-—-Teamwork-3-1024x1024.png",
-    "description": "The Power of We: teamwork training that builds trust, improves collaboration and helps your teams perform better together. Delivered by HNI."
+    "title": "Teamwork Training in Saudi Arabia | The Power of We",
+    "image": "/media/2026/08/The-Power-of-We-—-Teamwork-3-560x560.png",
+    "description": "The Power of We is HNI's teamwork program in Riyadh: team development stages, Belbin roles, building trust and turning conflict into stronger collaboration."
   },
   {
-    "title": "The Service Code — Customer Service Skills",
     "href": "/signatureprograms/the-service-code-customer-service-skills/",
-    "image": "/media/2025/06/85-450x231.jpg",
-    "description": "The Service Code is HNI's customer service training, turning everyday customer interactions into experiences that build trust and loyalty."
+    "title": "Customer Service Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/85-560x560.jpg",
+    "description": "The Service Code is HNI's customer service program in Riyadh: moments of truth, consistent service, complaint handling, service recovery and de-escalation."
   },
   {
-    "title": "The Shift: Change Management: Leading Change",
     "href": "/signatureprograms/the-shift-change-management-leading-change/",
-    "image": "/media/2026/09/The-Shift-Change-Management.png",
-    "description": "The Shift: change management training that equips your teams to navigate transitions, embrace new ways of working and keep performance on track."
+    "title": "Change Management Training in Saudi Arabia | HNI",
+    "image": "/media/2026/09/The-Shift-Change-Management-560x560.png",
+    "description": "The Shift is HNI's change management program in Riyadh, built on Kotter's model and ADKAR, helping leaders plan, communicate and sustain organizational change."
   },
   {
-    "title": "The Solutionist — Problem Solving & Decision Making",
     "href": "/signatureprograms/the-solutionist-problem-solving-decision-making/",
-    "image": "/media/2026/08/The-Solutionist-—-Problem-Solving-3.png",
-    "description": "The Solutionist: problem solving training and decision-making tools your teams can apply to everyday business challenges. Delivered by HNI."
+    "title": "Problem Solving & Decision Making Training KSA | HNI",
+    "image": "/media/2026/08/The-Solutionist-—-Problem-Solving-3-560x560.png",
+    "description": "The Solutionist is HNI's problem solving and decision making program in Saudi Arabia: problem framing, root cause analysis, option evaluation and bias control."
   },
   {
-    "title": "The Spark — Creativity & Innovation",
     "href": "/signatureprograms/the-spark-creativity-innovation/",
-    "image": "/media/2026/08/The-Spark-—-Creativity-Innovation-6.png",
-    "description": "The Spark: creativity and innovation training that gives your teams practical creative thinking skills to generate better ideas."
+    "title": "Creativity & Innovation Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/The-Spark-—-Creativity-Innovation-6-560x560.png",
+    "description": "The Spark is an HNI creativity and innovation program in Riyadh using design thinking, SCAMPER and idea pitching to solve real workplace challenges."
   },
   {
-    "title": "Time Wise — Time Management",
     "href": "/signatureprograms/time-wise-time-management/",
-    "image": "/media/2026/08/Time-Wise-—-Time-Management-5-853x1024.png",
-    "description": "Time Wise is HNI's time management training, giving your people practical tools to prioritize better, manage their workload and stay focused."
+    "title": "Time Management Training in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/08/Time-Wise-—-Time-Management-5-560x560.png",
+    "description": "Time Wise is HNI's time management program in Riyadh: Eisenhower Matrix, Pareto principle, focus planning and beating procrastination and digital distraction."
   },
   {
-    "title": "Voice Up — Presentation Skills",
     "href": "/signatureprograms/voice-up-presentation-skills/",
-    "image": "/media/2026/08/Voice-Up-—-Presentation-Skills-2.png",
-    "description": "Voice Up: presentation skills training that builds the clarity, presence and confidence to deliver ideas that move people to action."
+    "title": "Presentation Skills Training in Saudi Arabia | HNI",
+    "image": "/media/2026/08/Voice-Up-—-Presentation-Skills-2-560x560.png",
+    "description": "Voice Up is HNI's presentation skills program in Riyadh: structure, vocal delivery, body language, live practice and handling tough questions with confidence."
   },
   {
-    "title": "Corporate Training Courses in Dubai & UAE | HNI",
-    "href": "/training-programs/",
+    "href": "/test/",
+    "title": "test - HNI Saudi Arabia",
     "image": "",
-    "description": "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more."
+    "description": ""
   },
   {
-    "title": "Corporate Training Courses in Dubai & UAE | HNI",
+    "href": "/test-2/",
+    "title": "test 2 - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
+    "href": "/test-3/",
+    "title": "test 3 - HNI Saudi Arabia",
+    "image": "",
+    "description": ""
+  },
+  {
     "href": "/trainingprograms/",
+    "title": "Training Programs Archive - HNI Saudi Arabia",
     "image": "",
-    "description": "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more."
+    "description": ""
   },
   {
-    "title": "Accountability and Agility",
     "href": "/trainingprograms/accountability-and-agility/",
-    "image": "/media/2026/10/accountability-and-agility-course.webp",
-    "description": "Accountability training that builds a culture where people take ownership of their work, follow through on commitments and adapt to change."
+    "title": "Accountability and Agility Course in KSA | HNI",
+    "image": "/media/2026/10/accountability-and-agility-course-560x560.webp",
+    "description": "Accountability and agility training in Saudi Arabia. Build ownership, focus on your influence and adapt in a VUCA and BANI world."
   },
   {
-    "title": "Administration Skills",
     "href": "/trainingprograms/administration-skills/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "Explore HNI's office administration courses and administration management programs, tailored for organizations across the UAE and GCC."
+    "title": "Administration Skills Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "Administration skills training in KSA: business etiquette, business writing, effective meetings and office management. In-house or online."
   },
   {
-    "title": "Advanced Ms Excel",
     "href": "/trainingprograms/advance-ms-excel/",
-    "image": "/media/2026/11/advance-ms-excel-course.webp",
-    "description": "Advanced Excel course from HNI. Build the skills to analyze data, streamline complex tasks and create more efficient, accurate spreadsheets."
+    "title": "Advanced Excel Course in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/11/advance-ms-excel-course-560x560.webp",
+    "description": "Advanced Microsoft Excel training in KSA. Advanced functions, pivot tables, what-if analysis and macros. Hands-on, in Riyadh or online."
   },
   {
-    "title": "Agile Mindset",
     "href": "/trainingprograms/agile-mindset/",
-    "image": "/media/2026/10/agile-mindset-course.webp",
-    "description": "Agile mindset training that helps your teams stay open to new ideas, respond calmly to changing conditions and work with flexibility."
+    "title": "Agile Mindset Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/agile-mindset-course-560x560.webp",
+    "description": "Agile mindset training in KSA. Agile thinking, creativity techniques and overcoming barriers to new ideas. In-person or online, Arabic or English."
   },
   {
-    "title": "Agile Project Management",
     "href": "/trainingprograms/agile-project-management/",
-    "image": "/media/2026/10/agile-project-management-course.webp",
-    "description": "Agile project management course from HNI covering core concepts, roles and how to run projects the agile way. Practical and workplace-focused."
+    "title": "Agile Project Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/agile-project-management-course-560x560.webp",
+    "description": "Agile project management training in KSA. Agile principles, value-driven delivery, agile planning and continuous improvement. Arabic or English."
   },
   {
-    "title": "AI Champion Masterclass",
     "href": "/trainingprograms/ai-champion-masterclass/",
-    "image": "/media/2026/08/7678-1-30-5-12-22.webp",
-    "description": "AI Champion Masterclass: turn your organization's informal AI go-to person into a defined role with the skills to support colleagues."
+    "title": "AI Champion Masterclass in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-22-560x560.webp",
+    "description": "AI Champion Masterclass in KSA. Prepare peer champions to coach colleagues, remove blockers and measure AI adoption. Three days."
   },
   {
-    "title": "AI For Everyone",
     "href": "/trainingprograms/ai-for-everyone/",
-    "image": "/media/2026/08/7678-1-30-5-12-25.webp",
-    "description": "AI for Everyone is hands-on AI training that closes the AI confidence gap and gives every employee in your GCC workforce a solid start."
+    "title": "AI for Everyone Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-25-560x560.webp",
+    "description": "AI for Everyone: a practical three-day AI course for employees in KSA. Safe use, first prompts and a personal AI plan. Arabic or English."
   },
   {
-    "title": "AI for HR",
     "href": "/trainingprograms/ai-for-hr/",
-    "image": "/media/2026/08/7678-1-30-5-12-31.webp",
-    "description": "AI for HR: help your HR team use AI to support hiring decisions while spotting potential bias. Practical AI training for HR teams in the GCC."
+    "title": "AI for HR Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-31-560x560.webp",
+    "description": "AI for HR training in KSA. Apply AI across the HR lifecycle with bias, privacy and compliance checks built in. Three days."
   },
   {
-    "title": "AI For Leaders",
     "href": "/trainingprograms/ai-for-leaders/",
-    "image": "/media/2026/08/7678-1-30-5-12-27.webp",
-    "description": "AI for Leaders: build the leadership capability to make confident AI decisions, align teams and move from experiments to real adoption."
+    "title": "AI for Leaders Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-27-560x560.webp",
+    "description": "AI for Leaders training in KSA. Assess readiness, set guardrails and plan AI adoption for your team in line with SDAIA guidance."
   },
   {
-    "title": "AI for Productivity",
     "href": "/trainingprograms/ai-for-productivity/",
-    "image": "/media/2026/08/7678-1-30-5-12-24.webp",
-    "description": "AI for Productivity training helps your teams use everyday AI tools to streamline daily tasks, cut wasted time and work more productively."
+    "title": "AI for Productivity Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-24-560x560.webp",
+    "description": "AI for Productivity training in KSA. Use everyday AI tools to work faster, verify outputs and build lasting habits. Three days, Arabic or English."
   },
   {
-    "title": "AI in Big Data Analytics",
     "href": "/trainingprograms/ai-in-big-data-analytics/",
-    "image": "/media/2026/08/7678-1-30-5-12-20.webp",
-    "description": "AI in Big Data Analytics: a big data analytics course on building machine learning pipelines that meet GCC data requirements."
+    "title": "AI in Big Data Analytics Course in KSA | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-20-560x560.webp",
+    "description": "AI in big data analytics training in Saudi Arabia. ML pipelines, validation, bias and data sovereignty in line with Saudi requirements."
   },
   {
-    "title": "AI Risk, Bias & Model Governance",
     "href": "/trainingprograms/ai-risk-bias-model-governance/",
-    "image": "/media/2026/08/7678-1-30-5-12-21.webp",
-    "description": "AI Risk, Bias & Model Governance training: build the oversight your AI models need to hold up under a GCC regulator's audit."
+    "title": "AI Risk and Model Governance Course in KSA | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-21-560x560.webp",
+    "description": "AI risk, bias and model governance training in Saudi Arabia. Bias detection, model risk and oversight in line with SAMA and SDAIA."
   },
   {
-    "title": "AI Skills for Business",
     "href": "/trainingprograms/ai-skills-for-business/",
-    "image": "/media/2026/08/7678-1-30-5-12-23.webp",
-    "description": "AI Skills for Business: an AI for business course that takes your workforce from AI-generated drafts to polished, business-ready output."
+    "title": "AI Skills for Business Course in KSA | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-23-560x560.webp",
+    "description": "AI Skills for Business training in Saudi Arabia. Turn AI drafts into business-ready writing, research and presentations. Three days."
   },
   {
-    "title": "AI Strategy for Boards & C-Suite",
     "href": "/trainingprograms/ai-strategy-for-boards-c-suite/",
-    "image": "/media/2026/08/7678-1-30-5-12-18.webp",
-    "description": "AI Strategy for Boards & C-Suite: an AI strategy course built around the questions boards and executives actually have to answer."
+    "title": "AI Strategy Course for Boards and Executives | HNI KSA",
+    "image": "/media/2026/08/7678-1-30-5-12-18-560x560.webp",
+    "description": "AI strategy for boards and C-suite in Saudi Arabia. Evaluate AI investment, oversee governance and align with Vision 2030. Three days."
   },
   {
-    "title": "Artificial Intelligence in Marketing and Events",
     "href": "/trainingprograms/artificial-intelligence-in-marketing-and-events/",
-    "image": "/media/2026/08/7678-1-30-5-12-36.webp",
-    "description": "AI in Marketing and Events: equip your teams to use AI for faster content and planning without losing brand voice or cultural fit."
+    "title": "AI in Marketing Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-36-560x560.webp",
+    "description": "AI for marketing and events training in KSA. Faster content, Arabic quality and brand fit, plus AI for analytics and event planning."
   },
   {
-    "title": "Be The Coach",
     "href": "/trainingprograms/be-the-coach/",
-    "image": "/media/2026/10/be-the-coach-course.webp",
-    "description": "Be The Coach: coaching and mentoring training that builds the skills managers need to guide their people and give feedback that lands."
+    "title": "Coaching Skills for Managers Course in KSA | HNI",
+    "image": "/media/2026/10/be-the-coach-course-560x560.webp",
+    "description": "Be the Coach: a coaching and mentoring course for managers in Riyadh and across Saudi Arabia. Practical models, real scenarios, Arabic or English delivery."
   },
   {
-    "title": "BPMN 2.0 for Process Automation",
     "href": "/trainingprograms/bpmn-2-0-for-process-automation/",
-    "image": "/media/2026/08/7678-1-30-5-12-19.webp",
-    "description": "BPMN 2.0 training for process automation. Learn to model processes with notation that holds up when it meets real automation."
+    "title": "BPMN 2.0 Process Automation Course in KSA | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-19-560x560.webp",
+    "description": "BPMN 2.0 training in Saudi Arabia for process automation. Precise models, automation decisions and testing before implementation."
   },
   {
-    "title": "Build a Collaborative Team",
     "href": "/trainingprograms/build-a-collaborative-team/",
-    "image": "/media/2026/10/build-a-collaborative-team-course.webp",
-    "description": "Build a Collaborative Team: help managers build teams that work well together, with clear roles, strong trust and real collaboration."
+    "title": "Team Building and Collaboration Course in KSA | HNI",
+    "image": "/media/2026/10/build-a-collaborative-team-course-560x560.webp",
+    "description": "Build a Collaborative Team: team leadership training in Saudi Arabia. Roles, team culture, shared goals and motivation. In-house or online."
   },
   {
-    "title": "Business Acumen",
     "href": "/trainingprograms/business-acumen/",
-    "image": "/media/2026/10/business-acumen-course.webp",
-    "description": "Business acumen training that helps professionals see the bigger picture, understand how the business works and make better decisions."
+    "title": "Business Acumen Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/business-acumen-course-560x560.webp",
+    "description": "Business acumen training in KSA. Business models, financial awareness, market orientation and change, for managers who want to think commercially."
   },
   {
-    "title": "Business Coping With Change",
     "href": "/trainingprograms/business-coping-with-change/",
-    "image": "/media/2026/10/business-coping-with-change-course.webp",
-    "description": "Business Coping With Change: help your people understand their reactions to change, move past resistance and stay effective at work."
+    "title": "Coping With Change Training in Saudi Arabia | HNI",
+    "image": "/media/2026/10/business-coping-with-change-course-560x560.webp",
+    "description": "Coping with change at work: training in KSA on the change curve, readiness and practical strategies for adapting to organizational change."
   },
   {
-    "title": "Business Etiquette",
     "href": "/trainingprograms/business-etiquette/",
-    "image": "/media/2026/11/business-etiquette-course.webp",
-    "description": "Business etiquette training that develops the professional communication, conduct and interpersonal skills to represent your organization."
+    "title": "Business Etiquette Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/business-etiquette-course-560x560.webp",
+    "description": "Business etiquette training in KSA. First impressions, meeting, phone and email etiquette and professional presence. Arabic or English."
   },
   {
-    "title": "Business Process Re-engineering",
     "href": "/trainingprograms/business-process-reengineering/",
-    "image": "/media/2026/10/business-process-re-engineering-course.webp",
-    "description": "Business process reengineering training: learn to redesign processes, remove unnecessary complexity and improve efficiency."
+    "title": "Business Process Reengineering Course in KSA | HNI",
+    "image": "/media/2026/10/business-process-re-engineering-course-560x560.webp",
+    "description": "Business process reengineering (BPR) training in Saudi Arabia. A five-step method to redesign processes for speed, cost and quality."
   },
   {
-    "title": "Business Skills",
     "href": "/trainingprograms/business-skills/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "Explore HNI's business skills courses: practical training programs that build the core capabilities professionals need, across the UAE and GCC."
+    "title": "Business Skills Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "Business skills training in KSA: planning, goal setting, negotiation, creativity, business acumen, critical thinking and risk management."
   },
   {
-    "title": "Business Writing",
     "href": "/trainingprograms/business-writing/",
-    "image": "/media/2026/11/business-writing-course.webp",
-    "description": "Business writing course from HNI. Build clear, professional writing skills that help your teams communicate ideas, information and decisions."
+    "title": "Business Writing Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/business-writing-course-560x560.webp",
+    "description": "Business writing training in KSA. Clear emails, letters, memos and reports for any audience. In-person in Riyadh or online."
   },
   {
-    "title": "Career Development and Succession Planning",
     "href": "/trainingprograms/career-development-and-succession-planning/",
-    "image": "/media/2026/10/career-development-succession-planning-course.webp",
-    "description": "Career development and succession planning training: build a clear approach to developing your people so critical roles are always covered."
+    "title": "Succession Planning Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/career-development-succession-planning-course-560x560.webp",
+    "description": "Career development and succession planning course in KSA. Identify critical roles, develop successors and build a leadership pipeline. Arabic or English."
   },
   {
-    "title": "Collaboration and Teamwork",
     "href": "/trainingprograms/collaboration-and-teamwork/",
-    "image": "/media/2026/10/collaboration-and-teamwork-course.webp",
-    "description": "Collaboration and Teamwork training that helps teams break down silos, build trust across departments and work together more effectively."
+    "title": "Teamwork and Collaboration Training in Saudi Arabia | HNI",
+    "image": "/media/2026/10/collaboration-and-teamwork-course-560x560.webp",
+    "description": "Collaboration and teamwork course in KSA. Break silos, build a collaborative culture and engage teams. In-person in Riyadh or online."
   },
   {
-    "title": "Conflict Handling Master",
     "href": "/trainingprograms/conflict-handling-master/",
-    "image": "/media/2026/10/conflict-handling-master-course.webp",
-    "description": "Conflict Handling Master: conflict resolution training to address conflict early, choose the right resolution style and move forward."
+    "title": "Conflict Resolution Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/conflict-handling-master-course-560x560.webp",
+    "description": "Conflict Handling Master: conflict resolution training in KSA. Understand conflict, prevent escalation and resolve disputes. In-person or online."
   },
   {
-    "title": "Contract Management",
     "href": "/trainingprograms/contract-management/",
-    "image": "/media/2026/10/contract-management-course.webp",
-    "description": "Contract management training from HNI. Build the skills to manage contracts across their full lifecycle, starting from supplier selection."
+    "title": "Contract Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/contract-management-course-560x560.webp",
+    "description": "Contract management training in KSA. Requirements, proposals, negotiation, BATNA and supplier performance across the contract lifecycle."
   },
   {
-    "title": "Contract Negotiation",
     "href": "/trainingprograms/contract-negotiation/",
-    "image": "/media/2026/10/contract-negotiation-course.webp",
-    "description": "Contract negotiation course for procurement teams. Develop the negotiation skills to prepare properly and reach stronger agreements."
+    "title": "Contract Negotiation Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/contract-negotiation-course-560x560.webp",
+    "description": "Contract negotiation training in KSA. Negotiate terms, choose strategies for each contracting method and manage agreements. Arabic or English."
   },
   {
-    "title": "Creativity and Innovation",
     "href": "/trainingprograms/creativity-and-innovation/",
-    "image": "/media/2026/11/creativity-and-innovation-course.webp",
-    "description": "Creativity and innovation training that helps your teams think beyond familiar approaches, develop fresh ideas and put them into practice."
+    "title": "Creativity and Innovation Course in KSA | HNI",
+    "image": "/media/2026/11/creativity-and-innovation-course-560x560.webp",
+    "description": "Creativity and innovation training in Saudi Arabia. Creative thinking techniques, group ideation and an innovation culture. In-person or online."
   },
   {
-    "title": "Crisis Management",
     "href": "/trainingprograms/crisis-management/",
-    "image": "/media/2026/10/crisis-management-course.webp",
-    "description": "Crisis management course from HNI. Prepare your organization to respond to a crisis with a clear plan and controlled communication."
+    "title": "Crisis Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/crisis-management-course-560x560.webp",
+    "description": "Crisis management and business continuity training in KSA. Audit readiness, plan your response and communicate under pressure. Arabic or English."
   },
   {
-    "title": "Critical And Analytical Thinking",
     "href": "/trainingprograms/critical-and-analytical-thinking/",
-    "image": "/media/2026/10/critical-and-analytical-thinking-course.webp",
-    "description": "Critical thinking training that develops the ability to assess information objectively, question assumptions and make well-reasoned decisions."
+    "title": "Critical Thinking Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/critical-and-analytical-thinking-course-560x560.webp",
+    "description": "Critical and analytical thinking training in KSA. Test assumptions, structure reasoning and analyse data for sound decisions. In-person or online."
   },
   {
-    "title": "Customer Experience",
     "href": "/trainingprograms/customer-experience/",
-    "image": "/media/2025/06/7678-1-30-5-12-16.webp",
-    "description": "Customer experience training that helps your teams design end-to-end customer journeys and move beyond basic service."
+    "title": "Customer Experience Course in Saudi Arabia | HNI",
+    "image": "/media/2025/06/7678-1-30-5-12-16-560x560.webp",
+    "description": "Customer experience (CX) training in KSA. Customer mindset, journey mapping and CX skills that build loyalty. In-person or online."
   },
   {
-    "title": "Data Analysis & AI Integration",
     "href": "/trainingprograms/data-analysis-ai-integration/",
-    "image": "/media/2026/08/7678-1-30-5-12-33.webp",
-    "description": "Data Analysis & AI Integration: a data analysis course that takes teams from raw data to reliable insights faster, with AI used responsibly."
+    "title": "AI for Data Analysis Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-33-560x560.webp",
+    "description": "Data analysis and AI integration training in KSA. AI-assisted querying, exploration and forecasting with proper validation. Three days."
   },
   {
-    "title": "Data Driven Decision Making",
     "href": "/trainingprograms/data-driven-decision-making/",
-    "image": "/media/2026/10/data-driven-decision-making-course.webp",
-    "description": "Data driven decision making course: help your teams read data properly, separate signal from noise and base everyday decisions on evidence."
+    "title": "Data-Driven Decision Making Course in KSA | HNI",
+    "image": "/media/2026/10/data-driven-decision-making-course-560x560.webp",
+    "description": "Data-driven decision making training in Saudi Arabia. Analyse data, compare options and decide with evidence. In-house in Riyadh or online."
   },
   {
-    "title": "Delegation and Empowerment",
     "href": "/trainingprograms/delegation-and-empowerment/",
-    "image": "/media/2026/10/delegation-and-empowerment-course.webp",
-    "description": "Delegation and Empowerment training that helps managers delegate with confidence and choose the right person for each task."
+    "title": "Delegation and Empowerment Course in KSA | HNI",
+    "image": "/media/2026/10/delegation-and-empowerment-course-560x560.webp",
+    "description": "Delegation and empowerment training for managers in Saudi Arabia. Delegate effectively, monitor progress and build team ownership. Arabic or English."
   },
   {
-    "title": "Design Thinking",
     "href": "/trainingprograms/design-thinking/",
-    "image": "/media/2026/10/design-thinking-course.webp",
-    "description": "Design thinking course from HNI. Equip your teams to understand real user needs, explore better ideas and turn them into workable solutions."
+    "title": "Design Thinking Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/design-thinking-course-560x560.webp",
+    "description": "Design thinking training in KSA. Empathize with users, define problems, ideate and prototype solutions. In-person in Riyadh or online, Arabic or English."
   },
   {
-    "title": "Digital Awareness",
     "href": "/trainingprograms/digital-awareness/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "Explore HNI's digital skills training: programs that build digital awareness and confidence with workplace technology across the UAE and GCC."
+    "title": "Digital Skills Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "Digital awareness training in KSA: digital transformation, digital workplace skills and Power BI reporting. In-person or online."
   },
   {
-    "title": "Digital Marketing",
     "href": "/trainingprograms/digital-marketing/",
-    "image": "/media/2026/11/digital-marketing-course.webp",
-    "description": "Digital marketing course from HNI. Build the digital marketing skills to reach the right audiences and run campaigns that deliver results."
+    "title": "Digital Marketing Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/digital-marketing-course-560x560.webp",
+    "description": "Digital marketing and SEO training in KSA. Social media, keywords and on-page SEO to help customers find you online. In-person or online."
   },
   {
-    "title": "Driving an Agile Organization",
     "href": "/trainingprograms/driving-an-agile-organization/",
-    "image": "/media/2026/10/driving-an-agile-organization-course.webp",
-    "description": "Driving an Agile Organization: help your organization work in a more agile way, with faster decisions and teams that adapt to change."
+    "title": "Business Agility Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/driving-an-agile-organization-course-560x560.webp",
+    "description": "Driving an Agile Organization: business agility training for leaders in KSA. Agile mindset, Disciplined Agile and sustainable change. Arabic or English."
   },
   {
-    "title": "Effective Communication",
     "href": "/trainingprograms/effective-communication/",
-    "image": "/media/2026/10/effective-communication-course.webp",
-    "description": "Effective communication training that builds the skills your teams need to express ideas clearly, listen well and work better together."
+    "title": "Effective Communication Course in KSA | HNI",
+    "image": "/media/2026/10/effective-communication-course-560x560.webp",
+    "description": "Effective communication skills course in Saudi Arabia. Listen actively, adapt your style and communicate with confidence. In-person or online."
   },
   {
-    "title": "Effective Meetings",
     "href": "/trainingprograms/effective-meetings/",
-    "image": "/media/2026/11/effective-meetings-course.webp",
-    "description": "Effective Meetings training: help your teams run more focused meetings, communicate clearly and make decisions efficiently."
+    "title": "Effective Meetings Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/effective-meetings-course-560x560.webp",
+    "description": "Effective meetings training in KSA. Plan agendas, run focused meetings and follow up on decisions, in person and online."
   },
   {
-    "title": "Emotional Intelligence",
     "href": "/trainingprograms/emotional-intelligence/",
-    "image": "/media/2026/10/emotional-intelligence-course.webp",
-    "description": "Emotional intelligence course that helps your teams understand their own emotions, read others accurately and build stronger relationships."
+    "title": "Emotional Intelligence Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/emotional-intelligence-course-560x560.webp",
+    "description": "Emotional intelligence course in KSA. Self-awareness, self-regulation, empathy and relationship management. In-person or online, Arabic or English."
   },
   {
-    "title": "Emotionally Intelligent Leader",
     "href": "/trainingprograms/emotionally-intelligent-leader/",
-    "image": "/media/2026/10/emotionally-intelligent-leader-course.webp",
-    "description": "Emotional intelligence for leaders: help your leaders understand and manage emotions, read their teams accurately and lead with empathy."
+    "title": "Emotional Intelligence for Leaders Course in KSA | HNI",
+    "image": "/media/2026/10/emotionally-intelligent-leader-course-560x560.webp",
+    "description": "The Emotionally Intelligent Leader: emotional intelligence training for managers in Saudi Arabia. Self-awareness, empathy and trust. Arabic or English."
   },
   {
-    "title": "Feasibility Study",
     "href": "/trainingprograms/feasibility-study/",
-    "image": "/media/2026/10/feasibility-study-course.webp",
-    "description": "Feasibility study course from HNI. Build the skills to assess whether a project is worth doing, starting with market and technical analysis."
+    "title": "Feasibility Study Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/feasibility-study-course-560x560.webp",
+    "description": "Feasibility study training in KSA. Market, technical, operational and financial feasibility with a full financial model. In-person or online."
   },
   {
-    "title": "HNI AI Programs",
     "href": "/trainingprograms/hni-ai-programs/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "AI training built for the way GCC organizations actually work. Explore HNI's AI courses in Dubai and the UAE for every level of your workforce."
+    "title": "AI Training Programs in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "AI training programs in KSA at basic, intermediate and advanced levels: AI for everyone, prompt engineering, AI for HR, finance, leaders and boards."
   },
   {
-    "title": "Human-AI Collaboration",
     "href": "/trainingprograms/human-ai-collaboration/",
-    "image": "/media/2026/08/7678-1-30-5-12-30.webp",
-    "description": "Human-AI Collaboration: turn AI into a practical partner by helping your teams decide what to automate and what stays with people."
+    "title": "Human-AI Collaboration Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-30-560x560.webp",
+    "description": "Human-AI collaboration training in KSA. Decide what to delegate to AI, avoid automation bias and keep human accountability. Three days."
   },
   {
-    "title": "Human Resource",
     "href": "/trainingprograms/human-resource/",
-    "image": "/media/2025/08/h-1.jpg",
-    "description": "Explore HNI's HR courses in Dubai and across the UAE: human resource training programs tailored to your organization's people and goals."
+    "title": "HR Training Courses in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2025/08/h-1-560x560.jpg",
+    "description": "HR and L&D training courses in KSA: coaching, performance management, succession planning, instructional design and Train the Trainer."
   },
   {
-    "title": "Impressive Presenter",
     "href": "/trainingprograms/impressive-presenter/",
-    "image": "/media/2026/10/impressive-presenter-course.webp",
-    "description": "Impressive Presenter: presentation training that develops the confidence and skills to communicate ideas clearly and engage any audience."
+    "title": "Presentation Skills Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/impressive-presenter-course-560x560.webp",
+    "description": "The Impressive Presenter: presentation skills training in KSA. Structure, delivery and audience engagement. In-person in Riyadh or online."
   },
   {
-    "title": "Instructional Design & Content Development",
     "href": "/trainingprograms/instructional-design-content-development/",
-    "image": "/media/2026/10/instructional-design-content-development-course.webp",
-    "description": "Instructional design course from HNI. Develop the skills to build training content with clear objectives and engaging learning activities."
+    "title": "Instructional Design Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/instructional-design-content-development-course-560x560.webp",
+    "description": "Five-day instructional design and content development course for L&D teams in KSA. ADDIE, learning objectives, e-learning design and evaluation."
   },
   {
-    "title": "Intermediate Ms Excel",
     "href": "/trainingprograms/intermediate-ms-excel/",
-    "image": "/media/2026/11/intermediate-ms-excel-course.webp",
-    "description": "Intermediate Excel course in Dubai and the UAE. Strengthen your skills to work more confidently with data, formulas and functions."
+    "title": "Intermediate Excel Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/intermediate-ms-excel-course-560x560.webp",
+    "description": "Intermediate Microsoft Excel training in KSA. Formulas, functions, data lists, charts and conditional formatting. In-person or online."
   },
   {
-    "title": "Interpersonal Skills",
     "href": "/trainingprograms/interpersonal-skills/",
-    "image": "/media/2025/06/9-1.jpg",
-    "description": "Explore HNI's soft skills training: interpersonal skills programs that help teams across the UAE communicate, collaborate and perform."
+    "title": "Soft Skills Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/06/9-1-560x560.jpg",
+    "description": "Interpersonal and soft skills training in KSA: communication, emotional intelligence, presentation, public speaking, resilience and conflict."
   },
   {
-    "title": "Intro to Claude",
     "href": "/trainingprograms/intro-to-claude/",
-    "image": "/media/2026/08/7678-1-30-5-12-26.webp",
-    "description": "Intro to Claude: give your teams a practical way to use Claude for reviewing, analyzing and working with long, complex documents."
+    "title": "Claude AI Training Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-26-560x560.webp",
+    "description": "Intro to Claude training in KSA. Analyse long documents, structure research and use Claude responsibly at work. Three days."
   },
   {
-    "title": "Intro to Digital Transformation",
     "href": "/trainingprograms/intro-to-digital-transformation/",
-    "image": "/media/2026/10/intro-to-digital-transformation-course.webp",
-    "description": "Intro to Digital Transformation training: give your teams a clear view of what digital transformation involves and the technology behind it."
+    "title": "Digital Transformation Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/intro-to-digital-transformation-course-560x560.webp",
+    "description": "Introduction to digital transformation training in KSA. Digital trends, strategy blueprint and how to start the journey. Arabic or English."
   },
   {
-    "title": "Introduction to AI in Financial Services",
     "href": "/trainingprograms/introduction-to-ai-in-financial-services/",
-    "image": "/media/2026/08/7678-1-30-5-12-32.webp",
-    "description": "Introduction to AI in Financial Services: practical AI skills for financial teams working with sensitive, regulated data in the GCC."
+    "title": "AI in Financial Services Course in KSA | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-32-560x560.webp",
+    "description": "AI in financial services training in Saudi Arabia. Fraud, credit and analytics use cases with responsible AI and privacy checks."
   },
   {
-    "title": "Key Account Management",
     "href": "/trainingprograms/key-account-management/",
-    "image": "/media/2026/11/key-account-management-course.webp",
-    "description": "Key account management training that develops the skills to manage high-value accounts and strengthen long-term client relationships."
+    "title": "Key Account Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/key-account-management-course-560x560.webp",
+    "description": "Key account management (KAM) training in KSA. Analyse, plan and grow key accounts and distributor relationships. Arabic or English."
   },
   {
-    "title": "Lead The Change",
     "href": "/trainingprograms/lead-the-change/",
-    "image": "/media/2026/10/lead-the-change-course.webp",
-    "description": "Lead The Change: equip your leaders to guide people through organizational change, handle resistance and keep teams engaged."
+    "title": "Change Leadership Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/lead-the-change-course-560x560.webp",
+    "description": "Lead the Change: a change management and leadership course in KSA. Plan, lead and sustain change with your team. In-person in Riyadh or online."
   },
   {
-    "title": "Leadership & Management",
     "href": "/trainingprograms/leadership-management/",
-    "image": "/media/2025/08/Untitled-3-450x231.jpg",
-    "description": "Explore HNI's leadership courses in Dubai and across the UAE: leadership and management training for every level of your organization."
+    "title": "Leadership Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/Untitled-3-560x560.jpg",
+    "description": "Leadership and management training courses in KSA: leadership skills, strategy, change, delegation, decision making and resilience. In-house or online."
   },
   {
-    "title": "Leadership Skills",
     "href": "/trainingprograms/leadership-skills/",
-    "image": "/media/2026/10/leadership-skills-course.webp",
-    "description": "Leadership training in Dubai and the UAE. Build the core leadership skills managers need to adapt their style, delegate and develop teams."
+    "title": "Leadership Skills Course in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/leadership-skills-course-560x560.webp",
+    "description": "Leadership skills training for managers in KSA. Situational leadership, delegation, motivation and coaching. In-person in Riyadh or online."
   },
   {
-    "title": "Leading AI Change Management",
     "href": "/trainingprograms/leading-ai-change-management/",
-    "image": "/media/2026/08/7678-1-30-5-12-35.webp",
-    "description": "Leading AI Change Management: equip leaders with practical tools to understand resistance, communicate change and make AI adoption stick."
+    "title": "AI Change Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-35-560x560.webp",
+    "description": "Leading AI change management training in KSA. Diagnose resistance, communicate clearly and build a 60-day AI adoption roadmap."
   },
   {
-    "title": "Managing Difficult Conversations",
     "href": "/trainingprograms/managing-difficult-conversations/",
-    "image": "/media/2026/10/managing-difficult-conversations-course.webp",
-    "description": "Difficult conversations training that gives managers a practical way to handle the conversations they avoid and stay calm under pressure."
+    "title": "Difficult Conversations Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/managing-difficult-conversations-course-560x560.webp",
+    "description": "Managing difficult conversations training in KSA. Prepare, structure and lead tough conversations on performance and behaviour. Arabic or English."
   },
   {
-    "title": "Motivating and Influencing Others",
     "href": "/trainingprograms/motivating-and-influencing-others/",
-    "image": "/media/2026/10/motivating-and-influencing-others-course.webp",
-    "description": "Motivating and Influencing Others: build the influencing and motivation skills that help professionals bring people with them."
+    "title": "Motivating and Influencing Others Course | HNI KSA",
+    "image": "/media/2026/10/motivating-and-influencing-others-course-560x560.webp",
+    "description": "Motivation and influence training for managers in Saudi Arabia. Build an engaged team culture and lead without relying on authority. Arabic or English."
   },
   {
-    "title": "Ms Office",
     "href": "/trainingprograms/ms-office/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "Explore HNI's MS Office courses in the UAE, including Excel and PowerPoint training that builds practical skills for everyday work."
+    "title": "Excel and PowerPoint Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "Microsoft Office training in KSA: intermediate and advanced Excel and PowerPoint. Hands-on courses in Riyadh or online."
   },
   {
-    "title": "Ms Powerpoint",
     "href": "/trainingprograms/ms-powerpoint/",
-    "image": "/media/2026/11/ms-powerpoint-course.webp",
-    "description": "PowerPoint training from HNI. Build practical skills to create clear, engaging presentations and communicate your ideas with impact."
+    "title": "PowerPoint Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/ms-powerpoint-course-560x560.webp",
+    "description": "Microsoft PowerPoint training in KSA. Infographics, advanced charts and professional slide design. Hands-on, in-person or online."
   },
   {
-    "title": "Office Management",
     "href": "/trainingprograms/office-management/",
-    "image": "/media/2026/11/office-management-course.webp",
-    "description": "Office management course that builds the practical skills office managers need to organize priorities and keep operations running smoothly."
+    "title": "Office Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/office-management-course-560x560.webp",
+    "description": "Office management training in KSA for administrators and executive assistants. Planning, coordination, hosting and business writing."
   },
   {
-    "title": "Operational Excellence list",
-    "href": "/trainingprograms/operational-excellence-list/",
-    "image": "/media/2025/08/4.jpg",
-    "description": "Explore HNI's operational excellence and operations management courses, promoting efficiency, quality and ongoing improvement."
-  },
-  {
-    "title": "Operational Excellence",
     "href": "/trainingprograms/operational-excellence/",
-    "image": "/media/2026/10/operational-excellence-course.webp",
-    "description": "Operational excellence course from HNI. Build a practical understanding of how operations drive performance and where efficiency is won."
+    "title": "Operational Excellence Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/operational-excellence-course-560x560.webp",
+    "description": "Operational excellence training in KSA. Operations strategy, process improvement, inventory and people. In-house in Riyadh or online."
   },
   {
-    "title": "Performance Management",
+    "href": "/trainingprograms/operational-excellence-list/",
+    "title": "Operational Excellence Training in Saudi Arabia | HNI",
+    "image": "/media/2025/08/4-560x560.jpg",
+    "description": "Operational excellence courses in KSA: process reengineering, design thinking, business agility, feasibility studies and crisis management."
+  },
+  {
     "href": "/trainingprograms/performance-management/",
-    "image": "/media/2026/10/performance-management-course.webp",
-    "description": "Performance management course that gives managers a practical approach to setting clear goals and managing performance with confidence."
+    "title": "Performance Management Training in Saudi Arabia | HNI",
+    "image": "/media/2026/10/performance-management-course-560x560.webp",
+    "description": "Performance management course for managers and HR teams in KSA. Goal setting, appraisal methods and the full performance cycle. In-house or online."
   },
   {
-    "title": "Personal Branding",
     "href": "/trainingprograms/personal-branding/",
-    "image": "/media/2026/10/personal-branding-course.webp",
-    "description": "Personal branding course that helps professionals define how they want to be known and build a credible personal brand."
+    "title": "Personal Branding Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/personal-branding-course-560x560.webp",
+    "description": "Personal branding training in KSA. Clarify your values, manage impressions and build a credible professional brand. In-person or online, Arabic or English."
   },
   {
-    "title": "Power BI",
     "href": "/trainingprograms/power-bi/",
-    "image": "/media/2026/10/power-bi-course.webp",
-    "description": "Power BI course from HNI. Build practical Power BI skills to connect your data sources, shape and model data, and report with confidence."
+    "title": "Power BI Course in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/power-bi-course-560x560.webp",
+    "description": "Hands-on Power BI training in KSA. Connect data, model it and build interactive dashboards and reports. In-person in Riyadh or online."
   },
   {
-    "title": "Powerful Negotations",
     "href": "/trainingprograms/powerful-negotations/",
-    "image": "/media/2026/10/powerful-negotiations-course.webp",
-    "description": "Powerful Negotiations: practical negotiation training that helps your teams communicate confidently and reach better agreements."
+    "title": "Negotiation Skills Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/powerful-negotiations-course-560x560.webp",
+    "description": "Powerful Negotiations: a negotiation skills course in Riyadh and across KSA. Plan, persuade and close win-win agreements. Arabic or English delivery."
   },
   {
-    "title": "Problem Solving and Decision Making",
     "href": "/trainingprograms/problem-solving-and-decision-making/",
-    "image": "/media/2026/10/problem-solving-and-decision-making-course.webp",
-    "description": "Problem solving and decision making course that develops the structured thinking to get to the root of a problem and weigh the options."
+    "title": "Problem Solving and Decision Making Course in KSA | HNI",
+    "image": "/media/2026/10/problem-solving-and-decision-making-course-560x560.webp",
+    "description": "Problem solving and decision making training in Saudi Arabia. Root cause analysis, SIT tools and clear decision criteria. Arabic or English."
   },
   {
-    "title": "Process Management",
     "href": "/trainingprograms/process-management/",
-    "image": "/media/2026/11/process-management-course.webp",
-    "description": "Business process management course: build a clear, efficient approach to managing business processes and improving how work gets done."
+    "title": "Process and Quality Management Course in KSA | HNI",
+    "image": "/media/2026/11/process-management-course-560x560.webp",
+    "description": "Process and quality management training in Saudi Arabia. Quality assurance, metrics, QMS implementation and continual improvement."
   },
   {
-    "title": "Procurement Management",
     "href": "/trainingprograms/procurement-management/",
-    "image": "/media/2025/08/6.jpg",
-    "description": "Explore HNI's procurement courses in the UAE: training in strategic sourcing and managing supplier relationships for maximum impact."
+    "title": "Procurement Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/6-560x560.jpg",
+    "description": "Procurement and contract management training in KSA: contract management, contract negotiation and negotiation skills. Arabic or English."
   },
   {
-    "title": "Product Management",
     "href": "/trainingprograms/product-management/",
-    "image": "/media/2025/06/211.jpg",
-    "description": "Product management course from HNI. Develop the skills product managers need to shape a product from idea to launch and beyond."
+    "title": "Product Management Course in Saudi Arabia | HNI",
+    "image": "/media/2025/06/211-560x560.jpg",
+    "description": "Five-day product management course in KSA. The product manager role, new product development and cross-functional leadership. Arabic or English."
   },
   {
-    "title": "Project Management Fundamentals",
-    "href": "/trainingprograms/project-management-fundamentals/",
-    "image": "/media/2025/06/0-1.jpg",
-    "description": "Project Management Fundamentals: a project management basics course on how to plan, run and control a project from start to finish."
-  },
-  {
-    "title": "Project Management Professional (PMP)",
-    "href": "/trainingprograms/project-management-professional-pmp/",
-    "image": "/media/2025/06/00.jpg",
-    "description": "PMP course in Dubai and the UAE from HNI. Build professional-level project management capability across the PMI process groups."
-  },
-  {
-    "title": "project-management",
     "href": "/trainingprograms/project-management/",
-    "image": "/media/2026/08/First-Time-First-Managers-6-9.webp",
-    "description": "Explore HNI's project management courses in the UAE, guiding every stage from concept to completion with clarity and purpose."
+    "title": "Project Management Courses in Saudi Arabia | HNI",
+    "image": "/media/2026/08/First-Time-First-Managers-6-9-560x560.webp",
+    "description": "Project management training in KSA: fundamentals, agile project management, PMP exam preparation and product management. In-house or online."
   },
   {
-    "title": "Prompt Engineering",
+    "href": "/trainingprograms/project-management-fundamentals/",
+    "title": "Project Management Course in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2025/06/0-1-560x560.jpg",
+    "description": "Project management fundamentals course in KSA. Planning, tracking, risk and closure with practical tools. In-person in Riyadh or online."
+  },
+  {
+    "href": "/trainingprograms/project-management-professional-pmp/",
+    "title": "PMP Exam Preparation Course in Saudi Arabia | HNI",
+    "image": "/media/2025/06/00-560x560.jpg",
+    "description": "Five-day PMP exam preparation course in KSA covering all project management knowledge areas with exam-style practice. In-person or online."
+  },
+  {
     "href": "/trainingprograms/prompt-engineering/",
-    "image": "/media/2026/08/7678-1-30-5-12-28.webp",
-    "description": "Prompt engineering course from HNI. Build the practical prompting skills your teams need to get more accurate, useful results from AI."
+    "title": "Prompt Engineering Course in Saudi Arabia | HNI",
+    "image": "/media/2026/08/7678-1-30-5-12-28-560x560.webp",
+    "description": "Prompt engineering training in KSA. Structured prompts, Arabic and bilingual outputs and a reusable prompt library. Three days."
   },
   {
-    "title": "Public Speaking",
     "href": "/trainingprograms/public-speaking/",
-    "image": "/media/2026/10/public-speaking-course.webp",
-    "description": "Public speaking course from HNI. Build the confidence and delivery skills to structure a talk clearly and hold an audience."
+    "title": "Public Speaking Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/public-speaking-course-560x560.webp",
+    "description": "Public speaking training in KSA. Overcome nerves, structure your message and speak with confidence. In-person in Riyadh or online, Arabic or English."
   },
   {
-    "title": "Quality Control/Management",
     "href": "/trainingprograms/quality-control-management/",
-    "image": "/media/2026/11/quality-control-management-course.webp",
-    "description": "Quality control course that equips your teams with the knowledge and practical skills to strengthen quality across your operations."
+    "title": "Quality Control Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/quality-control-management-course-560x560.webp",
+    "description": "Quality control management training in KSA. SPC, control charts, sampling, process capability and cost of quality. Arabic or English."
   },
   {
-    "title": "Quality Management",
     "href": "/trainingprograms/quality-management/",
-    "image": "/media/2025/08/كم.jpg",
-    "description": "Explore HNI's quality management courses in the UAE: training programs tailored to your organization's quality standards and goals."
+    "title": "Quality Management Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/كم-560x560.jpg",
+    "description": "Quality management training in KSA: Lean Six Sigma Yellow and Green Belt, quality control, process management and BPR."
   },
   {
-    "title": "Report Writing",
     "href": "/trainingprograms/report-writing/",
-    "image": "/media/2026/11/report-writing-course.webp",
-    "description": "Report writing course from HNI. Develop the skills to organize information clearly and present findings effectively in every report."
+    "title": "Report Writing Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/report-writing-course-560x560.webp",
+    "description": "Report writing course in KSA for business and technical reports. Structure, clarity, recommendations and editing. Arabic or English, in-house or online."
   },
   {
-    "title": "Resilience",
     "href": "/trainingprograms/resilience/",
-    "image": "/media/2026/10/resilience-course.webp",
-    "description": "Resilience training that helps your people recover from setbacks faster, stay steady under pressure and keep performing through change."
+    "title": "Resilience Training in Saudi Arabia | HNI",
+    "image": "/media/2026/10/resilience-course-560x560.webp",
+    "description": "Resilience training in KSA. Build mental toughness and emotional fitness with the PERMA model and a personal resilience plan."
   },
   {
-    "title": "Resilient Leader",
     "href": "/trainingprograms/resilient-leader/",
-    "image": "/media/2026/10/resilient-leader-course.webp",
-    "description": "Resilient leadership training that helps your leaders stay steady under pressure, recover quickly from setbacks and keep teams moving."
+    "title": "Resilient Leadership Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/resilient-leader-course-560x560.webp",
+    "description": "The Resilient Leader: resilience training for managers in KSA. Stay focused under pressure, adapt to change and keep teams steady. Arabic or English."
   },
   {
-    "title": "Risk Management",
     "href": "/trainingprograms/risk-management/",
-    "image": "/media/2026/11/risk-management-course.webp",
-    "description": "Risk management course from HNI. Build practical risk management skills to identify potential risks, assess their impact and respond."
+    "title": "Risk Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/risk-management-course-560x560.webp",
+    "description": "Risk management training in KSA. Identify, assess and control risks with a practical process and risk register. In-house or online, Arabic or English."
   },
   {
-    "title": "Sales & Marketing",
     "href": "/trainingprograms/sales-marketing/",
-    "image": "/media/2025/06/9-1.jpg",
-    "description": "Explore HNI's sales and marketing courses in the UAE: training programs that sharpen your team's selling, marketing and customer skills."
+    "title": "Sales and Marketing Training in Saudi Arabia | HNI",
+    "image": "/media/2025/06/9-1-560x560.jpg",
+    "description": "Sales and marketing courses in KSA: sales skills, key account management, customer experience, digital marketing and negotiation."
   },
   {
-    "title": "Six Sigma Green Belt",
     "href": "/trainingprograms/six-sigma-green-belt/",
-    "image": "/media/2026/11/six-sigma-green-belt-course.webp",
-    "description": "Six Sigma Green Belt training from HNI. Develop advanced process improvement skills to reduce variation and solve complex quality problems."
+    "title": "Lean Six Sigma Green Belt Course in KSA | HNI",
+    "image": "/media/2026/11/six-sigma-green-belt-course-560x560.webp",
+    "description": "Lean Six Sigma Green Belt training in Saudi Arabia. Lead DMAIC projects with data-driven tools that cut waste and variation."
   },
   {
-    "title": "Six Sigma Yellow Belt",
     "href": "/trainingprograms/six-sigma-yellow-belt/",
-    "image": "/media/2026/11/six-sigma-yellow-belt-course.webp",
-    "description": "Six Sigma Yellow Belt training from HNI. Build practical process improvement skills to identify inefficiencies and reduce errors."
+    "title": "Lean Six Sigma Yellow Belt Course in KSA | HNI",
+    "image": "/media/2026/11/six-sigma-yellow-belt-course-560x560.webp",
+    "description": "Lean Six Sigma Yellow Belt training in Saudi Arabia. Waste, DMAIC and basic improvement tools for project team members."
   },
   {
-    "title": "Strategic Thinking And Planning",
     "href": "/trainingprograms/strategic-thinking-and-planning/",
-    "image": "/media/2026/10/strategic-thinking-and-planning-course.webp",
-    "description": "Strategic thinking training that builds the skills to read the bigger picture, set a clear direction and plan how to get there."
+    "title": "Strategic Planning Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/strategic-thinking-and-planning-course-560x560.webp",
+    "description": "Strategic thinking and planning training in KSA. Analyse your environment, set objectives and build a plan aligned with Vision 2030 goals."
   },
   {
-    "title": "Stress Management",
     "href": "/trainingprograms/stress-management/",
-    "image": "/media/2026/10/stress-management-course.webp",
-    "description": "Stress management course that helps your people recognize what drives their stress and apply practical techniques to manage it."
+    "title": "Stress Management Course in Saudi Arabia | HNI",
+    "image": "/media/2026/10/stress-management-course-560x560.webp",
+    "description": "Stress management training in KSA. Recognize stress, respond to pressure in healthy ways and improve work-life balance. Arabic or English."
   },
   {
-    "title": "Team & Collaboration",
     "href": "/trainingprograms/team-collaboration/",
-    "image": "/media/2025/08/unnamed-file-1.jpg",
-    "description": "Explore HNI's team development programs: training that helps teams grow stronger, collaborate better and achieve more together."
+    "title": "Teamwork Training Courses in Saudi Arabia | HNI",
+    "image": "/media/2025/08/unnamed-file-1-560x560.jpg",
+    "description": "Teamwork and collaboration courses in KSA: build collaborative teams, manage team conflict and handle difficult conversations."
   },
   {
-    "title": "Team Conflict Management",
     "href": "/trainingprograms/team-conflict-management/",
-    "image": "/media/2026/10/team-conflict-management-course.webp",
-    "description": "Team conflict management training that equips team leaders to surface tension early and manage disagreements fairly."
+    "title": "Team Conflict Management Course in KSA | HNI",
+    "image": "/media/2026/10/team-conflict-management-course-560x560.webp",
+    "description": "Team conflict management training in Saudi Arabia. Understand conflict, prevent escalation and resolve disputes fairly. Arabic or English."
   },
   {
-    "title": "The Digital Savvy",
-    "href": "/trainingprograms/the-digital-savvy/",
-    "image": "/media/2026/10/the-digital-savvy-course.webp",
-    "description": "The Digital Savvy: a digital skills course that helps your teams keep pace with workplace technology and adopt new tools with confidence."
+    "href": "/trainingprograms/the-digital-savy/",
+    "title": "Digital Skills Course for Employees in KSA | HNI",
+    "image": "/media/2026/10/the-digital-savvy-course-560x560.webp",
+    "description": "The Digital Savvy: digital workplace skills training in Saudi Arabia. Task tools, digital organization and communication platforms."
   },
   {
-    "title": "The Goal Scorer",
     "href": "/trainingprograms/the-goal-scorer/",
-    "image": "/media/2026/11/the-goal-scorer-course.webp",
-    "description": "The Goal Scorer: goal setting training that helps your teams turn ambitious goals into clear actions and focused priorities."
+    "title": "Goal Setting Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/the-goal-scorer-course-560x560.webp",
+    "description": "The Goal Scorer: a goal setting and execution course in KSA. Write SMART goals, align them with strategy and measure results. In-house or online."
   },
   {
-    "title": "The Professional Planning",
     "href": "/trainingprograms/the-professional-planning/",
-    "image": "/media/2026/11/the-professional-planning-course.webp",
-    "description": "The Professional Planning: build practical planning skills that help professionals set clear priorities and organize their work."
+    "title": "Planning and Time Management Course in KSA | HNI",
+    "image": "/media/2026/11/the-professional-planning-course-560x560.webp",
+    "description": "The Professional Planning course in Saudi Arabia: plan, prioritize and manage time with practical tools. In-person in Riyadh or online, Arabic or English."
   },
   {
-    "title": "The Sales Achiever",
     "href": "/trainingprograms/the-sales-achiever/",
-    "image": "/media/2026/11/the-sales-achiever-course.webp",
-    "description": "The Sales Achiever: sales training in Dubai and the UAE that equips your sales team to build stronger customer relationships."
+    "title": "Sales Skills Course in Saudi Arabia | HNI",
+    "image": "/media/2026/11/the-sales-achiever-course-560x560.webp",
+    "description": "The Sales Achiever: sales skills training in KSA. Customer-centred selling, cross-selling and up-selling techniques. In-person or online."
   },
   {
-    "title": "Train The Trainer",
     "href": "/trainingprograms/train-the-trainer/",
-    "image": "/media/2026/10/train-the-trainer-course.webp",
-    "description": "Train the Trainer program from HNI. Equip your trainers with adult learning principles, delivery methods and facilitation skills."
+    "title": "Train the Trainer Course in Saudi Arabia | HNI Riyadh",
+    "image": "/media/2026/10/train-the-trainer-course-560x560.webp",
+    "description": "Train the Trainer course in Riyadh and across KSA. Equip internal experts to design, facilitate and evaluate training. In-person or online, Arabic or English."
   }
 ]

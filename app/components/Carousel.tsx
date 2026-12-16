@@ -38,13 +38,27 @@ export default function Carousel({
   const container = useRef<HTMLDivElement>(null);
   const start = useRef(0);
   const dragged = useRef(false);
+  const [paused, setPaused] = useState(false);
+  const trackRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const [width, setWidth] = useState(1440);
   const [scrolling, setScrolling] = useState(className.includes("logo-scrol"));
   const slides = Children.toArray(children);
   const count = columns(width, options);
   const limit = Math.max(0, slides.length - count);
-  const current = Math.min(limit, index);
+  const loop = options.loop && limit > 0 && !scrolling;
+  const current = loop ? index : Math.min(limit, index);
+  const offset = current + (loop ? 1 : 0);
+  const visibleSlides = loop
+    ? [slides.at(-1), ...slides, ...slides.slice(0, count)]
+    : scrolling
+      ? slides.concat(slides)
+      : slides;
+  const activePage = loop
+    ? Math.floor(((index + slides.length) % slides.length) / count)
+    : current === limit
+      ? Math.ceil(limit / count)
+      : Math.floor(current / count);
   const gap = options.margin ?? 0;
   const padding = width < 576 ? 0 : (options.stagePadding ?? 0);
 
@@ -57,26 +71,48 @@ export default function Carousel({
   }, []);
 
   useEffect(() => {
-    if (!options.autoplay || !limit || scrolling || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = setInterval(() => setIndex((i) => (i + 1) % (limit + 1)), options.autoplayTimeout || 5000);
-    return () => clearInterval(timer);
-  }, [limit, options.autoplay, options.autoplayTimeout, scrolling]);
+    if (!options.autoplay || !limit || scrolling || paused || matchMedia("(prefers-reduced-motion: reduce)").matches)
+      return;
+    const timer = setTimeout(
+      () => setIndex(loop ? index + 1 : (index + 1) % (limit + 1)),
+      options.autoplayTimeout || 5000,
+    );
+    return () => clearTimeout(timer);
+  }, [index, limit, loop, paused, options.autoplay, options.autoplayTimeout, scrolling]);
 
   function move(step: number) {
     const next = current + step;
-    setIndex(options.loop ? (next + limit + 1) % (limit + 1) : Math.min(limit, Math.max(0, next)));
+    if (loop && (current < 0 || current >= slides.length)) return;
+    setIndex(loop ? next : Math.min(limit, Math.max(0, next)));
+  }
+
+  // Move from the cloned edge slide to its original without animating backwards.
+  function finishLoop() {
+    const track = trackRef.current;
+    if (!track || !loop || (current >= 0 && current < slides.length)) return;
+    const next = current < 0 ? slides.length - 1 : 0;
+    track.style.transition = "none";
+    track.style.transform = translate(next + 1);
+    track.getBoundingClientRect();
+    track.style.transition = "";
+    setIndex(next);
   }
 
   const spacing = "calc((100% + " + gap + "px) / " + count + ")";
+  const translate = (position: number) => `translateX(calc(-${position} * ${spacing}))`;
   const track = {
-    transform: "translateX(calc(-" + current + " * " + spacing + "))",
-    transition: "transform 450ms ease",
+    transform: translate(offset),
     "--hni-shift": "calc(" + slides.length + " * " + spacing + ")",
     animationDuration: scrolling ? slides.length * 1.3 + "s" : undefined,
   } as CSSProperties;
 
   return (
-    <div ref={container} className={className.replace("has-ccols-spacing", "") + " owl-loaded owl-drag"}>
+    <div
+      ref={container}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      className={className.replace("has-ccols-spacing", "") + " owl-loaded owl-drag"}
+    >
       <div
         className="owl-stage-outer tw:touch-pan-y"
         style={{ marginInline: padding }}
@@ -97,12 +133,19 @@ export default function Carousel({
           if (dragged.current) move(Math.sign(delta));
         }}
       >
-        <div className="owl-stage tw:flex! tw:flex-nowrap!" style={track}>
-          {(scrolling ? slides.concat(slides) : slides).map((slide, i) => (
+        <div
+          ref={trackRef}
+          className="owl-stage tw:flex! tw:flex-nowrap!"
+          style={track}
+          onTransitionEnd={(event) => {
+            if (event.target === event.currentTarget) finishLoop();
+          }}
+        >
+          {visibleSlides.map((slide, i) => (
             <div
               key={i}
-              className={"owl-item" + (i >= current && i < current + count ? " active" : "")}
-              inert={scrolling ? i >= slides.length : i < current || i >= current + count}
+              className={"owl-item" + (i >= offset && i < offset + count ? " active" : "")}
+              inert={scrolling ? i >= slides.length : i < offset || i >= offset + count}
               style={{ flex: "0 0 calc(" + spacing + " - " + gap + "px)", marginRight: gap }}
             >
               {slide}
@@ -135,7 +178,7 @@ export default function Carousel({
               type="button"
               key={i}
               aria-label={"Slide group " + (i + 1)}
-              className={"owl-dot" + (current === Math.min(limit, i * count) ? " active" : "")}
+              className={"owl-dot" + (activePage === i ? " active" : "")}
               onClick={() => setIndex(i * count)}
             >
               <span />

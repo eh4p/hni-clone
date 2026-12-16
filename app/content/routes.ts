@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 
-export type ContentProps = Pick<PageProps<"/[[...slug]]">, "searchParams">;
+export type ContentProps = Pick<PageProps<"/[[...slug]]">, "searchParams"> & { path: string };
 
 export function searchQuery({ s }: Awaited<ContentProps["searchParams"]>) {
   return (Array.isArray(s) ? s[0] : s)?.trim() || "";
@@ -10,2620 +10,2822 @@ type Route = {
   title: string;
   description: string;
   className: string;
-  styles: string | null;
   load: () => Promise<React.ComponentType<ContentProps>>;
 };
 
 export function getRoute(slug: string[] = []) {
-  const path = slug.join("/");
+  let path = slug.join("/");
+  if (path.includes("%")) {
+    try {
+      path = decodeURI(path);
+    } catch {
+      notFound();
+    }
+  }
   if (!Object.hasOwn(routes, path)) notFound();
-  return routes[path];
+  return { ...routes[path], path };
 }
 
+const loadArchive = async () => (await import("@/app/components/Archives")).ArchivePage;
+const loadProgram = async () => (await import("@/app/components/Programs")).ProgramPage;
+
 export const routes: Record<string, Route> = {
-  about: {
-    title: "HNI: Human Network International",
+  "": {
+    title: "Corporate Training Company in Saudi Arabia | HNI",
     description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
+      "HNI delivers corporate training and HR consulting in Riyadh and across Saudi Arabia: leadership, soft skills, AI and L&D programs in Arabic and English.",
+    className: "home site-singular page-template-default page page-id-24198 full blog-1 ui-responsive",
+    load: async () => (await import("./home")).Home,
+  },
+  about: {
+    title: "About HNI Saudi Arabia | Corporate Training in Riyadh",
+    description:
+      "HNI is a corporate training and HR consulting company with an office in Riyadh, serving organizations across Saudi Arabia since 2010 with 100+ L&D professionals.",
     className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
     load: async () => (await import("./about")).About,
   },
+  home: {
+    title: "Home-7 - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular page-template-default page page-id-2 full blog-1 ui-responsive",
+    load: async () => (await import("./alternate-home")).AlternateHome,
+  },
+  ar: {
+    title: "Corporate Training Company in Saudi Arabia | HNI",
+    description:
+      "HNI delivers corporate training and HR consulting in Riyadh and across Saudi Arabia: leadership, soft skills, AI and L&D programs in Arabic and English.",
+    className: "home site-singular page-template-default page page-id-24198 full blog-1 ui-responsive",
+    load: async () => (await import("./home")).Home,
+  },
+  "ar/انضم-إلينا-2": {
+    title: "انضم إلينا - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular page-template-default page page-id-11303 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic7f02cb2,
+  },
+  "ar/حول-hni": {
+    title: "حول HNI - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular page-template-default page page-id-11289 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic578ebb2,
+  },
+  "ar/عملاؤنا": {
+    title: "عملاؤنا - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular page-template-default page page-id-11319 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicf7cd953,
+  },
+  "ar/مقرّاتنا": {
+    title: "مقرّاتنا - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular page-template-default page page-id-11310 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic75dfa7b,
+  },
+  "ar/author/adnin-hadeer": {
+    title: "adnin-hadeer, Author at HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive author author-adnin-hadeer author-3 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicf8bc6df,
+  },
+  "ar/author/imholdinguk": {
+    title: "imholdingUk, Author at HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive author author-imholdinguk author-1 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic86be0f7,
+  },
+  "ar/faq": {
+    title: "FAQs Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-faq full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic1995ece,
+  },
+  "ar/member": {
+    title: "Member Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-member full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/abdallah-ramzy": {
+    title: "Abdallah Ramzy - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10514 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic9490dea,
+  },
+  "ar/member/abdullah-alduraywish": {
+    title: "Abdullah Alduraywish - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10466 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabice09e9b0,
+  },
+  "ar/member/ahmed-rabie": {
+    title: "Ahmed Rabie - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10491 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic46cd472,
+  },
+  "ar/member/amira-gohnim": {
+    title: "Amira Gohnim - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10515 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicebbac6c,
+  },
+  "ar/member/amr-abdelaziz": {
+    title: "Amr Abdelaziz - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10473 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd6ba22f,
+  },
+  "ar/member/andrew-mayo": {
+    title: "Andrew Mayo - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10527 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicf3fc57d,
+  },
+  "ar/member/asmaa-refaat": {
+    title: "Asmaa Refaat - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10486 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic33543d2,
+  },
+  "ar/member/avainsh-iyer": {
+    title: "Avainsh Iyer - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10465 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicef67b35,
+  },
+  "ar/member/aya-emad": {
+    title: "Aya Emad - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10505 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic022b197,
+  },
+  "ar/member/ayman-rizk": {
+    title: "Ayman Rizk - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10523 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicf46f580,
+  },
+  "ar/member/engy-barakat": {
+    title: "Engy Barakat - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10467 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic767a0fa,
+  },
+  "ar/member/geroge-mourkus": {
+    title: "Geroge Mourkus - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10516 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic65907a5,
+  },
+  "ar/member/hanan-nagi": {
+    title: "HANAN NAGI - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-2517 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic9561ce8,
+  },
+  "ar/member/heba-mohamed": {
+    title: "Heba Mohamed - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10477 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd952539,
+  },
+  "ar/member/hend-hegazy": {
+    title: "Hend Hegazy - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10470 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicc39b35c,
+  },
+  "ar/member/hosam-fawzy": {
+    title: "Hosam Fawzy - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10488 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic639fb8f,
+  },
+  "ar/member/mai-sami": {
+    title: "Mai Sami - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10497 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd8e8304,
+  },
+  "ar/member/marwa-samy": {
+    title: "Marwa Samy - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10506 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic675dac9,
+  },
+  "ar/member/marwan-aboleila": {
+    title: "Marwan Aboleila - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10481 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic9155169,
+  },
+  "ar/member/maryam-elgaby": {
+    title: "Maryam Elgaby - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10472 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic7ca5a12,
+  },
+  "ar/member/menna-nashaat": {
+    title: "Menna Nashaat - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10487 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicfa9ba60,
+  },
+  "ar/member/merna-medhat": {
+    title: "Merna Medhat - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10498 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicc19a2b5,
+  },
+  "ar/member/merna-terny": {
+    title: "Merna Terny - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10513 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicaf52b7b,
+  },
+  "ar/member/mohamed-abdallah": {
+    title: "Mohamed Abdallah - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10458 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic1c481a7,
+  },
+  "ar/member/mohamed-gamal": {
+    title: "Mohamed Gamal - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10524 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic97c15d0,
+  },
+  "ar/member/mona-shaheen": {
+    title: "Mona Shaheen - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10461 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic3124bf7,
+  },
+  "ar/member/nadia-ali": {
+    title: "Nadia Ali - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10517 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd079158,
+  },
+  "ar/member/nermin-abdelnaser": {
+    title: "Nermin Abdelnaser - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10478 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicc54a12d,
+  },
+  "ar/member/nevine-mohamed": {
+    title: "Nevine Mohamed - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10510 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic307df9f,
+  },
+  "ar/member/page/2": {
+    title: "Member Archive - الصفحة 2 من 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl archive paged post-type-archive post-type-archive-member paged-2 post-type-paged-2 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/page/3": {
+    title: "Member Archive - الصفحة 3 من 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl archive paged post-type-archive post-type-archive-member paged-3 post-type-paged-3 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/page/4": {
+    title: "Member Archive - الصفحة 4 من 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl archive paged post-type-archive post-type-archive-member paged-4 post-type-paged-4 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/page/5": {
+    title: "Member Archive - الصفحة 5 من 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl archive paged post-type-archive post-type-archive-member paged-5 post-type-paged-5 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/page/6": {
+    title: "Member Archive - الصفحة 6 من 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl archive paged post-type-archive post-type-archive-member paged-6 post-type-paged-6 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "ar/member/rasha-ghazi": {
+    title: "Rasha Ghazi - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10499 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd965fc1,
+  },
+  "ar/member/salma-adel": {
+    title: "Salma Adel - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10507 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicec66b73,
+  },
+  "ar/member/sara-sadat": {
+    title: "Sara Sadat - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10482 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicb2ba2d4,
+  },
+  "ar/member/shahenda-elghndokly": {
+    title: "Shahenda Elghndokly - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10520 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicfe59c69,
+  },
+  "ar/member/shatha-alhashmi": {
+    title: "Shatha Alhashmi - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10534 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabica0c811c,
+  },
+  "ar/member/tarinm-adel": {
+    title: "Tarinm Adel - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10502 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicbdf2d4e,
+  },
+  "ar/member/youstena-youssef": {
+    title: "Youstena Youssef - HNI Saudi Arabia",
+    description: "",
+    className: "rtl site-singular member-template-default single single-member postid-10474 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabica75374e,
+  },
+  "ar/portfolio": {
+    title: "Portfolios Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-portfolio full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic8d0d5df,
+  },
+  "ar/portfolio/hni-services": {
+    title: "HNI Services - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular portfolio-template-default single single-portfolio postid-6601 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic832913d,
+  },
+  "ar/service": {
+    title: "Services Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-service full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicf7606ae,
+  },
+  "ar/signatureprograms": {
+    title: "Signature Programs Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-signatureprograms full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic2156f08,
+  },
+  "ar/signatureprograms/القيادة-باستخدام-الذكاء-الاصطناعي": {
+    title: "القيادة باستخدام الذكاء الاصطناعي - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11241 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd7c0242,
+  },
+  "ar/signatureprograms/المديرون-الجدد": {
+    title: "المديرون الجدد - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11237 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic47b0edb,
+  },
+  "ar/signatureprograms/المشرفون-الجدد": {
+    title: "المشرفون الجدد - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11272 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic3ffb2fe,
+  },
+  "ar/signatureprograms/المشرفون-المباشرون": {
+    title: "المشرفون المباشرون - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11250 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic6b5a499,
+  },
+  "ar/signatureprograms/المعسكرات-التدريبية-لأساسيات-الأعما": {
+    title: "المعسكرات التدريبية لأساسيات الأعمال - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11262 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic4938171,
+  },
+  "ar/signatureprograms/برنامج-التأهيل-لسوق-العمل": {
+    title: "برنامج التأهيل لسوق العمل - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11254 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic7eeb463,
+  },
+  "ar/signatureprograms/برنامج-القادة-الناشئين": {
+    title: "برنامج القادة الناشئين - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11233 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic7e21494,
+  },
+  "ar/signatureprograms/برنامج-حياكم-لتطوير-المبيعات-الهاتفي": {
+    title: "برنامج حياكم لتطوير المبيعات الهاتفية - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11258 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic49c82a7,
+  },
+  "ar/signatureprograms/برنامج-هيّ-لتطوير-المرأة": {
+    title: "برنامج هيّ لتطوير المرأة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11277 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicd21f516,
+  },
+  "ar/signatureprograms/تطوير-الخريجين-الجدد": {
+    title: "تطوير الخريجين الجدد - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11246 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabica470f7b,
+  },
+  "ar/signatureprograms/تطوير-القيادة": {
+    title: "تطوير القيادة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11230 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic6ae71e9,
+  },
+  "ar/signatureprograms/معسكر-الشباب-للاستدامة": {
+    title: "معسكر الشباب للاستدامة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular signatureprograms-template-default single single-signatureprograms postid-11267 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic41c6c37,
+  },
+  "ar/trainingprograms": {
+    title: "Training Programs Archive - HNI Saudi Arabia",
+    description: "",
+    className: "rtl archive post-type-archive post-type-archive-trainingprograms full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic3ea8bb5,
+  },
+  "ar/trainingprograms/إدارة-الجودة": {
+    title: "إدارة الجودة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11211 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabiccb02890,
+  },
+  "ar/trainingprograms/إدارة-المشاريع": {
+    title: "إدارة المشاريع - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11184 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabica7edf59,
+  },
+  "ar/trainingprograms/إدارة-المشتريات": {
+    title: "إدارة المشتريات - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11179 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic3d7a821,
+  },
+  "ar/trainingprograms/التميّز-التشغيلي": {
+    title: "التميّز التشغيلي - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11168 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabicdde5d02,
+  },
+  "ar/trainingprograms/الفريق-والتعاون": {
+    title: "الفريق والتعاون - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11195 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic8510b7e,
+  },
+  "ar/trainingprograms/القيادة-والإدارة": {
+    title: "القيادة والإدارة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11174 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic66ad3e4,
+  },
+  "ar/trainingprograms/المبيعات-والتسويق": {
+    title: "المبيعات والتسويق - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11226 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic5e2c584,
+  },
+  "ar/trainingprograms/المهارات-الشخصية": {
+    title: "المهارات الشخصية - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11206 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic17df03f,
+  },
+  "ar/trainingprograms/الموارد-البشرية": {
+    title: "الموارد البشرية - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11190 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic4f31d95,
+  },
+  "ar/trainingprograms/الوعي-الرقمي": {
+    title: "الوعي الرقمي - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11201 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic5e4c896,
+  },
+  "ar/trainingprograms/مايكروسوفت-أوفيس": {
+    title: "مايكروسوفت أوفيس - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11215 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic836af2f,
+  },
+  "ar/trainingprograms/مهارات-الأعمال": {
+    title: "مهارات الأعمال - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11222 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic1d02c6f,
+  },
+  "ar/trainingprograms/مهارات-الإدارة": {
+    title: "مهارات الإدارة - HNI Saudi Arabia",
+    description: "",
+    className:
+      "rtl site-singular trainingprograms-template-default single single-trainingprograms postid-11218 full blog-1 ui-responsive",
+    load: async () => (await import("./ar/pages")).Arabic009a3a0,
+  },
   "author/adnin-hadeer": {
-    title: "adnin-hadeer, Author at HNI UAE",
+    title: "adnin-hadeer, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-adnin-hadeer author-3 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorAdninHadeer,
+    load: loadArchive,
   },
   "author/aisel-hni": {
-    title: "Aisel hni, Author at HNI UAE",
+    title: "Aisel hni, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-aisel-hni author-9 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorAiselHni,
+    load: loadArchive,
   },
   "author/aml-mohammed": {
-    title: "Aml Mohammed, Author at HNI UAE",
+    title: "Aml Mohammed, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-aml-mohammed author-11 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorAmlMohammed,
+    load: loadArchive,
   },
   "author/heba-hni": {
-    title: "mohamed mabrouk, Author at HNI UAE",
+    title: "mohamed mabrouk, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-heba-hni author-12 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorHebaHni,
+    load: loadArchive,
   },
   "author/imholdinguk": {
-    title: "imholdingUk, Author at HNI UAE",
+    title: "imholdingUk, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-imholdinguk author-1 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorImholdinguk,
+    load: loadArchive,
   },
   "author/mostafaali": {
-    title: "IM Company, Author at HNI UAE",
+    title: "IM Company, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-mostafaali author-10 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorMostafaali,
+    load: loadArchive,
   },
   "author/rana-metwally": {
-    title: "rana metwally, Author at HNI UAE",
+    title: "rana metwally, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-rana-metwally author-5 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorRanaMetwally,
-  },
-  "author/shriene": {
-    title: "Shriene Sultan, Author at HNI UAE",
-    description: "",
-    className: "archive author author-shriene author-7 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorShriene,
+    load: loadArchive,
   },
   "author/tamer": {
-    title: "Tamer Eid, Author at HNI UAE",
+    title: "Tamer Eid, Author at HNI Saudi Arabia",
     description: "",
     className: "archive author author-tamer author-8 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).AuthorTamer,
+    load: loadArchive,
   },
   awards: {
-    title: "HNI Awards & Recognition | Learning and Development UAE",
+    title: "HNI Awards | Recognition for Learning and Leadership",
     description:
-      "HNI's awards and recognition, including Visionary of the Year 2025 by Entrepreneur Middle East and best use of technology to drive learning.",
+      "Awards and recognition for HNI, including Employee Happiness Summit silver awards, Entrepreneur Middle East honors and the Women in Tech Award.",
     className: "site-singular page-template-default page page-id-20592 full blog-1 ui-responsive",
-    styles: "awards",
     load: async () => (await import("./awards")).Awards,
   },
   blog: {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
+    title: "Blog - HNI Saudi Arabia",
+    description: "",
     className: "blog full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).Blog,
+    load: loadArchive,
   },
-  "blog/10-skills-every-employee-should-master-and-how-corporate-training-makes-it-happen": {
-    title: "10 Skills Every Employee Should Master | HNI",
+  "blog/being-the-smartest-in-the-room-is-no-longer-enough-for-leaders-in-saudi-organizations": {
+    title: "Being the Smartest in the Room Is No Longer Enough for Leaders in Saudi Organizations | HNI Saudi Arabia",
     description:
-      "Employees need more than technical expertise. Discover 10 skills every employee should master, from communication and time management to problem-solving.",
+      "One reason leadership development is difficult is that it touches identity. Many leaders built their careers on being the expert. Letting go of that role can feel like losing value.",
     className:
-      "site-singular post-template-default single single-post postid-20431 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24268 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2024")).Blog10SkillsEveryEmployeeShouldMasterAndHowCorporateTrainingMakesItHappen,
+      (await import("./blog/posts")).BlogBeingTheSmartestInTheRoomIsNoLongerEnoughForLeadersInSaudiOrganiza,
   },
-  "blog/4-innovative-training-programs-to-empower-your-new-millennial-employees": {
-    title: "4 Training Programs to Empower Millennial Employees | HNI",
+  "blog/communication-skills": {
+    title: "4 Innovative Training Programs to Empower Your New Millennial Employees",
     description:
-      "Training new hires helps them integrate and contribute. Four training programs for millennial employees, from business etiquette to public speaking.",
+      "Training new hires is key to ensuring they integrate smoothly into your company and contribute to its growth.",
     className:
-      "site-singular post-template-default single single-post postid-20423 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2024")).Blog4InnovativeTrainingProgramsToEmpowerYourNewMillennialEmployees,
+      "site-singular post-template-default single single-post postid-24285 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCommunicationSkills,
   },
-  "blog/advanced-excel-formulas-professionals": {
-    title: "20 Advanced Excel Formulas Every Professional Needs | HNI",
+  "blog/communication-skills-course": {
+    title: "From Employee to Leader: How Training Bridges the Gap",
     description:
-      "20 advanced Excel formulas with examples: XLOOKUP, IFS, TEXTSPLIT, NETWORKDAYS, FILTER, SUMIFS and more, plus when to move to Power BI.",
+      "Becoming a leader involves a unique set of skills and a growth mentality in addition to technical expertise.",
     className:
-      "site-singular post-template-default single single-post postid-24752 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogAdvancedExcelFormulasProfessionals,
-  },
-  "blog/beyond-the-classroom-how-leadership-training-and-team-building-strengthen-corporate-teams": {
-    title: "Leadership Training & Team Building for Stronger Teams | HNI",
-    description:
-      "Training alone isn't enough. See how team building reinforces leadership training by improving communication, collaboration and quick thinking.",
-    className:
-      "site-singular post-template-default single single-post postid-20477 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2025"))
-        .BlogBeyondTheClassroomHowLeadershipTrainingAndTeamBuildingStrengthenCorporateTeams,
-  },
-  "blog/build-a-productive-workforce-with-hni": {
-    title: "Build a Productive Workforce With HNI Training",
-    description:
-      "Why do teams keep missing deadlines? From poor planning to unclear ownership, see what holds a workforce back and how to build a productive one.",
-    className:
-      "site-singular post-template-default single single-post postid-20828 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogBuildAProductiveWorkforceWithHni,
-  },
-  "blog/calculating-annual-leave-for-part-time-employees": {
-    title: "Annual Leave Calculation UAE: Part-Time Employees Guide | HNI",
-    description:
-      "Annual leave calculation in the UAE for part-time employees: the prorata formula, worked examples and common mistakes HR teams should avoid.",
-    className:
-      "site-singular post-template-default single single-post postid-20285 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogCalculatingAnnualLeaveForPartTimeEmployees,
-  },
-  "blog/companies-with-best-training-and-development-programs-what-sets-them-apart": {
-    title: "Best Training Programs: What Sets Them Apart | HNI",
-    description:
-      "What sets companies with the best training and development programs apart: retaining and empowering talent, building leaders and staying competitive.",
-    className:
-      "site-singular post-template-default single single-post postid-20424 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-companies-with-best-training-and-development-programs-what-sets-them-apart",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogCompaniesWithBestTrainingAndDevelopmentProgramsWhatSetsThemApart,
+      "site-singular post-template-default single single-post postid-24283 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCommunicationSkillsCourse,
   },
   "blog/conquering-the-stage-how-public-speaking-courses-in-dubai-can-empower-your-team": {
-    title: "Public Speaking Courses in Dubai for Your Team | HNI",
-    description:
-      "Public speaking courses in Dubai go beyond stage fright. See how training tailored to every level helps your team communicate with confidence.",
+    title: "Conquering the Stage: How Public Speaking Courses in Dubai Can Empower Your Team - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20368 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
     load: async () =>
-      (await import("./blog/posts-2024")).BlogConqueringTheStageHowPublicSpeakingCoursesInDubaiCanEmpowerYourTeam,
+      (await import("./blog/posts")).BlogConqueringTheStageHowPublicSpeakingCoursesInDubaiCanEmpowerYourTea,
   },
-  "blog/corporate-training-myths-busted-what-really-works-in-building-a-great-team": {
-    title: "Corporate Training Myths Busted: What Really Works | HNI",
+  "blog/corporate-companies-in-saudi-arabia": {
+    title: "How Corporate Training is Reshaping Saudi Arabia Businesses",
     description:
-      "Corporate training myths busted: training is not one-size-fits-all, one workshop is not enough and it is not only for new employees.",
+      "The business world is changing at a rate never seen before. Corporate companies in Saudi Arabia are realizing that investing in employee growth is not only beneficial but also crucial in a business environment that is constantly changing.",
     className:
-      "site-singular post-template-default single single-post postid-20442 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2024")).BlogCorporateTrainingMythsBustedWhatReallyWorksInBuildingAGreatTeam,
+      "site-singular post-template-default single single-post postid-24272 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateCompaniesInSaudiArabia,
   },
-  "blog/courses-to-take-if-you-aspire-to-become-a-ceo": {
-    title: "Courses to Take If You Aspire to Become a CEO | HNI",
+  "blog/corporate-training": {
+    title: "The Hidden Costs of Ineffective Corporate Training Programs",
     description:
-      "Becoming a CEO takes leadership and strategic thinking. Explore courses to take, from business administration and agile management to operations.",
+      "Corporate training is a vital investment for any organization, but poorly designed training programs can do more harm than good.",
     className:
-      "site-singular post-template-default single single-post postid-20493 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2025")).BlogCoursesToTakeIfYouAspireToBecomeACeo,
+      "site-singular post-template-default single single-post postid-24279 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateTraining,
   },
-  "blog/creative-thinking-techniques-at-work": {
-    title: "Creative Thinking Techniques for Work: 10 Methods | HNI",
+  "blog/corporate-training-2": {
+    title: "5 Keys on How to Measure the Success of Your Corporate Training",
     description:
-      "10 creative thinking techniques for work, from brainstorming and SCAMPER to Six Thinking Hats and design thinking sprints, plus culture tips.",
+      "Investing in corporate training is essential for improving employee skills, boosting productivity, and driving business success.",
     className:
-      "site-singular post-template-default single single-post postid-24750 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogCreativeThinkingTechniquesAtWork,
+      "site-singular post-template-default single single-post postid-24274 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateTraining2,
   },
-  "blog/customer-service-skills-frontline-teams": {
-    title: "15 Customer Service Skills Every Team Needs | HNI",
+  "blog/corporate-training-3": {
+    title: "The Future of Corporate Training in UAE",
     description:
-      "15 customer service skills every frontline team needs, with practical examples on listening, empathy, complaints and staying calm under pressure.",
+      "Corporate training is now a strategic need for companies striving to stay competitive, not only as a way of employee development.",
     className:
-      "site-singular post-template-default single single-post postid-24751 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogCustomerServiceSkillsFrontlineTeams,
+      "site-singular post-template-default single single-post postid-24273 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateTraining3,
   },
-  "blog/employee-onboarding-process-90-day-plan-uae": {
-    title: "Employee Onboarding Process: 90-Day Plan | HNI",
+  "blog/corporate-training-companies-in-uae": {
+    title: "The Impact of Corporate Training on Employee Morale and Company Culture",
     description:
-      "Employee onboarding process: a 90-day plan for UAE companies with a copyable checklist, the manager's role and ways to measure onboarding success.",
+      "In today’s fast-paced business world, keeping employees motivated and engaged is crucial. Corporate training is among the finest ways to accomplish this.",
     className:
-      "site-singular post-template-default single single-post postid-24753 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogEmployeeOnboardingProcess90DayPlanUae,
+      "site-singular post-template-default single single-post postid-24286 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateTrainingCompaniesInUae,
   },
-  "blog/from-employee-development-to-business-performance": {
-    title: "From Employee Development to Business Performance | HNI",
+  "blog/corporate-training-companies-in-uae-2": {
+    title: "Corporate Training Myths Busted: What Really Works in Building a Great Team",
     description:
-      "Signs your company needs L&D consulting, from flat performance to managers who struggle to lead, and how employee development drives results.",
+      "Myths frequently undermine the potential of corporate training, despite the fact that it is essential for any organization.",
     className:
-      "site-singular post-template-default single single-post postid-20787 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogFromEmployeeDevelopmentToBusinessPerformance,
+      "site-singular post-template-default single single-post postid-24281 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCorporateTrainingCompaniesInUae2,
   },
-  "blog/from-employee-to-leader-how-training-bridges-the-gap": {
-    title: "From Employee to Leader: How Training Bridges the Gap | HNI",
+  "blog/customer-service": {
+    title: "The Importance of Giving Customer Support Training to Your Employees",
     description:
-      "Becoming a leader takes new skills and a growth mindset. See how corporate training helps employees move from team member to leader.",
+      "In today's competitive corporate world, providing exceptional customer service is more crucial than ever.",
     className:
-      "site-singular post-template-default single single-post postid-20435 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogFromEmployeeToLeaderHowTrainingBridgesTheGap,
+      "site-singular post-template-default single single-post postid-24276 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogCustomerService,
+  },
+  "blog/digital-technologies": {
+    title: "The Importance of Giving Your Team Training on Digital Awareness",
+    description:
+      "Staying ahead of digital technologies is essential for businesses striving to stay competitive in today's fast-paced digital world.",
+    className:
+      "site-singular post-template-default single single-post postid-24277 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogDigitalTechnologies,
+  },
+  "blog/emotional-intelligence": {
+    title: "The Power of Soft Skills: Emotional Intelligence and Communication in Corporate Success",
+    description:
+      "In today’s hyper-competitive business landscape, technical skills can only get you so far. The real game-changers? both communication and emotional intelligence.",
+    className:
+      "site-singular post-template-default single single-post postid-24288 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogEmotionalIntelligence,
   },
   "blog/from-theory-to-practice-ensuring-real-world-application-of-corporate-training": {
-    title: "From Theory to Practice: Applying Corporate Training | HNI",
-    description:
-      "Training only pays off when it is applied. Explore methods for ensuring practical application of corporate training, and how HNI bridges the gap.",
+    title: "From Theory to Practice: Ensuring Real-World Application of Corporate Training - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20393 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
     load: async () =>
-      (await import("./blog/posts-2024")).BlogFromTheoryToPracticeEnsuringRealWorldApplicationOfCorporateTraining,
+      (await import("./blog/posts")).BlogFromTheoryToPracticeEnsuringRealWorldApplicationOfCorporateTrainin,
   },
-  "blog/hanan-nagi-a-story-that-makes-egyptian-women-believe-in-more": {
-    title: "Hanan Nagi: Helping Egyptian Women Believe in More | HNI",
+  "blog/from-vision-to-execution-why-most-business-strategies-fail": {
+    title: "From Vision to Execution: Why Most Business Strategies Fail | HNI Saudi Arabia",
     description:
-      "For many people, she is the Founder and CEO of HNI. She is a leader, a learning and development professional, a speaker, an entrepreneur and a woman who has built a career across the Middle East.",
+      "Understanding why business strategies fail is the first step toward improving execution.The gap between vision and execution is not inevitable—it can be closed with the right leadership approach, clear communication, and a focus on accountability.",
     className:
-      "site-singular post-template-default single single-post postid-24008 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-hanan-nagi-a-story-that-makes-egyptian-women-believe-in-more",
-    load: async () => (await import("./blog/posts-2026-oct")).BlogHananNagiAStoryThatMakesEgyptianWomenBelieveInMore,
-  },
-  "blog/hanan-nagi-founder-and-ceo-human-network-international-with-her-team": {
-    title: "HNI Launches New Branch in Saudi Arabia",
-    description:
-      "Dubai-based HNI announces a new branch office in Saudi Arabia, expanding the training and consultancy firm's footprint in the region.",
-    className:
-      "site-singular post-template-default single single-post postid-20336 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-hanan-nagi-founder-and-ceo-human-network-international-with-her-team",
-    load: async () =>
-      (await import("./blog/posts-2022")).BlogHananNagiFounderAndCeoHumanNetworkInternationalWithHerTeam,
-  },
-  "blog/high-quality-hr-consultancy-dubai-top-rated-services-for-your-business": {
-    title: "HR Consultancy Dubai: Services for Your Business | HNI",
-    description:
-      "What a high quality HR consultancy in Dubai offers: strategic human resource consulting and core services that help your business adapt.",
-    className:
-      "site-singular post-template-default single single-post postid-20377 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-companies-with-best-training-and-development-programs-what-sets-them-apart",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogHighQualityHrConsultancyDubaiTopRatedServicesForYourBusiness,
+      "site-singular post-template-default single single-post postid-24258 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogFromVisionToExecutionWhyMostBusinessStrategiesFail,
   },
   "blog/hni-launches-metaverse-training-programme": {
-    title: "HNI Launches Metaverse Training Programme",
-    description:
-      "HNI announces an interactive training course that helps businesses understand the benefits and opportunities of the Metaverse.",
+    title: "HNI launches Metaverse Training Program - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20322 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2022")).BlogHniLaunchesMetaverseTrainingProgramme,
+    load: async () => (await import("./blog/posts")).BlogHniLaunchesMetaverseTrainingProgramme,
   },
   "blog/hni-wins-silver-prize-at-employee-happiness-summit-awards": {
-    title: "HNI Wins Silver at Employee Happiness Summit Awards",
-    description:
-      "HNI wins the silver prize at the Employee Happiness Summit & Awards, recognizing the best use of technology to drive learning initiatives.",
+    title: "HNI Wins Silver Prize at Employee Happiness Summit & Awards - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20530 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2023")).BlogHniWinsSilverPrizeAtEmployeeHappinessSummitAwards,
+    load: async () => (await import("./blog/posts")).BlogHniWinsSilverPrizeAtEmployeeHappinessSummitAwards,
   },
-  "blog/how-leadership-hr-and-management-depend-on-each-other": {
-    title: "How Leadership, HR and Management Depend on Each Other | HNI",
+  "blog/how-great-leaders-build-high-performance-teams-that-last": {
+    title: "How Great Leaders Build High-Performance Teams That Last | HNI Saudi Arabia",
     description:
-      "When work feels heavier than it should, the ecosystem is out of balance. See how leadership, management and HR depend on each other.",
+      "In a world where change is constant, the ability to build and sustain strong teams is one of the most valuable leadership skills.",
     className:
-      "site-singular post-template-default single single-post postid-20364 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-how-leadership-hr-and-management-depend-on-each-other",
-    load: async () => (await import("./blog/posts-2025")).BlogHowLeadershipHrAndManagementDependOnEachOther,
+      "site-singular post-template-default single single-post postid-24256 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogHowGreatLeadersBuildHighPerformanceTeamsThatLast,
   },
-  "blog/how-to-become-a-confident-public-speaker": {
-    title: "How to Become a Confident Public Speaker | HNI",
-    description:
-      "Public speaking terrifies many people, but mastering it can change your personal and professional life. Learn how to become a confident speaker.",
+  "blog/human-network-international-launches-ksa-branch": {
+    title: "Human Network International launches KSA branch | HNI Saudi Arabia",
+    description: "",
     className:
-      "site-singular post-template-default single single-post postid-20412 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogHowToBecomeAConfidentPublicSpeaker,
-  },
-  "blog/how-to-build-leadership-development-program": {
-    title: "How to Build a Leadership Development Program | HNI",
-    description:
-      "Build a leadership development program in 7 steps: define capabilities, assess leaders, choose participants, mix learning and measure behaviour change.",
-    className:
-      "site-singular post-template-default single single-post postid-24749 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogHowToBuildLeadershipDevelopmentProgram,
-  },
-  "blog/how-to-measure-the-success-of-your-corporate-training-5-key-indicators": {
-    title: "How to Measure the Success of Corporate Training | HNI",
-    description:
-      "Measure the success of your corporate training with 5 key indicators, including employee performance, engagement and feedback.",
-    className:
-      "site-singular post-template-default single single-post postid-20463 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogHowToMeasureTheSuccessOfYourCorporateTraining5KeyIndicators,
-  },
-  "blog/how-to-set-up-a-human-resources-department-in-the-uae": {
-    title: "How to Set Up an HR Department in the UAE | HNI",
-    description:
-      "How to set up a human resources department as your business expands: why you need a formal HR function and how to make HR a strategic partner.",
-    className:
-      "site-singular post-template-default single single-post postid-20385 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-companies-with-best-training-and-development-programs-what-sets-them-apart",
-    load: async () => (await import("./blog/posts-2025")).BlogHowToSetUpAHumanResourcesDepartmentInTheUae,
-  },
-  "blog/how-to-write-a-report-on-employee-performance-a-simple-guide-for-managers": {
-    title: "How to Write an Employee Performance Report | HNI",
-    description:
-      "A simple guide for managers on writing employee performance reports: why they matter for feedback, promotions and development.",
-    className:
-      "site-singular post-template-default single single-post postid-20397 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-how-leadership-hr-and-management-depend-on-each-other",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogHowToWriteAReportOnEmployeePerformanceASimpleGuideForManagers,
+      "site-singular post-template-default single single-post postid-24290 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogHumanNetworkInternationalLaunchesKsaBranch,
   },
   "blog/innovation-in-training-exploring-the-latest-trends-in-corporate-learning": {
-    title: "Corporate Learning Trends: Innovation in Training | HNI",
-    description:
-      "The latest trends in corporate learning: how VR, AR and AI are changing training and why innovative methods matter for staying ahead.",
+    title: "Innovation in Training: Exploring the Latest Trends in Corporate Learning - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20400 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
     load: async () =>
-      (await import("./blog/posts-2024")).BlogInnovationInTrainingExploringTheLatestTrendsInCorporateLearning,
+      (await import("./blog/posts")).BlogInnovationInTrainingExploringTheLatestTrendsInCorporateLearning,
   },
-  "blog/leadership-training-in-dubai": {
-    title: "Leadership Training in Dubai: What to Know | HNI",
+  "blog/leadership-in-saudi-organizations-is-under-pressure-even-when-no-one-says-it-out-loud": {
+    title: "Leadership in Saudi Organizations Is Under Pressure, Even When No One Says It Out Loud",
     description:
-      "Why leadership training in Dubai and the UAE is a must: build a strong leadership pipeline, sharpen decision-making and improve engagement.",
+      "Organizations that invest in relevant Leadership training in Saudi Arabia, grounded leadership courses, and thoughtfully designed leadership programs aren’t chasing trends.",
     className:
-      "site-singular post-template-default single single-post postid-20491 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2025")).BlogLeadershipTrainingInDubai,
-  },
-  "blog/lean-six-sigma-green-belt-guide": {
-    title: "Lean Six Sigma Green Belt: Guide & Exam | HNI",
-    description:
-      "Lean Six Sigma Green Belt guide: the DMAIC method, Yellow vs Green vs Black Belt, the ASQ, IASSC and CSSC exams, and the career value in the UAE.",
-    className:
-      "site-singular post-template-default single single-post postid-24746 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogLeanSixSigmaGreenBeltGuide,
-  },
-  "blog/list-of-training-programs-for-employees-development-unlocking-workforce-potential": {
-    title: "List of Training Programs for Employee Development | HNI",
-    description:
-      "A practical list of 25 training programs for employee development in the UAE, from onboarding and leadership to Emirati talent and digital skills.",
-    className:
-      "site-singular post-template-default single single-post postid-20434 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
+      "site-singular post-template-default single single-post postid-24270 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2026-nov"))
-        .BlogListOfTrainingProgramsForEmployeesDevelopmentUnlockingWorkforcePotential,
+      (await import("./blog/posts")).BlogLeadershipInSaudiOrganizationsIsUnderPressureEvenWhenNoOneSaysItOu,
   },
-  "blog/mastering-time-why-time-management-training-is-essential-for-corporate-success": {
-    title: "Why Time Management Training Matters for Business | HNI",
+  "blog/leadership-training-in-saudi-arabia": {
+    title: "Empowering Leaders: The Key to Business Success in Saudi Arabia",
     description:
-      "The cost of poor time management, and how time management training transforms teams through prioritization techniques and better focus.",
+      "Companies in Saudi Arabiaare realizing that great leaders are made, not born, in the constantly shifting business world of today.",
     className:
-      "site-singular post-template-default single single-post postid-20485 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogMasteringTimeWhyTimeManagementTrainingIsEssentialForCorporateSuccess,
+      "site-singular post-template-default single single-post postid-24271 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogLeadershipTrainingInSaudiArabia,
   },
   "blog/navigate-the-evolving-landscape-hr-consultancy-training-in-dubai": {
-    title: "HR Consultancy & Training in Dubai: What's Changing | HNI",
-    description:
-      "Why invest in HR consultancy training in Dubai, and how the role of HR consultants is evolving in a fast-changing business environment.",
+    title: "Navigate the Evolving Landscape: HR Consultancy Training in Dubai - HNI Saudi Arabia",
+    description: "",
     className:
       "site-singular post-template-default single single-post postid-20403 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogNavigateTheEvolvingLandscapeHrConsultancyTrainingInDubai,
+    load: async () => (await import("./blog/posts")).BlogNavigateTheEvolvingLandscapeHrConsultancyTrainingInDubai,
   },
-  "blog/negotiation-skills-business-deals": {
-    title: "Negotiation Skills: 10 Techniques for Business | HNI",
+  "blog/professional-email-writing": {
+    title: "Why Business Writing is the Cornerstone of Professional Success",
     description:
-      "Negotiation skills: 10 techniques for better business deals, including BATNA, anchoring, conditional concessions and negotiating in the Gulf.",
+      "Effective communication is more than just a talent in the fast-paced business world of today; it's a superpower.",
     className:
-      "site-singular post-template-default single single-post postid-24754 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogNegotiationSkillsBusinessDeals,
+      "site-singular post-template-default single single-post postid-24278 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogProfessionalEmailWriting,
   },
-  "blog/new-branch-marks-latest-milestone-in-regional-expansion": {
-    title: "HNI Opens New Office in Doha, Qatar",
+  "blog/public-speaking-skills": {
+    title: "How to Become a Confident Public Speaker",
     description:
-      "Dubai-headquartered HNI announces the latest milestone in its regional expansion with the launch of a new office in Doha, Qatar.",
+      "Many people find public speaking to be terrifying, but if you can get the hang of it, it may change both your personal and professional life.",
     className:
-      "site-singular post-template-default single single-post postid-20363 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-apr")).BlogNewBranchMarksLatestMilestoneInRegionalExpansion,
+      "site-singular post-template-default single single-post postid-24287 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogPublicSpeakingSkills,
   },
-  "blog/page/2": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
+  "blog/saudi-managers-are-working-nonstop-so-why-does-work-still-feel-stuck": {
+    title: "Saudi Managers Are Working Nonstop, So Why Does Work Still Feel Stuck? | HNI Saudi Arabia",
     description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-2 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/3": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-3 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/4": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-4 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/5": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-5 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/6": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-6 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/7": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-7 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/page/8": {
-    title: "HNI Blog | Corporate Training & HR Insights for the UAE",
-    description:
-      "Insights from HNI on corporate training, leadership development, HR and learning trends for organizations in the UAE and the wider region.",
-    className: "blog paged paged-8 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).BlogPage2,
-  },
-  "blog/project-management-fundamentals": {
-    title: "Project Management Fundamentals: Phases & Tools | HNI",
-    description:
-      "Project management fundamentals: the five phases, key project roles, Waterfall vs Agile, essential tools and the learning path from CAPM to PMP.",
+      "Strong change management training gives managers language, framing, and confidence. It helps them lead change instead of absorbing frustration.",
     className:
-      "site-singular post-template-default single single-post postid-24748 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogProjectManagementFundamentals,
+      "site-singular post-template-default single single-post postid-24267 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogSaudiManagersAreWorkingNonstopSoWhyDoesWorkStillFeelStuck,
   },
-  "blog/team-building-activities-for-employees": {
-    title: "30 Team Building Activities for Employees | HNI",
+  "blog/sharpen-your-sales-edge-why-sales-training-in-dubai-is-essential-for-success": {
+    title: "Sharpen Your Sales Edge",
     description:
-      "30 team building activities for employees: indoor, outdoor and virtual ideas, quick icebreakers, and a step-by-step plan for running a team building day.",
+      "Dubai, a hub of international trade and business, is known for its skill in closing deals. Having a competitive advantage is crucial in this fast-paced metropolis, particularly for those in sales.",
     className:
-      "site-singular post-template-default single single-post postid-24745 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogTeamBuildingActivitiesForEmployees,
-  },
-  "blog/the-best-corporate-training-companies-in-dubai": {
-    title: "Best Corporate Training Companies in Dubai: Guide | HNI",
-    description:
-      "Comparing corporate training companies in Dubai or the UAE? Use this 10-point checklist, key questions and red flags to choose the right training partner.",
-    className:
-      "site-singular post-template-default single single-post postid-20798 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogTheBestCorporateTrainingCompaniesInDubai,
-  },
-  "blog/the-capability-gap-growing-inside-uae-organizations": {
-    title: "Training Needs Analysis: Closing the Capability Gap | HNI",
-    description:
-      "How a training needs analysis helps UAE organizations find and close capability gaps: what it is, how to run one, and how it differs from skills gap analysis.",
-    className:
-      "site-singular post-template-default single single-post postid-20640 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogTheCapabilityGapGrowingInsideUaeOrganizations,
-  },
-  "blog/the-difference-between-a-busy-manager-and-an-effective-one": {
-    title: "Busy Manager vs Effective Manager: The Difference | HNI",
-    description:
-      "Busy looks productive until you look closer. The difference between a busy manager and an effective one who creates clarity for the team.",
-    className:
-      "site-singular post-template-default single single-post postid-20345 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-how-leadership-hr-and-management-depend-on-each-other",
-    load: async () => (await import("./blog/posts-2025")).BlogTheDifferenceBetweenABusyManagerAndAnEffectiveOne,
-  },
-  "blog/the-emotional-weight-hr-carries-behind-the-scenes": {
-    title: "The Emotional Weight HR Carries Behind the Scenes | HNI",
-    description:
-      "HR carries an emotional load most people never see. A look at the conversations HR has behind the scenes and why HR burnout looks different.",
-    className:
-      "site-singular post-template-default single single-post postid-20351 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-how-leadership-hr-and-management-depend-on-each-other",
-    load: async () => (await import("./blog/posts-2025")).BlogTheEmotionalWeightHrCarriesBehindTheScenes,
-  },
-  "blog/the-future-of-corporate-training-in-uae-staying-ahead-in-a-competitive-market": {
-    title: "Future of Corporate Training in UAE: Staying Ahead | HNI",
-    description:
-      "The growing importance of corporate training in the UAE and the trends shaping it, starting with personalized and adaptive learning.",
-    className:
-      "site-singular post-template-default single single-post postid-20459 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24289 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2025")).BlogTheFutureOfCorporateTrainingInUaeStayingAheadInACompetitiveMarket,
+      (await import("./blog/posts")).BlogSharpenYourSalesEdgeWhySalesTrainingInDubaiIsEssentialForSuccess,
   },
-  "blog/the-hidden-costs-of-ineffective-corporate-training-programs": {
-    title: "The Hidden Costs of Ineffective Corporate Training | HNI",
+  "blog/strategic-thinking": {
+    title: "Courses to Take if You Aspire to Become a CEO",
     description:
-      "Poorly designed training can do more harm than good. The hidden costs of ineffective corporate training: lost productivity and falling morale.",
+      "Becoming a CEO is a journey that calls for leadership, multidisciplinary experience, and strategic thinking.",
     className:
-      "site-singular post-template-default single single-post postid-20451 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogTheHiddenCostsOfIneffectiveCorporateTrainingPrograms,
+      "site-singular post-template-default single single-post postid-24275 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogStrategicThinking,
   },
-  "blog/the-hidden-execution-gap-in-uae-companies": {
-    title: "The Hidden Execution Gap in UAE Companies | HNI",
+  "blog/strategic-thinking-in-uncertain-times-a-guide-for-decision-makers": {
+    title: "Strategic Thinking in Uncertain Times: A Guide for Decision-Makers | HNI Saudi Arabia",
     description:
-      "In many UAE organizations, strategy is not the problem. See what the execution gap looks like and where execution starts to break down.",
+      "Traditional strategic planning often assumes stability and predictability. Leaders create detailed long-term plans based on past data and expected trends.",
     className:
-      "site-singular post-template-default single single-post postid-20632 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jun")).BlogTheHiddenExecutionGapInUaeCompanies,
+      "site-singular post-template-default single single-post postid-24255 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogStrategicThinkingInUncertainTimesAGuideForDecisionMakers,
   },
-  "blog/the-impact-of-corporate-training-on-employee-morale-and-company-culture": {
-    title: "How Corporate Training Affects Employee Morale | HNI",
+  "blog/team-building-activities": {
+    title: "What CEOs Regret the Most About Corporate Trainings",
     description:
-      "How corporate training keeps employees motivated and engaged, boosting morale and strengthening company culture.",
+      "Investing in employee training is critical for long-term success, yet many CEOs admit to regrets about how they’ve approached it.",
     className:
-      "site-singular post-template-default single single-post postid-20419 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24282 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogTeamBuildingActivities,
+  },
+  "blog/the-future-of-leadership-7-skills-every-executive-must-master": {
+    title: "The Future of Leadership: 7 Skills Every Executive Must Master in 2026 | HNI Saudi Arabia",
+    description:
+      "Companies that prioritize leadership development are more likely to retain top talent and maintain a competitive edge.",
+    className:
+      "site-singular post-template-default single single-post postid-24257 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogTheFutureOfLeadership7SkillsEveryExecutiveMustMaster,
+  },
+  "blog/the-growing-gap-between-hr-strategy-and-employee-reality-in-saudi-organizations": {
+    title: "The Growing Gap Between HR Strategy and Employee Reality in Saudi Organizations | HNI Saudi Arabia",
+    description:
+      "The gap between HR strategy and employee reality is one of the most expensive problems Saudi organizations face today Not because strategies are weak, but because experience matters more than intention.",
+    className:
+      "site-singular post-template-default single single-post postid-24266 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2024")).BlogTheImpactOfCorporateTrainingOnEmployeeMoraleAndCompanyCulture,
+      (await import("./blog/posts")).BlogTheGrowingGapBetweenHrStrategyAndEmployeeRealityInSaudiOrganizatio,
   },
-  "blog/the-importance-of-giving-customer-support-training-to-your-employees": {
-    title: "Why Customer Support Training Matters for Your Team | HNI",
+  "blog/the-leadership-behaviors-holding-saudi-companies-back-without-anyone-noticing": {
+    title: "The Leadership Behaviors Holding Saudi Companies Back Without Anyone Noticing | HNI Saudi Arabia",
     description:
-      "Providing top-notch products or services is important, but how your team interacts with customers may have a significant impact. This is what your employees will learn in this customer support training.",
+      "This is one of the most uncomfortable truths organizations face today: Sometimes what holds them back is not poor leadership, but unexamined leadership habits. That realization is slowly reshaping leadership training in Saudi Arabia, moving the focus away from dramatic transformation and toward subtle, everyday impact.",
     className:
-      "site-singular post-template-default single single-post postid-20487 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24265 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2025")).BlogTheImportanceOfGivingCustomerSupportTrainingToYourEmployees,
+      (await import("./blog/posts")).BlogTheLeadershipBehaviorsHoldingSaudiCompaniesBackWithoutAnyoneNotici,
   },
-  "blog/the-importance-of-giving-your-team-training-on-digital-awareness": {
-    title: "Why Your Team Needs Digital Awareness Training | HNI",
+  "blog/the-management-blind-spot-slowing-execution-across-saudi-companies": {
+    title: "The Management Blind Spot Slowing Execution Across Saudi Companies | HNI Saudi Arabia",
     description:
-      "Why digital awareness training matters: help your team adapt to digital transformation and work with more efficiency and productivity.",
+      "When leaders look closer, they often find capable people working hard, yet momentum is missing.This is where a difficult truth begins to surface:execution isn’t slowing because people lack effort, it’s slowing because managers are operating with a blind spot they don’t know they have",
     className:
-      "site-singular post-template-default single single-post postid-20480 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2025")).BlogTheImportanceOfGivingYourTeamTrainingOnDigitalAwareness,
+      "site-singular post-template-default single single-post postid-24264 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogTheManagementBlindSpotSlowingExecutionAcrossSaudiCompanies,
   },
-  "blog/the-learning-revolution-how-corporate-training-is-reshaping-uae-businesses": {
-    title: "How Corporate Training Is Reshaping UAE Businesses | HNI",
-    description:
-      "Why corporate training is more critical than ever for UAE businesses, from rapid shifts in business and technology to employee retention.",
+  "blog/time-management": {
+    title: "10 Skills Every Employee Should Master—And How Corporate Training Makes It Happen",
+    description: "Employees need more than just technical expertise to succeed in the fast-paced world of today.",
     className:
-      "site-singular post-template-default single single-post postid-20456 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24284 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogTimeManagement,
+  },
+  "blog/training-programs": {
+    title: "Training Your Team Like a Pro: Tips From the Experts",
+    description:
+      "Employee training is a strategic investment in the future of your business, not just a task to be completed.",
+    className:
+      "site-singular post-template-default single single-post postid-24280 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogTrainingPrograms,
+  },
+  "blog/what-breaks-first-in-saudi-organizations-when-managers-arent-properly-developed": {
+    title: "What Breaks First in Saudi Organizations When Managers Aren’t Properly Developed | HNI Saudi Arabia",
+    description:
+      "Managers are expected to carry these changes while maintaining performance.When managers aren’t supported through change management training, change becomes something to survive rather than lead. Managers start protecting their teams emotionally by slowing things down, not out of resistance, but out of care.",
+    className:
+      "site-singular post-template-default single single-post postid-24263 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2025")).BlogTheLearningRevolutionHowCorporateTrainingIsReshapingUaeBusinesses,
+      (await import("./blog/posts")).BlogWhatBreaksFirstInSaudiOrganizationsWhenManagersArentProperlyDevelo,
   },
-  "blog/the-management-crisis-nobody-talks-about-in-uae-organizations": {
-    title: "Management Training in Dubai: The Hidden Crisis | HNI",
+  "blog/why-hr-in-saudi-arabia-is-expected-to-fix-problems-it-didnt-create": {
+    title: "Why HR in Saudi Arabia Is Expected to Fix Problems It Didn’t Create | HNI Saudi Arabia",
     description:
-      "Managers in UAE organizations are under more pressure than ever. The signs of a hidden management crisis, and what management training in Dubai should cover.",
+      "This is one of the reasons leadership development coaching has become so critical. When leaders understand how their decisions ripple through people systems, fewer problems are passed downstream to HR",
     className:
-      "site-singular post-template-default single single-post postid-20655 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogTheManagementCrisisNobodyTalksAboutInUaeOrganizations,
+      "site-singular post-template-default single single-post postid-24262 single-format-standard full blog-1 ui-responsive",
+    load: async () => (await import("./blog/posts")).BlogWhyHrInSaudiArabiaIsExpectedToFixProblemsItDidntCreate,
   },
-  "blog/the-new-role-of-corporate-learning-in-the-uae": {
-    title: "Corporate Learning in the UAE: Beyond Training | HNI",
+  "blog/why-hr-often-sees-organizational-problems-long-before-leadership-does-in-saudi-companies": {
+    title:
+      "Why HR Often Sees Organizational Problems Long Before Leadership Does in Saudi Companies | HNI Saudi Arabia",
     description:
-      "How corporate learning in the UAE is shifting from one-off training programs to capability architecture, and what it means for HR and L&D leaders.",
+      "This is one of the least acknowledged realities of organizational life, and one of the most important reasons human resource consulting has evolved beyond policy and compliance.",
     className:
-      "site-singular post-template-default single single-post postid-20652 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogTheNewRoleOfCorporateLearningInTheUae,
-  },
-  "blog/the-perfect-balance-how-corporate-training-and-team-building-strengthen-your-workforce": {
-    title: "Corporate Training and Team Building: The Balance | HNI",
-    description:
-      "Why corporate training alone isn't enough, the role of team building in corporate development and the top team building activities to try.",
-    className:
-      "site-singular post-template-default single single-post postid-20472 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24261 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2025"))
-        .BlogThePerfectBalanceHowCorporateTrainingAndTeamBuildingStrengthenYourWorkforce,
+      (await import("./blog/posts")).BlogWhyHrOftenSeesOrganizationalProblemsLongBeforeLeadershipDoesInSaud,
   },
-  "blog/the-power-of-soft-skills-emotional-intelligence-and-communication-in-corporate-success": {
-    title: "The Power of Soft Skills in Corporate Success | HNI",
+  "blog/why-leadership-hr-and-management-training-must-be-designed-together-in-saudi-arabia": {
+    title: "Why Leadership, HR, and Management Training Must Be Designed Together in Saudi Arabia | HNI Saudi Arabia",
     description:
-      "The power of soft skills: why emotional intelligence matters and why communication is the glue that holds teams together.",
+      "Yet training is often delivered as if they operate independently. Leadership programs talk about vision and influence. Management programs focus on execution and control.HR programs emphasize policies, processes, and frameworks.",
     className:
-      "site-singular post-template-default single single-post postid-20407 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
+      "site-singular post-template-default single single-post postid-24260 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2024"))
-        .BlogThePowerOfSoftSkillsEmotionalIntelligenceAndCommunicationInCorporateSuccess,
+      (await import("./blog/posts")).BlogWhyLeadershipHrAndManagementTrainingMustBeDesignedTogetherInSaudiA,
   },
-  "blog/the-power-of-team-building-getaways": {
-    title: "The Power of Team Building Getaways | HNI",
+  "blog/why-saudi-organizations-no-longer-look-for-training-they-look-for-partners": {
+    title: "Why Saudi Organizations No Longer Look for Training, They Look for Partners",
     description:
-      "What teams can learn during team building getaways in Dubai: communication under pressure, trust, accountability and problem-solving.",
+      "This shift is quietly redefining how organizations evaluate corporate training companies and why reputation, depth, and partnership matter more than ever.",
     className:
-      "site-singular post-template-default single single-post postid-20801 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogThePowerOfTeamBuildingGetaways,
-  },
-  "blog/the-right-training-companies-in-dubai": {
-    title: "Choosing the Right Training Companies in Dubai | HNI",
-    description:
-      "Dubai's market moves fast, workplaces are diverse and competition is high. See how to choose the right training companies in Dubai.",
-    className:
-      "site-singular post-template-default single single-post postid-20831 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogTheRightTrainingCompaniesInDubai,
-  },
-  "blog/time-and-attendance-policy-for-employees-a-simple-guide-for-better-workplaces": {
-    title: "Time and Attendance Policy: UAE HR Guide + Template | HNI",
-    description:
-      "How to write a time and attendance policy for UAE employees: working hours, lateness, absence, hybrid work, disciplinary steps and a free template.",
-    className:
-      "site-singular post-template-default single single-post postid-20414 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
+      "site-singular post-template-default single single-post postid-24269 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2026-nov")).BlogTimeAndAttendancePolicyForEmployeesASimpleGuideForBetterWorkplaces,
+      (await import("./blog/posts")).BlogWhySaudiOrganizationsNoLongerLookForTrainingTheyLookForPartners,
   },
-  "blog/top-corporate-training-companies-dubai-uae": {
-    title: "Top Corporate Training Companies in Dubai & UAE | HNI",
+  "blog/why-sending-employees-to-training-without-changing-the-organization-rarely-works-in-saudi-arabia": {
+    title:
+      "Why Sending Employees to Training Without Changing the Organization Rarely Works in Saudi Arabia | HNI Saudi Arabia",
     description:
-      "Compare the top corporate training companies in Dubai and the UAE for 2027: what they offer, delivery formats and what to ask before you hire a provider.",
+      "In many Saudi organizations, Employee training is treated as a solution. A gap appears. Performance dips. Engagement weakens. So people are sent to training. Leadership programs. Management workshops. Business training courses focused on skills and behavior. People return motivated. They speak a new language. They want to do things differently.",
     className:
-      "site-singular post-template-default single single-post postid-24744 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogTopCorporateTrainingCompaniesDubaiUae,
-  },
-  "blog/training-programs-project-management": {
-    title: "Project Management Training Programs | HNI Blog",
-    description:
-      "Signs your company needs a time management reset, such as deadlines that keep moving, and what a reset means for teams in Dubai.",
-    className:
-      "site-singular post-template-default single single-post postid-20821 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogTrainingProgramsProjectManagement,
-  },
-  "blog/training-your-team-like-a-pro-tips-from-the-experts": {
-    title: "Training Your Team Like a Pro: Expert Tips | HNI",
-    description:
-      "Train your team like a pro: identify clear objectives, customize your training programs and blend theory with practical learning.",
-    className:
-      "site-singular post-template-default single single-post postid-20446 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogTrainingYourTeamLikeAProTipsFromTheExperts,
-  },
-  "blog/turning-employee-development-into-business-growth": {
-    title: "Turning Employee Development Into Business Growth | HNI",
-    description:
-      "Employees are more than resources. The cost of ignoring your people, from poor communication to lost motivation, and how development drives growth.",
-    className:
-      "site-singular post-template-default single single-post postid-20794 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogTurningEmployeeDevelopmentIntoBusinessGrowth,
-  },
-  "blog/types-of-leadership-styles": {
-    title: "Types of Leadership: 8 Styles and When to Use Them | HNI",
-    description:
-      "8 types of leadership and when each works, from transformational and servant to situational leadership, with tips to find your own style.",
-    className:
-      "site-singular post-template-default single single-post postid-24755 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogTypesOfLeadershipStyles,
-  },
-  "blog/what-actually-changes-inside-a-company-after-real-corporate-training": {
-    title: "Benefits of Corporate Training & How to Measure ROI | HNI",
-    description:
-      "What really changes inside a company after effective corporate training, and how to measure training ROI so programs deliver results you can see.",
-    className:
-      "site-singular post-template-default single single-post postid-20649 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
+      "site-singular post-template-default single single-post postid-24259 single-format-standard full blog-1 ui-responsive",
     load: async () =>
-      (await import("./blog/posts-2026-nov")).BlogWhatActuallyChangesInsideACompanyAfterRealCorporateTraining,
-  },
-  "blog/what-ceos-regret-the-most-about-corporate-trainings": {
-    title: "What CEOs Regret Most About Corporate Training | HNI",
-    description:
-      "What CEOs regret most about corporate training, from lack of alignment with business goals to ignoring team-specific needs.",
-    className:
-      "site-singular post-template-default single single-post postid-20437 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2024")).BlogWhatCeosRegretTheMostAboutCorporateTrainings,
-  },
-  "blog/what-does-an-hr-consultant-do": {
-    title: "What Does an HR Consultant Do? Services & Costs | HNI",
-    description:
-      "What does an HR consultant do? Learn the core services, how HR consulting projects work, what they cost in the UAE and when to hire one.",
-    className:
-      "site-singular post-template-default single single-post postid-24747 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-dec")).BlogWhatDoesAnHrConsultantDo,
-  },
-  "blog/what-is-the-role-of-a-human-resource-manager-in-an-organization": {
-    title: "Role of a Human Resource Manager in an Organization | HNI",
-    description:
-      "What is the role of a human resource manager in an organization? Key responsibilities, skills and the strategic impact of HR managers, explained for UAE teams.",
-    className:
-      "site-singular post-template-default single single-post postid-20391 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogWhatIsTheRoleOfAHumanResourceManagerInAnOrganization,
-  },
-  "blog/when-leadership-is-silent": {
-    title: "When Leadership Is Silent: Actions Speak Louder | HNI",
-    description:
-      "In leadership, silence is never empty. See what teams learn when leaders don't speak up, and why actions create culture faster than words.",
-    className:
-      "site-singular post-template-default single single-post postid-20324 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-how-leadership-hr-and-management-depend-on-each-other",
-    load: async () => (await import("./blog/posts-2025")).BlogWhenLeadershipIsSilent,
-  },
-  "blog/why-business-writing-is-the-cornerstone-of-professional-success": {
-    title: "Why Business Writing Matters for Professional Success | HNI",
-    description:
-      "Why business writing is the cornerstone of professional success: the art of clear communication and a stronger professional image.",
-    className:
-      "site-singular post-template-default single single-post postid-20471 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2025")).BlogWhyBusinessWritingIsTheCornerstoneOfProfessionalSuccess,
-  },
-  "blog/why-busy-teams-still-fall-behind": {
-    title: "Why Busy Teams Still Fall Behind | HNI",
-    description:
-      "Why busy teams in the UAE still fall behind: how poor time management leads to missed deadlines, delayed approvals and repeated follow-ups.",
-    className:
-      "site-singular post-template-default single single-post postid-20815 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/posts-2026-jul")).BlogWhyBusyTeamsStillFallBehind,
-  },
-  "blog/why-corporate-training-in-abu-dhabi-is-the-new-competitive-advantage": {
-    title: "Corporate Training in Abu Dhabi: The New Advantage | HNI",
-    description:
-      "Abu Dhabi's market is changing fast. See what makes corporate training in Abu Dhabi different and why hiring alone is not enough.",
-    className:
-      "site-singular post-template-default single single-post postid-20810 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2026-jul")).BlogWhyCorporateTrainingInAbuDhabiIsTheNewCompetitiveAdvantage,
-  },
-  "blog/why-corporate-training-is-the-key-to-thriving-in-the-uaes-business-landscape": {
-    title: "Why Corporate Training Is Key to Thriving in the UAE | HNI",
-    description:
-      "Why corporate training is key in the UAE's rapidly evolving business landscape, and how the rise of digital transformation raises the stakes.",
-    className:
-      "site-singular post-template-default single single-post postid-20447 single-format-standard full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () =>
-      (await import("./blog/posts-2025")).BlogWhyCorporateTrainingIsTheKeyToThrivingInTheUaesBusinessLandscape,
-  },
-  "blog/why-employees-leave-even-when-companies-invest-in-training": {
-    title: "Employee Retention Strategies Beyond Training | HNI",
-    description:
-      "Why employees leave even when companies invest in training, and the employee retention strategies that work: career paths, better managers, real growth.",
-    className:
-      "site-singular post-template-default single single-post postid-20646 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogWhyEmployeesLeaveEvenWhenCompaniesInvestInTraining,
-  },
-  "blog/why-fast-growing-uae-companies-suddenly-outgrow-their-leaders": {
-    title: "Leadership Development for Fast-Growing UAE Companies | HNI",
-    description:
-      "Why fast-growing UAE companies outgrow their leaders, the early warning signs, and how leadership development keeps leadership in step with growth.",
-    className:
-      "site-singular post-template-default single single-post postid-20667 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogWhyFastGrowingUaeCompaniesSuddenlyOutgrowTheirLeaders,
-  },
-  "blog/why-hr-in-dubai-is-no-longer-just-hr": {
-    title: "Strategic HR in Dubai: Why HR Is No Longer Just HR | HNI",
-    description:
-      "HR in Dubai is shifting from administration to strategic HR. What strategic HR means, why it matters for UAE organizations, and how HR builds capability.",
-    className:
-      "site-singular post-template-default single single-post postid-20664 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogWhyHrInDubaiIsNoLongerJustHr,
-  },
-  "blog/why-leadership-and-management-development-must-work-together": {
-    title: "Leadership and Management Development Programs | HNI",
-    description:
-      "Why a leadership development program should build management skills too, and how combining both helps UAE organizations turn strategy into results.",
-    className:
-      "site-singular post-template-default single single-post postid-20643 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () => (await import("./blog/posts-2026-nov")).BlogWhyLeadershipAndManagementDevelopmentMustWorkTogether,
-  },
-  "blog/why-most-leadership-training-in-dubai-fails-to-change-organizations": {
-    title: "Leadership Training in Dubai: Why It Fails & What Works | HNI",
-    description:
-      "Why leadership training in Dubai often fails to change organizations, and what effective programs do differently: strategy links, coaching and follow-up.",
-    className:
-      "site-singular post-template-default single single-post postid-20661 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () =>
-      (await import("./blog/posts-2026-nov")).BlogWhyMostLeadershipTrainingInDubaiFailsToChangeOrganizations,
-  },
-  "blog/why-some-corporate-training-programs-transform-companies-while-others-are-forgotten-in-weeks": {
-    title: "Corporate Training Programs That Transform Companies | HNI",
-    description:
-      "Why some corporate training programs transform companies while others are forgotten within weeks, and what effective programs do differently.",
-    className:
-      "site-singular post-template-default single single-post postid-20658 single-format-standard full blog-1 ui-responsive",
-    styles: "blog-calculating-annual-leave-for-part-time-employees",
-    load: async () =>
-      (await import("./blog/posts-2026-nov"))
-        .BlogWhySomeCorporateTrainingProgramsTransformCompaniesWhileOthersAreForgottenInWeeks,
+      (await import("./blog/posts")).BlogWhySendingEmployeesToTrainingWithoutChangingTheOrganizationRarelyW,
   },
   "category/blog": {
-    title: "Blog Archives - HNI UAE",
+    title: "Blog Archives - HNI Saudi Arabia",
     description: "",
     className: "archive category category-blog category-1 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).CategoryBlog,
+    load: loadArchive,
   },
   "category/home": {
-    title: "Home Archives - HNI UAE",
+    title: "Home Archives - HNI Saudi Arabia",
     description: "",
     className: "archive category category-home category-457 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./blog/archives")).CategoryHome,
+    load: loadArchive,
   },
-  contact: {
-    title: "Contact HNI | Corporate Training Company in UAE",
-    description:
-      "Get in touch with HNI. Clients can ask about training and development solutions, and consultants and trainers can apply to work with us.",
-    className: "site-singular page-template-default page page-id-6574 full blog-1 ui-responsive",
-    styles: "contact",
-    load: async () => (await import("./contact")).Contact,
+  "category/news": {
+    title: "News Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive category category-news category-290 full blog-1 ui-responsive",
+    load: loadArchive,
   },
-  gallery: {
-    title: "HNI Gallery | Training Programs and Events in Pictures",
+  "category/news/hni-news": {
+    title: "HNI News Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive category category-hni-news category-291 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  faq: {
+    title: "FAQs Archive - HNI Saudi Arabia",
+    description: "",
+    className: "archive post-type-archive post-type-archive-faq full blog-1 ui-responsive",
+    load: async () => (await import("./faq")).Faq,
+  },
+  faqs: {
+    title: "FAQs | Corporate Training in Saudi Arabia | HNI",
     description:
-      "Browse the HNI gallery: moments from our training programs, workshops, team building activities and events.",
-    className: "site-singular page-template-default page page-id-8528 full blog-1 ui-responsive",
-    styles: "gallery",
-    load: async () => (await import("./media")).Gallery,
+      "Answers to common questions about HNI corporate training in Saudi Arabia: locations, Arabic delivery, customization, in-house and online programs.",
+    className: "site-singular page-template-default page page-id-660 full blog-1 ui-responsive",
+    load: async () => (await import("./faqs")).Faqs,
+  },
+  "faq/1-tristique-sit-amet-condim-vel": {
+    title: "1 - Tristique sit amet condim vel? - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular faq-template-default single single-faq postid-3157 full blog-1 ui-responsive",
+    load: async () => (await import("./faq/pages")).Faq1TristiqueSitAmetCondimVel,
+  },
+  "faq/2-cras-a-elit-sit-amet-leo-accumsan": {
+    title: "2 - Cras a elit sit amet leo accumsan? - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular faq-template-default single single-faq postid-3156 full blog-1 ui-responsive",
+    load: async () => (await import("./faq/pages")).Faq2CrasAElitSitAmetLeoAccumsan,
+  },
+  "faq/3-hel-officitur-felis-ultricis-nan": {
+    title: "3 - Hel officitur felis ultricis nan? - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular faq-template-default single single-faq postid-3155 full blog-1 ui-responsive",
+    load: async () => (await import("./faq/pages")).Faq3HelOfficiturFelisUltricisNan,
+  },
+  "faq/4-wuspaisse-hendreirit-vehicula-leo": {
+    title: "4 - Wuspaisse hendreirit vehicula leo? - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular faq-template-default single single-faq postid-3154 full blog-1 ui-responsive",
+    load: async () => (await import("./faq/pages")).Faq4WuspaisseHendreiritVehiculaLeo,
+  },
+  "faq/5-lintegers-aliquet-ullamcorper-dollor-quis-sollic-tudin": {
+    title: "5 – Lintegers aliquet ullamcorper dollor, quis sollic tudin? - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular faq-template-default single single-faq postid-3153 full blog-1 ui-responsive",
+    load: async () => (await import("./faq/pages")).Faq5LintegersAliquetUllamcorperDollorQuisSollicTudin,
   },
   "get-in-touch": {
-    title: "Contact HNI | Corporate Training Company in UAE",
+    title: "Contact HNI Saudi Arabia | Training Company in Riyadh",
     description:
-      "Get in touch with HNI. Clients can ask about training and development solutions, and consultants and trainers can apply to work with us.",
+      "Contact HNI in Riyadh for corporate training, HR consulting and learning solutions. Call or WhatsApp +966 55 175 0906 or email cr@hni.com.sa.",
     className: "site-singular page-template-default page page-id-6574 full blog-1 ui-responsive",
-    styles: "contact",
-    load: async () => (await import("./contact")).Contact,
+    load: async () => (await import("./contact")).GetInTouch,
   },
-  "": {
-    title: "Best Corporate Training Companies In UAE | HNI",
+  "hni-services": {
+    title: "HR and Learning Solutions in Saudi Arabia | HNI",
     description:
-      "Develop your passion in your career and learn new skills in HNI, one of the best corporate learning companies in UAE.",
-    className: "home site-singular page-template-default page page-id-21785 full blog-1 ui-responsive",
-    styles: "home",
-    load: async () => (await import("./home")).Home,
+      "HNI solutions in KSA: training needs analysis, HR consulting, assessment centers, coaching, team building, onboarding, e-learning, gamification and L&D academies.",
+    className: "site-singular page-template-default page page-id-6585 full blog-1 ui-responsive",
+    load: async () => (await import("./hni-services")).HniServices,
   },
   "join-us": {
-    title: "HNI Vacancies and Professional Development Opportunities - HNI UAE",
+    title: "Careers at HNI | Join Our Team in Saudi Arabia",
     description:
-      "Explore exciting HNI vacancies and join a team that fosters collaboration, learning, and professional growth.",
+      "Join HNI as a freelance trainer, consultant or intern. A growing team built on collaboration, continuous learning and professional development.",
     className: "site-singular page-template-default page page-id-8651 full blog-1 ui-responsive",
-    styles: "join-us",
-    load: async () => (await import("./contact")).JoinUs,
+    load: async () => (await import("./join-us")).JoinUs,
+  },
+  media: {
+    title: "Media Gallery | HNI Training Programs and Events",
+    description:
+      "Photos from HNI training programs, workshops, team building events and youth camps for organizations in Saudi Arabia and the region.",
+    className: "site-singular page-template-default page page-id-8528 full blog-1 ui-responsive",
+    load: async () => (await import("./media")).Media,
   },
   member: {
-    title: "Member Archive - HNI UAE",
+    title: "Member Archive - HNI Saudi Arabia",
     description: "",
     className: "archive post-type-archive post-type-archive-member full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./team")).Member,
+    load: loadArchive,
   },
   "member_cat/advisors": {
-    title: "Advisors Archives - HNI UAE",
+    title: "Advisors Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-member_cat term-advisors term-262 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./team")).MemberCatAdvisors,
+    load: loadArchive,
   },
   "member_cat/ceo": {
-    title: "CEO Archives - HNI UAE",
+    title: "CEO Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-member_cat term-ceo term-260 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./team")).MemberCatCeo,
+    load: loadArchive,
+  },
+  "member_cat/e-learning": {
+    title: "E-Learning Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-e-learning term-351 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/fianance": {
+    title: "Fianance Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-fianance term-348 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/hr": {
+    title: "HR Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-hr term-353 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/ld-experts-ar": {
+    title: "L&D Experts Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-ld-experts-ar term-312 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/ld-experts-ar/page/2": {
+    title: "L&D Experts Archives - Page 2 of 2 - HNI Saudi Arabia",
+    description: "",
+    className: "archive paged tax-member_cat term-ld-experts-ar term-312 paged-2 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/marcom": {
+    title: "Marcom Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-marcom term-350 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/operations": {
+    title: "Operations Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-operations term-349 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/proposal": {
+    title: "Proposal Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-proposal term-354 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/rd": {
+    title: "R&D Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-rd term-355 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/resources": {
+    title: "Resources Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-resources term-356 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member_cat/sales": {
+    title: "sales Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-member_cat term-sales term-352 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/abdallah-ramzy": {
+    title: "Abdallah Ramzy - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10514 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAbdallahRamzy,
   },
   "member/abdullah-alduraywish": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Abdullah Alduraywish - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10466 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAbdullahAlduraywish,
+  },
+  "member/ahmed-rabie": {
+    title: "Ahmed Rabie - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10491 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAhmedRabie,
+  },
+  "member/amira-gohnim": {
+    title: "Amira Gohnim - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10515 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAmiraGohnim,
+  },
+  "member/amr-abdelaziz": {
+    title: "Amr Abdelaziz - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10473 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAmrAbdelaziz,
   },
   "member/andrew-mayo": {
-    title: "Andrew Mayo, Board Advisor | HNI",
-    description:
-      "Andrew Mayo, Board Advisor at HNI, has many years of experience developing people and organizations, including as a Leader of Learning.",
+    title: "Andrew Mayo - HNI Saudi Arabia",
+    description: "",
     className: "site-singular member-template-default single single-member postid-10527 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./team")).MemberAndrewMayo,
+    load: async () => (await import("./member/pages")).MemberAndrewMayo,
+  },
+  "member/asmaa-refaat": {
+    title: "Asmaa Refaat - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10486 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAsmaaRefaat,
+  },
+  "member/avainsh-iyer": {
+    title: "Avainsh Iyer - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10465 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAvainshIyer,
+  },
+  "member/aya-emad": {
+    title: "Aya Emad - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10505 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAyaEmad,
+  },
+  "member/ayman-rizk": {
+    title: "Ayman Rizk - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10523 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberAymanRizk,
   },
   "member/engy-barakat": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Engy Barakat - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10467 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberEngyBarakat,
+  },
+  "member/geroge-mourkus": {
+    title: "Geroge Mourkus - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10516 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberGerogeMourkus,
   },
   "member/hanan-nagi": {
-    title: "Hanan Nagi, Founder & CEO | HNI",
-    description:
-      "Hanan Nagi, CEO of HNI, is a renowned expert in human resources and learning and development with over 20 years of experience.",
+    title: "HANAN NAGI - HNI Saudi Arabia",
+    description: "",
     className: "site-singular member-template-default single single-member postid-2517 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./team")).MemberHananNagi,
+    load: async () => (await import("./member/pages")).MemberHananNagi,
   },
   "member/heba-mohamed": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Heba Mohamed - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10477 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberHebaMohamed,
+  },
+  "member/hend-hegazy": {
+    title: "Hend Hegazy - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10470 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberHendHegazy,
   },
   "member/hosam-fawzy": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Hosam Fawzy - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10488 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberHosamFawzy,
+  },
+  "member/mai-sami": {
+    title: "Mai Sami - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10497 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMaiSami,
   },
   "member/marwa-samy": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Marwa Samy - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10506 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMarwaSamy,
   },
   "member/marwan-aboleila": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Marwan Aboleila - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10481 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMarwanAboleila,
   },
   "member/maryam-elgaby": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Maryam Elgaby - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10472 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMaryamElgaby,
   },
   "member/menna-nashaat": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Menna Nashaat - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10487 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMennaNashaat,
+  },
+  "member/merna-medhat": {
+    title: "Merna Medhat - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10498 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMernaMedhat,
+  },
+  "member/merna-terny": {
+    title: "Merna Terny - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10513 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMernaTerny,
+  },
+  "member/mohamed-abdallah": {
+    title: "Mohamed Abdallah - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10458 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMohamedAbdallah,
+  },
+  "member/mohamed-gamal": {
+    title: "Mohamed Gamal - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10524 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMohamedGamal,
   },
   "member/mona-shaheen": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Mona Shaheen - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10461 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberMonaShaheen,
+  },
+  "member/nadia-ali": {
+    title: "Nadia Ali - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10517 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberNadiaAli,
   },
   "member/nermin-abdelnaser": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Nermin Abdelnaser - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10478 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberNerminAbdelnaser,
   },
   "member/nevine-mohamed": {
-    title: "HNI: Human Network International",
-    description:
-      "Discover HNI's story & our passion for excellence and unwavering commitment. Join us on a journey of trust and success. Elevate your expectations with HNI.",
-    className: "site-singular page-template-default page page-id-2004 full blog-1 ui-responsive",
-    styles: "about",
-    load: async () => (await import("./about")).About,
+    title: "Nevine Mohamed - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10510 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberNevineMohamed,
+  },
+  "member/page/2": {
+    title: "Member Archive - Page 2 of 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "archive paged post-type-archive post-type-archive-member paged-2 post-type-paged-2 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/page/3": {
+    title: "Member Archive - Page 3 of 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "archive paged post-type-archive post-type-archive-member paged-3 post-type-paged-3 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/page/4": {
+    title: "Member Archive - Page 4 of 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "archive paged post-type-archive post-type-archive-member paged-4 post-type-paged-4 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/page/5": {
+    title: "Member Archive - Page 5 of 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "archive paged post-type-archive post-type-archive-member paged-5 post-type-paged-5 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/page/6": {
+    title: "Member Archive - Page 6 of 6 - HNI Saudi Arabia",
+    description: "",
+    className:
+      "archive paged post-type-archive post-type-archive-member paged-6 post-type-paged-6 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "member/rasha-ghazi": {
+    title: "Rasha Ghazi - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10499 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberRashaGhazi,
+  },
+  "member/salma-adel": {
+    title: "Salma Adel - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10507 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberSalmaAdel,
+  },
+  "member/sara-sadat": {
+    title: "Sara Sadat - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10482 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberSaraSadat,
+  },
+  "member/shahenda-elghndokly": {
+    title: "Shahenda Elghndokly - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10520 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberShahendaElghndokly,
+  },
+  "member/shatha-alhashmi": {
+    title: "Shatha Alhashmi - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10534 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberShathaAlhashmi,
+  },
+  "member/tarinm-adel": {
+    title: "Tarinm Adel - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10502 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberTarinmAdel,
+  },
+  "member/youstena-youssef": {
+    title: "Youstena Youssef - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular member-template-default single single-member postid-10474 full blog-1 ui-responsive",
+    load: async () => (await import("./member/pages")).MemberYoustenaYoussef,
   },
   news: {
-    title: "HNI News | Company Updates and Announcements",
-    description: "The latest news from HNI: company updates, new offices, awards and announcements.",
+    title: "HNI News | Updates From HNI Saudi Arabia",
+    description:
+      "Latest news from HNI: company announcements, awards and updates from our corporate training team in Riyadh and across the region.",
     className: "site-singular page-template-default page page-id-8498 full blog-1 ui-responsive",
-    styles: "news",
-    load: async () => (await import("./media")).News,
+    load: async () => (await import("./news")).News,
+  },
+  newwwww: {
+    title: "newwwww - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular page-template-default page page-id-21143 full blog-1 ui-responsive",
+    load: async () => (await import("./newwwww")).Newwwww,
   },
   "our-clients": {
-    title: "Our Clients | 350+ Organizations Trust HNI",
+    title: "Our Clients | Organizations That Trust HNI in KSA",
     description:
-      "Join 350+ clients who trust HNI for corporate training and learning and development solutions across the UAE and the region.",
+      "HNI clients in Saudi Arabia include SABIC, stc, Maaden, Al Rajhi Bank, SDAIA, GACA, Riyadh Airports and more, alongside leading organizations across the region.",
     className: "site-singular page-template-default page page-id-10969 full blog-1 ui-responsive",
-    styles: "our-clients",
     load: async () => (await import("./our-clients")).OurClients,
   },
   "our-offices": {
-    title: "Our Offices | HNI's offices across Egypt, UAE, KSA, and Qatar",
+    title: "HNI Offices | Riyadh Office and Regional Network",
     description:
-      "Empower your workforce across the region! HNI offers accessible corporate training solutions with offices across Egypt, the UAE, KSA, and Qatar",
+      "Visit HNI in Al Narjis, Riyadh. Our Saudi office is supported by regional offices in the UAE, Egypt and Qatar, with operations in Oman, Kuwait, Iraq and the USA.",
     className: "site-singular page-template-default page page-id-8618 full blog-1 ui-responsive",
-    styles: "our-offices",
     load: async () => (await import("./our-offices")).OurOffices,
   },
-  podcast: {
-    title: "HNI Podcast | Watch and Listen to Every Episode",
-    description: "The HNI Podcast: episodes featuring Nicholas Ashkar, Hanan Nagi, Moe Ash and more guests.",
-    className: "site-singular page-template-default page page-id-20287 full blog-1 ui-responsive",
-    styles: "podcast",
-    load: async () => (await import("./media")).Podcast,
-  },
-  "project-management": {
-    title: "Project Management Fundamentals Course | HNI",
+  podcasts: {
+    title: "HNI Podcast | Leadership and Learning Conversations",
     description:
-      "Project Management Fundamentals: a project management basics course on how to plan, run and control a project from start to finish.",
-    className:
-      "site-singular trainingprograms-template-default single single-trainingprograms postid-8130 full blog-1 ui-responsive",
-    styles: "project-management",
-    load: async () => (await import("./about")).ProjectManagement,
+      "Watch the HNI Podcast: conversations with leaders and learning experts on leadership, L&D, workplace culture and the future of work.",
+    className: "site-singular page-template-default page page-id-20287 full blog-1 ui-responsive",
+    load: async () => (await import("./podcasts")).Podcasts,
   },
-  search: {
-    title: "Search - HNI UAE",
+  portfolio: {
+    title: "Portfolios Archive - HNI Saudi Arabia",
     description: "",
-    className: "search search-results full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./search")).Search,
+    className: "archive post-type-archive post-type-archive-portfolio full blog-1 ui-responsive",
+    load: async () => (await import("./portfolio")).Portfolio,
+  },
+  "portfolio/hni-services": {
+    title: "HNI Services - HNI Saudi Arabia",
+    description: "",
+    className: "site-singular portfolio-template-default single single-portfolio postid-6601 full blog-1 ui-responsive",
+    load: async () => (await import("./portfolio/pages")).PortfolioHniServices,
   },
   service: {
-    title: "Learning & Development Services in UAE | HNI",
-    description:
-      "Explore HNI's learning and development services in the UAE: HR consultancy, coaching, e-learning, assessment centers, team building and more.",
+    title: "Services Archive - HNI Saudi Arabia",
+    description: "",
     className: "archive post-type-archive post-type-archive-service full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./catalog")).Service,
+    load: loadArchive,
   },
   "service/assessment-centers": {
-    title: "Assessment & Development Centers in UAE | HNI",
+    title: "Assessment Centers in Saudi Arabia | HNI Riyadh",
     description:
-      "HNI assessment centers help organizations assess talent with more clarity, fairness and confidence. Assessment and development centres in the UAE.",
+      "Assessment and development centers in Saudi Arabia for hiring, promotion and succession, using international psychometric tools and expert assessors.",
     className:
       "site-singular service-template-default single single-service postid-8740 single-format-standard full blog-1 ui-responsive",
-    styles: "service-assessment-centers",
-    load: async () => (await import("./service/assessment-centers")).ServiceAssessmentCenters,
+    load: loadProgram,
   },
   "service/coaching": {
-    title: "Executive Coaching in Dubai & UAE | HNI",
+    title: "Executive Coaching in Saudi Arabia | HNI Riyadh",
     description:
-      "Executive coaching in Dubai and the UAE from HNI. We help leaders, managers and high-potential employees build clearer thinking and leadership impact.",
+      "Executive and leadership coaching in Riyadh for graduates, new managers and senior leaders, delivered by certified HNI coaches in Arabic or English.",
     className:
       "site-singular service-template-default single single-service postid-6907 single-format-standard full blog-1 ui-responsive",
-    styles: "service-coaching",
-    load: async () => (await import("./service/coaching")).ServiceCoaching,
+    load: loadProgram,
   },
   "service/content-design-and-gamifications": {
-    title: "Training Content Design & Gamification Services | HNI",
+    title: "Training Content Design & Gamification | HNI KSA",
     description:
-      "HNI designs learning content and gamified experiences that make training easier to understand, practice and remember. Gamification services in the UAE.",
+      "HNI designs training content, simulations and gamified learning for Saudi organizations, in Arabic and English, from facilitator guides to serious games.",
     className:
       "site-singular service-template-default single single-service postid-6874 single-format-standard full blog-1 ui-responsive",
-    styles: "service-content-design-and-gamifications",
-    load: async () => (await import("./service/content-design-and-gamifications")).ServiceContentDesignAndGamifications,
+    load: loadProgram,
   },
   "service/e-learning": {
-    title: "E-Learning Solutions for Companies in UAE | HNI",
+    title: "E-Learning Solutions in Saudi Arabia | HNI",
     description:
-      "HNI builds e-learning solutions around real business needs: digital training that is easy to access, simple to follow and useful on the job.",
+      "Custom e-learning courses in Arabic and English for Saudi organizations: onboarding, compliance, leadership and soft skills, built by HNI in Riyadh.",
     className:
       "site-singular service-template-default single single-service postid-6817 single-format-standard full blog-1 ui-responsive",
-    styles: "service-e-learning",
-    load: async () => (await import("./service/e-learning")).ServiceELearning,
+    load: loadProgram,
   },
   "service/hr-consulting": {
-    title: "HR Consultancy in Dubai & UAE | HR Consulting Services | HNI",
+    title: "HR Consultancy in Saudi Arabia | HNI Riyadh",
     description:
-      "HR consultancy in Dubai and the UAE. HNI's HR consulting services cover competency frameworks, performance management, succession and workforce planning.",
+      "HR consulting in Riyadh for organization design, competency frameworks, performance management, succession and employee engagement, by HNI.",
     className:
       "site-singular service-template-default single single-service postid-6779 single-format-standard full blog-1 ui-responsive",
-    styles: "service-hr-consulting",
-    load: async () => (await import("./service/hr-consulting")).ServiceHrConsulting,
+    load: loadProgram,
   },
   "service/ld-academy": {
-    title: "L&D Academy | Build Your Corporate Academy | HNI",
+    title: "Corporate Academy Setup in Saudi Arabia | HNI",
     description:
-      "HNI helps large organizations set up their own internal learning, sales or leadership academies, partnering with you through the entire process.",
+      "HNI helps Saudi organizations set up internal L&D, sales and leadership academies, and markets L&D programs so employees enroll and engage.",
     className:
       "site-singular service-template-default single single-service postid-6859 single-format-standard full blog-1 ui-responsive",
-    styles: "service-ld-academy",
-    load: async () => (await import("./service/ld-academy")).ServiceLdAcademy,
+    load: loadProgram,
   },
   "service/onboarding-programs": {
-    title: "Employee Onboarding Programs in UAE | HNI",
+    title: "Employee Onboarding Programs in Saudi Arabia | HNI",
     description:
-      "Employee onboarding programs from HNI that help new hires feel welcomed, guided and ready to start with confidence. Build an onboarding process that works.",
+      "HNI designs employee onboarding programs for Saudi organizations: welcome journeys, graduate onboarding, manager toolkits and digital onboarding.",
     className:
       "site-singular service-template-default single single-service postid-6913 single-format-standard full blog-1 ui-responsive",
-    styles: "service-onboarding-programs",
-    load: async () => (await import("./service/onboarding-programs")).ServiceOnboardingPrograms,
+    load: loadProgram,
   },
   "service/page/2": {
-    title: "Learning & Development Services in UAE | HNI",
-    description:
-      "Explore HNI's learning and development services in the UAE: HR consultancy, coaching, e-learning, assessment centers, team building and more.",
+    title: "Services Archive - Page 2 of 2 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-service paged-2 post-type-paged-2 full blog-1 ui-responsive",
-    styles: "author-adnin-hadeer",
-    load: async () => (await import("./catalog")).ServicePage2,
+    load: loadArchive,
   },
   "service/team-building": {
-    title: "Team Building Activities in Dubai & UAE | HNI",
+    title: "Corporate Team Building in Saudi Arabia | HNI Riyadh",
     description:
-      "Team building activities and retreats in Dubai and the UAE. HNI helps teams strengthen connections, build trust and improve collaboration.",
+      "Corporate team building activities in Riyadh and across Saudi Arabia: skills-based, personality-based and team bonding programs designed by HNI.",
     className:
       "site-singular service-template-default single single-service postid-6924 single-format-standard full blog-1 ui-responsive",
-    styles: "service-team-building",
-    load: async () => (await import("./service/team-building")).ServiceTeamBuilding,
+    load: loadProgram,
   },
   "service/training-needs-analysis": {
-    title: "Training Needs Analysis (TNA) Services in UAE | HNI",
+    title: "Training Needs Analysis in Saudi Arabia | HNI",
     description:
-      "Training needs analysis from HNI: know what your teams really need to learn before you build the course, and base training on real skill gaps.",
+      "HNI runs training needs analysis for Saudi organizations, using surveys, interviews and competency data to build a focused, evidence-based training plan.",
     className:
       "site-singular service-template-default single single-service postid-20781 single-format-standard full blog-1 ui-responsive",
-    styles: "service-training-needs-analysis",
-    load: async () => (await import("./service/training-needs-analysis")).ServiceTrainingNeedsAnalysis,
+    load: loadProgram,
   },
   "service/youth-camps": {
-    title: "Youth Camps & Skills Programs for Young Learners | HNI",
+    title: "Youth Camps in Saudi Arabia | Summer & Winter | HNI",
     description:
-      "HNI youth camps combine interactive workshops and hands-on activities that help young learners build communication, teamwork and presentation skills.",
+      "HNI youth camps in Saudi Arabia build communication, leadership, STEM and entrepreneurship skills through hands-on, gamified summer and winter programs.",
     className:
       "site-singular service-template-default single single-service postid-20728 single-format-standard full blog-1 ui-responsive",
-    styles: "service-youth-camps",
-    load: async () => (await import("./service/youth-camps")).ServiceYouthCamps,
+    load: loadProgram,
   },
   signatureprograms: {
-    title: "HNI Signature Tracks | Leadership Development Programs UAE",
-    description:
-      "Explore HNI Signature Tracks: leadership development programs and skill-building journeys designed for organizations across the UAE and GCC.",
+    title: "Signature Programs Archive - HNI Saudi Arabia",
+    description: "",
     className: "archive post-type-archive post-type-archive-signatureprograms full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).Signature,
+    load: loadArchive,
+  },
+  "signatureprograms/business-essentials-bootcamps": {
+    title: "Business Essentials Bootcamps in Saudi Arabia | HNI",
+    description:
+      "HNI Business Essentials Bootcamps give Saudi graduates and new employees core workplace skills: communication, teamwork, problem solving and time management.",
+    className:
+      "site-singular signatureprograms-template-default single single-signatureprograms postid-8389 single-format-standard full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "signatureprograms/emerging-leaders-program": {
-    title: "Emerging Leaders Program in UAE | HNI",
+    title: "Emerging Leaders Program in Saudi Arabia | HNI",
     description:
-      "HNI's Emerging Leaders Program prepares your next generation of leaders to move from managing tasks to leading people. Built for UAE organizations.",
+      "HNI's Emerging Leaders Program prepares high-potential Saudi talent to lead people: transformational leadership, EI, coaching, conflict and decision making.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8233 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-emerging-leaders-program",
-    load: async () => (await import("./signature/tracks")).SignatureEmergingLeadersProgram,
+    load: loadProgram,
   },
   "signatureprograms/emotion-in-motion-emotional-intelligence": {
-    title: "Emotional Intelligence Training | Emotion in Motion | HNI",
+    title: "Emotional Intelligence Training in Saudi Arabia | HNI",
     description:
-      "Emotion in Motion is HNI's emotional intelligence training, building self-awareness, emotional control and stronger workplace relationships.",
+      "Emotion in Motion is an HNI emotional intelligence program in Riyadh covering self-awareness, self-regulation, empathy, relationships and resilience at work.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-20980 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-emotion-in-motion-emotional-intelligence",
-    load: async () => (await import("./signature/tracks")).SignatureEmotionInMotionEmotionalIntelligence,
+    load: loadProgram,
   },
   "signatureprograms/finance-simplified-finance-for-non-financials": {
-    title: "Finance for Non Finance Managers | Finance Simplified | HNI",
+    title: "Finance for Non-Financial Managers KSA | HNI",
     description:
-      "Finance Simplified: finance for non finance managers. Learn to read the numbers, manage resources and make confident business decisions with HNI.",
+      "Finance Simplified is HNI's finance for non-financial managers program in Riyadh: P&L, balance sheet, cash flow, budgeting, ratios and ROI in plain language.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21067 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-finance-simplified-finance-for-non-financials",
-    load: async () => (await import("./signature/tracks")).SignatureFinanceSimplifiedFinanceForNonFinancials,
+    load: loadProgram,
+  },
+  "signatureprograms/first-line-supervisors": {
+    title: "First Line Supervisor Training in Saudi Arabia | HNI",
+    description:
+      "HNI's First Line Supervisors program for manufacturing and oil and gas in Saudi Arabia combines leadership skills, HSSE, coaching and on-the-job assignments.",
+    className:
+      "site-singular signatureprograms-template-default single single-signatureprograms postid-8362 single-format-standard full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "signatureprograms/first-time-managers": {
-    title: "First Time Manager Training in UAE | HNI",
+    title: "First Time Managers Training in Saudi Arabia | HNI",
     description:
-      "First time manager training from HNI that turns strong individual contributors into managers who set clear expectations and lead with confidence.",
+      "HNI's First Time Managers track in Saudi Arabia builds the essentials: team dynamics, goals, performance, motivation, coaching and leading projects.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8254 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-first-time-managers",
-    load: async () => (await import("./signature/tracks")).SignatureFirstTimeManagers,
+    load: loadProgram,
   },
   "signatureprograms/first-time-supervisors": {
-    title: "Supervisory Skills Training for New Supervisors | HNI",
+    title: "First Time Supervisors Training in Saudi Arabia | HNI",
     description:
-      "Supervisory skills training for first-time supervisors. Build the confidence to set expectations, uphold standards and lead a team with HNI.",
+      "HNI's First Time Supervisors program helps new supervisors in Saudi Arabia set expectations, keep standards, give feedback and lead their teams confidently.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8369 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-first-time-supervisors",
-    load: async () => (await import("./signature/tracks")).SignatureFirstTimeSupervisors,
+    load: loadProgram,
   },
   "signatureprograms/fresh-graduates-development": {
-    title: "Graduate Development Program in UAE | HNI",
+    title: "Graduate Development Program in Saudi Arabia | HNI",
     description:
-      "HNI's graduate development program helps fresh graduates build the workplace skills, mindset and confidence to perform from day one.",
+      "ABC Success is HNI's development program for Saudi fresh graduates: essential and elective modules, on-the-job assignments, coaching and graduation.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8349 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-fresh-graduates-development",
-    load: async () => (await import("./signature/development")).SignatureFreshGraduatesDevelopment,
+    load: loadProgram,
+  },
+  "signatureprograms/hayakum-tele-sales-development": {
+    title: "Contact Center & Tele-Sales Training in Saudi Arabia | HNI",
+    description:
+      "Hayakum is HNI's tele-sales and contact center program in Saudi Arabia, building service excellence, call handling and sales skills through simulations.",
+    className:
+      "site-singular signatureprograms-template-default single single-signatureprograms postid-8383 single-format-standard full blog-1 ui-responsive",
+    load: loadProgram,
+  },
+  "signatureprograms/heya-women-development": {
+    title: "Women Leadership Program in Saudi Arabia | Heya | HNI",
+    description:
+      "Heya is HNI's six-month women leadership development program in Saudi Arabia, equipping women leaders with modern leadership tools and confidence.",
+    className:
+      "site-singular signatureprograms-template-default single single-signatureprograms postid-8407 single-format-standard full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "signatureprograms/hni-connect-communication-skills": {
-    title: "Communication Skills Course in UAE | HNI Connect",
+    title: "Communication Skills Training in Saudi Arabia | HNI",
     description:
-      "HNI Connect is a communication skills course that helps teams build understanding, influence decisions and create stronger workplace connections.",
+      "HNI Connect builds workplace communication skills in Riyadh: clear messages, voice and body language, active listening, DISC styles and difficult conversations.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-20954 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-hni-connect-communication-skills",
-    load: async () => (await import("./signature/workshops")).SignatureHniConnectCommunicationSkills,
+    load: loadProgram,
   },
   "signatureprograms/job-readiness-program": {
-    title: "Job Readiness Program for Graduates | HNI",
+    title: "Job Readiness Program in Saudi Arabia | Get Ready | HNI",
     description:
-      "HNI's Job Readiness Program equips graduates and job seekers with the skills and confidence to stand out in today's competitive job market.",
+      "Get Ready is HNI's job readiness program for Saudi graduates: CVs, interviews, workplace skills and the confidence to stand out in the job market.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8376 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-job-readiness-program",
-    load: async () => (await import("./signature/tracks")).SignatureJobReadinessProgram,
+    load: loadProgram,
   },
   "signatureprograms/leadership-development": {
-    title: "Leadership Development Program in UAE | HNI",
+    title: "Leadership Development Program in Saudi Arabia | HNI",
     description:
-      "A leadership development program that turns capable managers into leaders your organization can rely on, blending digital learning and workshops.",
+      "2Lead is HNI's blended leadership development program for middle managers in Saudi Arabia, combining e-learning, workshops, VR activities and coaching.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8205 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-leadership-development",
-    load: async () => (await import("./signature/development")).SignatureLeadershipDevelopment,
+    load: loadProgram,
   },
   "signatureprograms/leadership-with-ai": {
-    title: "AI Leadership Training | Leadership with AI | HNI",
+    title: "AI Leadership Training in Saudi Arabia | HNI",
     description:
-      "Leadership with AI: HNI's AI leadership training for GCC middle managers, building the confidence to lead teams in an AI-driven business.",
+      "Leadership with AI is a 3-day HNI program for managers in Saudi Arabia: AI implementation strategy, data-driven decisions and leading AI-shaped teams.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-8262 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-leadership-with-ai",
-    load: async () => (await import("./signature/tracks")).SignatureLeadershipWithAi,
+    load: loadProgram,
   },
   "signatureprograms/masterclass-train-the-trainer": {
-    title: "Train the Trainer Course | TOT Masterclass | HNI",
+    title: "Train the Trainer (TOT) Course in Saudi Arabia | HNI",
     description:
-      "HNI's TOT Masterclass is a train the trainer course that builds the skills trainers need to turn subject expertise into real learning.",
+      "HNI's TOT Masterclass in Riyadh builds internal trainers: adult learning, ADDIE design, learning objectives, facilitation skills and live teach-backs.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21070 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-masterclass-train-the-trainer",
-    load: async () => (await import("./signature/tracks")).SignatureMasterclassTrainTheTrainer,
+    load: loadProgram,
   },
   "signatureprograms/page/2": {
-    title: "HNI Signature Tracks | Leadership Development Programs UAE",
-    description:
-      "Explore HNI Signature Tracks: leadership development programs and skill-building journeys designed for organizations across the UAE and GCC.",
+    title: "Signature Programs Archive - Page 2 of 3 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-signatureprograms paged-2 post-type-paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).SignaturePage2,
+    load: loadArchive,
   },
   "signatureprograms/page/3": {
-    title: "HNI Signature Tracks | Leadership Development Programs UAE",
-    description:
-      "Explore HNI Signature Tracks: leadership development programs and skill-building journeys designed for organizations across the UAE and GCC.",
+    title: "Signature Programs Archive - Page 3 of 3 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-signatureprograms paged-3 post-type-paged-3 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).SignaturePage3,
+    load: loadArchive,
   },
   "signatureprograms/performance-management-masterclass": {
-    title: "Performance Management Training Masterclass | HNI",
+    title: "Performance Management Training in Saudi Arabia | HNI",
     description:
-      "Performance management training from HNI: a practical approach to goal-setting, feedback and performance conversations all year round.",
+      "HNI's Performance Management Masterclass in Riyadh: SMART goals, KPIs, behavior-based feedback, handling underperformance and better appraisal conversations.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21042 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-performance-management-masterclass",
-    load: async () => (await import("./signature/tracks")).SignaturePerformanceManagementMasterclass,
+    load: loadProgram,
   },
   "signatureprograms/project-management-masterclass": {
-    title: "Project Management Course | PM Masterclass | HNI",
+    title: "Project Management Training in Saudi Arabia | HNI",
     description:
-      "HNI's Project Management Masterclass is a project management course giving professionals practical tools to plan, run and deliver every project.",
+      "HNI's Project Management Masterclass in Riyadh covers the project lifecycle, scope, planning, budgets, risk management and agile principles in practice.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21064 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-project-management-masterclass",
-    load: async () => (await import("./signature/tracks")).SignatureProjectManagementMasterclass,
+    load: loadProgram,
   },
   "signatureprograms/sell-smart-sales-skills": {
-    title: "Sales Training Program | Sell Smart | HNI",
+    title: "Sales Training in Saudi Arabia | Sell Smart | HNI",
     description:
-      "Sell Smart is HNI's sales training program. Learn to uncover what customers really need, build trust in every conversation and win more business.",
+      "Sell Smart is HNI's consultative sales training in Riyadh: SPIN questioning, value-based positioning, objection handling and closing without pressure.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21055 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-sell-smart-sales-skills",
-    load: async () => (await import("./signature/workshops")).SignatureSellSmartSalesSkills,
+    load: loadProgram,
   },
   "signatureprograms/strategix-strategic-planning": {
-    title: "Strategic Planning Course | Strategix | HNI",
+    title: "Strategic Planning Training in Saudi Arabia | HNI",
     description:
-      "Strategix is HNI's strategic planning course, helping professionals turn strategic thinking into clear priorities, practical plans and action.",
+      "Strategix is HNI's strategic planning program in Riyadh: SWOT analysis, OKRs, the Balanced Scorecard and turning strategy into owned, reviewed action plans.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21034 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-strategix-strategic-planning",
-    load: async () => (await import("./signature/tracks")).SignatureStrategixStrategicPlanning,
+    load: loadProgram,
+  },
+  "signatureprograms/sustainability-youth-camp": {
+    title: "Sustainability Youth Camp in Saudi Arabia | HNI",
+    description:
+      "HNI's Sustainability Youth Camp for ages 12 to 17 in Saudi Arabia blends STEM labs, field trips and SDG simulations over 5 to 15 interactive days.",
+    className:
+      "site-singular signatureprograms-template-default single single-signatureprograms postid-8396 single-format-standard full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "signatureprograms/the-coach-craft-coaching-skills": {
-    title: "Coaching Skills Training | The Coach Craft | HNI",
+    title: "Coaching Skills Training for Managers in KSA | HNI",
     description:
-      "The Coach Craft: coaching skills training that helps managers develop their teams through powerful questions and meaningful conversations.",
+      "The Coach Craft teaches Saudi managers to coach with the GROW model: powerful questions, deep listening and conversations that build ownership and capability.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21037 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-coach-craft-coaching-skills",
-    load: async () => (await import("./signature/workshops")).SignatureTheCoachCraftCoachingSkills,
+    load: loadProgram,
   },
   "signatureprograms/the-deal-makers-negotiation-skills": {
-    title: "Negotiation Skills Course | The Deal Makers | HNI",
+    title: "Negotiation Skills Training in Saudi Arabia | HNI",
     description:
-      "The Deal Makers is HNI's negotiation skills course. Learn to negotiate with confidence, protect your interests and reach agreements that last.",
+      "The Deal Makers is HNI's negotiation program in Riyadh: principled negotiation, BATNA, win-win strategies, negotiation styles and handling tough talks.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21060 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-deal-makers-negotiation-skills",
-    load: async () => (await import("./signature/workshops")).SignatureTheDealMakersNegotiationSkills,
+    load: loadProgram,
   },
   "signatureprograms/the-leaderverse-leadership-skills": {
-    title: "Leadership Course | The Leaderverse | HNI",
+    title: "Leadership Skills Training in Saudi Arabia | HNI",
     description:
-      "The Leaderverse is a leadership course from HNI that gives professionals a practical framework to adapt their leadership style to any situation.",
+      "The Leaderverse is HNI's leadership skills program in Riyadh: leadership style, situational leadership, delegation, motivation and leading with accountability.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21031 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-leaderverse-leadership-skills",
-    load: async () => (await import("./signature/workshops")).SignatureTheLeaderverseLeadershipSkills,
+    load: loadProgram,
   },
   "signatureprograms/the-power-of-we-teamwork": {
-    title: "Teamwork Training | The Power of We | HNI",
+    title: "Teamwork Training in Saudi Arabia | The Power of We",
     description:
-      "The Power of We: teamwork training that builds trust, improves collaboration and helps your teams perform better together. Delivered by HNI.",
+      "The Power of We is HNI's teamwork program in Riyadh: team development stages, Belbin roles, building trust and turning conflict into stronger collaboration.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21021 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-power-of-we-teamwork",
-    load: async () => (await import("./signature/tracks")).SignatureThePowerOfWeTeamwork,
+    load: loadProgram,
   },
   "signatureprograms/the-service-code-customer-service-skills": {
-    title: "Customer Service Training | The Service Code | HNI",
+    title: "Customer Service Training in Saudi Arabia | HNI",
     description:
-      "The Service Code is HNI's customer service training, turning everyday customer interactions into experiences that build trust and loyalty.",
+      "The Service Code is HNI's customer service program in Riyadh: moments of truth, consistent service, complaint handling, service recovery and de-escalation.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21049 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-service-code-customer-service-skills",
-    load: async () => (await import("./signature/workshops")).SignatureTheServiceCodeCustomerServiceSkills,
+    load: loadProgram,
   },
   "signatureprograms/the-shift-change-management-leading-change": {
-    title: "Change Management Training | The Shift | HNI",
+    title: "Change Management Training in Saudi Arabia | HNI",
     description:
-      "The Shift: change management training that equips your teams to navigate transitions, embrace new ways of working and keep performance on track.",
+      "The Shift is HNI's change management program in Riyadh, built on Kotter's model and ADKAR, helping leaders plan, communicate and sustain organizational change.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21024 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-shift-change-management-leading-change",
-    load: async () => (await import("./signature/tracks")).SignatureTheShiftChangeManagementLeadingChange,
+    load: loadProgram,
   },
   "signatureprograms/the-solutionist-problem-solving-decision-making": {
-    title: "Problem Solving Training | The Solutionist | HNI",
+    title: "Problem Solving & Decision Making Training KSA | HNI",
     description:
-      "The Solutionist: problem solving training and decision-making tools your teams can apply to everyday business challenges. Delivered by HNI.",
+      "The Solutionist is HNI's problem solving and decision making program in Saudi Arabia: problem framing, root cause analysis, option evaluation and bias control.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21010 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-solutionist-problem-solving-decision-making",
-    load: async () => (await import("./signature/tracks")).SignatureTheSolutionistProblemSolvingDecisionMaking,
+    load: loadProgram,
   },
   "signatureprograms/the-spark-creativity-innovation": {
-    title: "Creativity & Innovation Training | The Spark | HNI",
+    title: "Creativity & Innovation Training in Saudi Arabia | HNI",
     description:
-      "The Spark: creativity and innovation training that gives your teams practical creative thinking skills to generate better ideas.",
+      "The Spark is an HNI creativity and innovation program in Riyadh using design thinking, SCAMPER and idea pitching to solve real workplace challenges.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21004 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-the-spark-creativity-innovation",
-    load: async () => (await import("./signature/tracks")).SignatureTheSparkCreativityInnovation,
+    load: loadProgram,
   },
   "signatureprograms/time-wise-time-management": {
-    title: "Time Management Training | Time Wise | HNI",
+    title: "Time Management Training in Saudi Arabia | HNI Riyadh",
     description:
-      "Time Wise is HNI's time management training, giving your people practical tools to prioritize better, manage their workload and stay focused.",
+      "Time Wise is HNI's time management program in Riyadh: Eisenhower Matrix, Pareto principle, focus planning and beating procrastination and digital distraction.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-21018 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-time-wise-time-management",
-    load: async () => (await import("./signature/tracks")).SignatureTimeWiseTimeManagement,
+    load: loadProgram,
   },
   "signatureprograms/voice-up-presentation-skills": {
-    title: "Presentation Skills Training | Voice Up | HNI",
+    title: "Presentation Skills Training in Saudi Arabia | HNI",
     description:
-      "Voice Up: presentation skills training that builds the clarity, presence and confidence to deliver ideas that move people to action.",
+      "Voice Up is HNI's presentation skills program in Riyadh: structure, vocal delivery, body language, live practice and handling tough questions with confidence.",
     className:
       "site-singular signatureprograms-template-default single single-signatureprograms postid-20994 single-format-standard full blog-1 ui-responsive",
-    styles: "signatureprograms-voice-up-presentation-skills",
-    load: async () => (await import("./signature/workshops")).SignatureVoiceUpPresentationSkills,
+    load: loadProgram,
   },
-  "thank-you": {
-    title: "Thank You - HNI UAE",
+  test: {
+    title: "test - HNI Saudi Arabia",
     description: "",
-    className: "site-singular page-template-default page page-id-24548 full blog-1 ui-responsive",
-    styles: "thank-you",
-    load: async () => (await import("./contact")).ThankYou,
+    className: "site-singular page-template-default page page-id-21366 full blog-1 ui-responsive",
+    load: async () => (await import("./test")).Test,
   },
-  "training-programs": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
-    className: "archive post-type-archive post-type-archive-trainingprograms full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingPrograms,
-  },
-  "training-programs/advanced-level": {
-    title: "Advanced Level Archives - HNI UAE",
+  "test-2": {
+    title: "test 2 - HNI Saudi Arabia",
     description: "",
-    className: "archive tax-training-programs term-advanced-level term-471 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsAdvancedLevel,
+    className: "site-singular page-template-default page page-id-21798 full blog-1 ui-responsive",
+    load: async () => (await import("./test-2")).Test2,
   },
-  "training-programs/basic-level": {
-    title: "Basic Level Archives - HNI UAE",
+  "test-3": {
+    title: "test 3 - HNI Saudi Arabia",
     description: "",
-    className: "archive tax-training-programs term-basic-level term-472 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBasicLevel,
+    className: "site-singular page-template-default page page-id-21958 full blog-1 ui-responsive",
+    load: async () => (await import("./test-3")).Test3,
   },
   "training-programs/business-skills": {
-    title: "Business Skills Archives - HNI UAE",
+    title: "Business Skills Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-business-skills term-479 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkills,
+    load: loadArchive,
   },
   "training-programs/business-skills/administration-skills": {
-    title: "Administration Skills Archives - HNI UAE",
+    title: "Administration Skills Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-administration-skills term-488 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsAdministrationSkills,
+    load: loadArchive,
   },
   "training-programs/business-skills/business-skills": {
-    title: "Business Skills Archives - HNI UAE",
+    title: "Business Skills Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-business-skills term-479 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsBusinessSkills,
+    load: loadArchive,
   },
   "training-programs/business-skills/business-skills/page/2": {
-    title: "Business Skills Archives - Page 2 of 2 - HNI UAE",
+    title: "Business Skills Archives - Page 2 of 2 - HNI Saudi Arabia",
     description: "",
     className: "archive paged tax-training-programs term-business-skills term-479 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsBusinessSkillsPage2,
+    load: loadArchive,
   },
   "training-programs/business-skills/customer-service": {
-    title: "Customer Service Archives - HNI UAE",
+    title: "Customer Service Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-customer-service term-492 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsCustomerService,
+    load: loadArchive,
   },
   "training-programs/business-skills/ms-office": {
-    title: "Ms Office Archives - HNI UAE",
+    title: "Ms Office Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-ms-office term-495 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsMsOffice,
+    load: loadArchive,
   },
   "training-programs/business-skills/page/2": {
-    title: "Business Skills Archives - Page 2 of 2 - HNI UAE",
+    title: "Business Skills Archives - Page 2 of 2 - HNI Saudi Arabia",
     description: "",
     className: "archive paged tax-training-programs term-business-skills term-479 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsPage2,
+    load: loadArchive,
   },
   "training-programs/business-skills/sales-marketing": {
-    title: "Sales & Marketing Archives - HNI UAE",
+    title: "Sales & Marketing Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-sales-marketing term-494 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsBusinessSkillsSalesMarketing,
-  },
-  "training-programs/intermediate-level": {
-    title: "Intermediate Level Archives - HNI UAE",
-    description: "",
-    className: "archive tax-training-programs term-intermediate-level term-473 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsIntermediateLevel,
+    load: loadArchive,
   },
   "training-programs/management-leadership": {
-    title: "Management & Leadership Archives - HNI UAE",
+    title: "Management & Leadership Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-management-leadership term-475 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadership,
+    load: loadArchive,
   },
   "training-programs/management-leadership/human-resource": {
-    title: "Human Resource Archives - HNI UAE",
+    title: "Human Resource Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-human-resource term-480 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipHumanResource,
+    load: loadArchive,
   },
   "training-programs/management-leadership/leadership-management": {
-    title: "Leadership & Management Archives - HNI UAE",
+    title: "Leadership & Management Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-leadership-management term-481 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipLeadershipManagement,
+    load: loadArchive,
   },
   "training-programs/management-leadership/operational-excellence": {
-    title: "Operational Excellence Archives - HNI UAE",
+    title: "Operational Excellence Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-operational-excellence term-482 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipOperationalExcellence,
+    load: loadArchive,
   },
   "training-programs/management-leadership/page/2": {
-    title: "Management & Leadership Archives - Page 2 of 3 - HNI UAE",
+    title: "Management & Leadership Archives - Page 2 of 3 - HNI Saudi Arabia",
     description: "",
     className:
       "archive paged tax-training-programs term-management-leadership term-475 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipPage2,
+    load: loadArchive,
   },
   "training-programs/management-leadership/page/3": {
-    title: "Management & Leadership Archives - Page 3 of 3 - HNI UAE",
+    title: "Management & Leadership Archives - Page 3 of 3 - HNI Saudi Arabia",
     description: "",
     className:
       "archive paged tax-training-programs term-management-leadership term-475 paged-3 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipPage3,
+    load: loadArchive,
   },
   "training-programs/management-leadership/procurement-management": {
-    title: "Procurement Management Archives - HNI UAE",
+    title: "Procurement Management Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-procurement-management term-483 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipProcurementManagement,
+    load: loadArchive,
   },
   "training-programs/management-leadership/project-management": {
-    title: "Project Management Archives - HNI UAE",
+    title: "Project Management Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-project-management term-484 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipProjectManagement,
+    load: loadArchive,
   },
   "training-programs/management-leadership/team-development": {
-    title: "Team Development Archives - HNI UAE",
+    title: "Team Development Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-team-development term-485 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsManagementLeadershipTeamDevelopment,
+    load: loadArchive,
   },
   "training-programs/professional-development": {
-    title: "Professional Development Archives - HNI UAE",
+    title: "Professional Development Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-professional-development term-476 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsProfessionalDevelopment,
+    load: loadArchive,
   },
   "training-programs/professional-development/digital-awareness": {
-    title: "Digital Awareness Archives - HNI UAE",
+    title: "Digital Awareness Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-digital-awareness term-486 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsProfessionalDevelopmentDigitalAwareness,
+    load: loadArchive,
   },
   "training-programs/professional-development/interpersonal-skills": {
-    title: "Interpersonal Skills Archives - HNI UAE",
+    title: "Interpersonal Skills Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-interpersonal-skills term-487 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsProfessionalDevelopmentInterpersonalSkills,
+    load: loadArchive,
   },
   "training-programs/professional-development/page/2": {
-    title: "Professional Development Archives - Page 2 of 2 - HNI UAE",
+    title: "Professional Development Archives - Page 2 of 2 - HNI Saudi Arabia",
     description: "",
     className:
       "archive paged tax-training-programs term-professional-development term-476 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsProfessionalDevelopmentPage2,
+    load: loadArchive,
   },
   "training-programs/professional-development/quality-management": {
-    title: "Quality Management Archives - HNI UAE",
+    title: "Quality Management Archives - HNI Saudi Arabia",
     description: "",
     className: "archive tax-training-programs term-quality-management term-489 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsProfessionalDevelopmentQualityManagement,
+    load: loadArchive,
   },
   "training-programs/workshops": {
-    title: "Workshops Archives - HNI UAE",
-    description:
-      "Hands-on corporate workshops by HNI in the UAE, including AI programs at basic, intermediate and advanced levels. Explore the workshops for your team.",
+    title: "Workshops Archives - HNI Saudi Arabia",
+    description: "",
     className: "archive tax-training-programs term-workshops term-477 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsWorkshops,
+    load: loadArchive,
   },
   "training-programs/workshops/ai-programs": {
-    title: "AI Programs Archives - HNI UAE",
-    description:
-      "AI training programs for UAE teams, from basic AI awareness to advanced use cases. Explore HNI's AI workshops by level and plan training for your organisation.",
+    title: "AI Programs Archives - HNI Saudi Arabia",
+    description: "",
     className: "archive tax-training-programs term-ai-programs term-478 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsWorkshopsAiPrograms,
+    load: loadArchive,
+  },
+  "training-programs/workshops/ai-programs/advanced-level": {
+    title: "Advanced Level Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-training-programs term-advanced-level term-471 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "training-programs/workshops/ai-programs/basic-level": {
+    title: "Basic Level Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-training-programs term-basic-level term-472 full blog-1 ui-responsive",
+    load: loadArchive,
+  },
+  "training-programs/workshops/ai-programs/intermediate-level": {
+    title: "Intermediate Level Archives - HNI Saudi Arabia",
+    description: "",
+    className: "archive tax-training-programs term-intermediate-level term-473 full blog-1 ui-responsive",
+    load: loadArchive,
   },
   "training-programs/workshops/ai-programs/page/2": {
-    title: "AI Programs Archives - Page 2 of 2 - HNI UAE",
-    description:
-      "AI training programs for UAE teams, from basic AI awareness to advanced use cases. Explore HNI's AI workshops by level and plan training for your organisation.",
+    title: "AI Programs Archives - Page 2 of 2 - HNI Saudi Arabia",
+    description: "",
     className: "archive paged tax-training-programs term-ai-programs term-478 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsWorkshopsAiProgramsPage2,
+    load: loadArchive,
   },
   "training-programs/workshops/page/2": {
-    title: "Workshops Archives - Page 2 of 2 - HNI UAE",
-    description:
-      "Hands-on corporate workshops by HNI in the UAE, including AI programs at basic, intermediate and advanced levels. Explore the workshops for your team.",
+    title: "Workshops Archives - Page 2 of 2 - HNI Saudi Arabia",
+    description: "",
     className: "archive paged tax-training-programs term-workshops term-477 paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).TrainingProgramsWorkshopsPage2,
+    load: loadArchive,
   },
   trainingprograms: {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - HNI Saudi Arabia",
+    description: "",
     className: "archive post-type-archive post-type-archive-trainingprograms full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).Course,
+    load: loadArchive,
   },
   "trainingprograms/accountability-and-agility": {
-    title: "Accountability and Agility Training | HNI",
+    title: "Accountability and Agility Course in KSA | HNI",
     description:
-      "Accountability training that builds a culture where people take ownership of their work, follow through on commitments and adapt to change.",
+      "Accountability and agility training in Saudi Arabia. Build ownership, focus on your influence and adapt in a VUCA and BANI world.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8159 full blog-1 ui-responsive",
-    styles: "trainingprograms-accountability-and-agility",
-    load: async () => (await import("./training/interpersonal-skills")).CourseAccountabilityAndAgility,
+    load: loadProgram,
   },
   "trainingprograms/administration-skills": {
-    title: "Office Administration Courses in UAE | HNI",
+    title: "Administration Skills Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's office administration courses and administration management programs, tailored for organizations across the UAE and GCC.",
+      "Administration skills training in KSA: business etiquette, business writing, effective meetings and office management. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-11125 full blog-1 ui-responsive",
-    styles: "trainingprograms-administration-skills",
-    load: async () => (await import("./training/overview")).CourseAdministrationSkills,
+    load: loadProgram,
   },
   "trainingprograms/advance-ms-excel": {
-    title: "Advanced Excel Course in Dubai & UAE | HNI",
+    title: "Advanced Excel Course in Saudi Arabia | HNI Riyadh",
     description:
-      "Advanced Excel course from HNI. Build the skills to analyze data, streamline complex tasks and create more efficient, accurate spreadsheets.",
+      "Advanced Microsoft Excel training in KSA. Advanced functions, pivot tables, what-if analysis and macros. Hands-on, in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7836 full blog-1 ui-responsive",
-    styles: "trainingprograms-advance-ms-excel",
-    load: async () => (await import("./training/ms-office")).CourseAdvanceMsExcel,
+    load: loadProgram,
   },
   "trainingprograms/agile-mindset": {
-    title: "Agile Mindset Training for Teams | HNI",
+    title: "Agile Mindset Course in Saudi Arabia | HNI",
     description:
-      "Agile mindset training that helps your teams stay open to new ideas, respond calmly to changing conditions and work with flexibility.",
+      "Agile mindset training in KSA. Agile thinking, creativity techniques and overcoming barriers to new ideas. In-person or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8225 full blog-1 ui-responsive",
-    styles: "trainingprograms-agile-mindset",
-    load: async () => (await import("./training/interpersonal-skills")).CourseAgileMindset,
+    load: loadProgram,
   },
   "trainingprograms/agile-project-management": {
-    title: "Agile Project Management Course | HNI",
+    title: "Agile Project Management Course in Saudi Arabia | HNI",
     description:
-      "Agile project management course from HNI covering core concepts, roles and how to run projects the agile way. Practical and workplace-focused.",
+      "Agile project management training in KSA. Agile principles, value-driven delivery, agile planning and continuous improvement. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8147 full blog-1 ui-responsive",
-    styles: "trainingprograms-agile-project-management",
-    load: async () => (await import("./training/project-management")).CourseAgileProjectManagement,
+    load: loadProgram,
   },
   "trainingprograms/ai-champion-masterclass": {
-    title: "AI Champion Masterclass | AI Training | HNI",
+    title: "AI Champion Masterclass in Saudi Arabia | HNI",
     description:
-      "AI Champion Masterclass: turn your organization's informal AI go-to person into a defined role with the skills to support colleagues.",
+      "AI Champion Masterclass in KSA. Prepare peer champions to coach colleagues, remove blockers and measure AI adoption. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20952 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-champion-masterclass",
-    load: async () => (await import("./training/advanced-level")).CourseAiChampionMasterclass,
+    load: loadProgram,
   },
   "trainingprograms/ai-for-everyone": {
-    title: "AI for Everyone | AI Training for Employees | HNI",
+    title: "AI for Everyone Course in Saudi Arabia | HNI",
     description:
-      "AI for Everyone is hands-on AI training that closes the AI confidence gap and gives every employee in your GCC workforce a solid start.",
+      "AI for Everyone: a practical three-day AI course for employees in KSA. Safe use, first prompts and a personal AI plan. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20882 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-for-everyone",
-    load: async () => (await import("./training/basic-level")).CourseAiForEveryone,
+    load: loadProgram,
   },
   "trainingprograms/ai-for-hr": {
-    title: "AI for HR Course | AI in Hiring | HNI",
+    title: "AI for HR Course in Saudi Arabia | HNI",
     description:
-      "AI for HR: help your HR team use AI to support hiring decisions while spotting potential bias. Practical AI training for HR teams in the GCC.",
+      "AI for HR training in KSA. Apply AI across the HR lifecycle with bias, privacy and compliance checks built in. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20928 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-for-hr",
-    load: async () => (await import("./training/intermediate-level")).CourseAiForHr,
+    load: loadProgram,
   },
   "trainingprograms/ai-for-leaders": {
-    title: "AI for Leaders | AI Course for Business Leaders | HNI",
+    title: "AI for Leaders Course in Saudi Arabia | HNI",
     description:
-      "AI for Leaders: build the leadership capability to make confident AI decisions, align teams and move from experiments to real adoption.",
+      "AI for Leaders training in KSA. Assess readiness, set guardrails and plan AI adoption for your team in line with SDAIA guidance.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20906 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-for-leaders",
-    load: async () => (await import("./training/basic-level")).CourseAiForLeaders,
+    load: loadProgram,
   },
   "trainingprograms/ai-for-productivity": {
-    title: "AI for Productivity Training | HNI",
+    title: "AI for Productivity Course in Saudi Arabia | HNI",
     description:
-      "AI for Productivity training helps your teams use everyday AI tools to streamline daily tasks, cut wasted time and work more productively.",
+      "AI for Productivity training in KSA. Use everyday AI tools to work faster, verify outputs and build lasting habits. Three days, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20896 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-for-productivity",
-    load: async () => (await import("./training/basic-level")).CourseAiForProductivity,
+    load: loadProgram,
   },
   "trainingprograms/ai-in-big-data-analytics": {
-    title: "AI in Big Data Analytics Course | HNI",
+    title: "AI in Big Data Analytics Course in KSA | HNI",
     description:
-      "AI in Big Data Analytics: a big data analytics course on building machine learning pipelines that meet GCC data requirements.",
+      "AI in big data analytics training in Saudi Arabia. ML pipelines, validation, bias and data sovereignty in line with Saudi requirements.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20947 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-in-big-data-analytics",
-    load: async () => (await import("./training/advanced-level")).CourseAiInBigDataAnalytics,
+    load: loadProgram,
   },
   "trainingprograms/ai-risk-bias-model-governance": {
-    title: "AI Risk, Bias & Model Governance Training | HNI",
+    title: "AI Risk and Model Governance Course in KSA | HNI",
     description:
-      "AI Risk, Bias & Model Governance training: build the oversight your AI models need to hold up under a GCC regulator's audit.",
+      "AI risk, bias and model governance training in Saudi Arabia. Bias detection, model risk and oversight in line with SAMA and SDAIA.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20950 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-risk-bias-model-governance",
-    load: async () => (await import("./training/advanced-level")).CourseAiRiskBiasModelGovernance,
+    load: loadProgram,
   },
   "trainingprograms/ai-skills-for-business": {
-    title: "AI Skills for Business | AI for Business Course | HNI",
+    title: "AI Skills for Business Course in KSA | HNI",
     description:
-      "AI Skills for Business: an AI for business course that takes your workforce from AI-generated drafts to polished, business-ready output.",
+      "AI Skills for Business training in Saudi Arabia. Turn AI drafts into business-ready writing, research and presentations. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20901 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-skills-for-business",
-    load: async () => (await import("./training/basic-level")).CourseAiSkillsForBusiness,
+    load: loadProgram,
   },
   "trainingprograms/ai-strategy-for-boards-c-suite": {
-    title: "AI Strategy Course for Boards & C-Suite | HNI",
+    title: "AI Strategy Course for Boards and Executives | HNI KSA",
     description:
-      "AI Strategy for Boards & C-Suite: an AI strategy course built around the questions boards and executives actually have to answer.",
+      "AI strategy for boards and C-suite in Saudi Arabia. Evaluate AI investment, oversee governance and align with Vision 2030. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20943 full blog-1 ui-responsive",
-    styles: "trainingprograms-ai-strategy-for-boards-c-suite",
-    load: async () => (await import("./training/advanced-level")).CourseAiStrategyForBoardsCSuite,
+    load: loadProgram,
   },
   "trainingprograms/artificial-intelligence-in-marketing-and-events": {
-    title: "AI in Marketing and Events Course | HNI",
+    title: "AI in Marketing Course in Saudi Arabia | HNI",
     description:
-      "AI in Marketing and Events: equip your teams to use AI for faster content and planning without losing brand voice or cultural fit.",
+      "AI for marketing and events training in KSA. Faster content, Arabic quality and brand fit, plus AI for analytics and event planning.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20937 full blog-1 ui-responsive",
-    styles: "trainingprograms-artificial-intelligence-in-marketing-and-events",
-    load: async () =>
-      (await import("./training/intermediate-level")).CourseArtificialIntelligenceInMarketingAndEvents,
+    load: loadProgram,
   },
   "trainingprograms/be-the-coach": {
-    title: "Coaching and Mentoring Training | Be The Coach | HNI",
+    title: "Coaching Skills for Managers Course in KSA | HNI",
     description:
-      "Be The Coach: coaching and mentoring training that builds the skills managers need to guide their people and give feedback that lands.",
+      "Be the Coach: a coaching and mentoring course for managers in Riyadh and across Saudi Arabia. Practical models, real scenarios, Arabic or English delivery.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7684 full blog-1 ui-responsive",
-    styles: "trainingprograms-be-the-coach",
-    load: async () => (await import("./training/human-resource")).CourseBeTheCoach,
+    load: loadProgram,
   },
   "trainingprograms/bpmn-2-0-for-process-automation": {
-    title: "BPMN 2.0 Training for Process Automation | HNI",
+    title: "BPMN 2.0 Process Automation Course in KSA | HNI",
     description:
-      "BPMN 2.0 training for process automation. Learn to model processes with notation that holds up when it meets real automation.",
+      "BPMN 2.0 training in Saudi Arabia for process automation. Precise models, automation decisions and testing before implementation.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20945 full blog-1 ui-responsive",
-    styles: "trainingprograms-bpmn-2-0-for-process-automation",
-    load: async () => (await import("./training/advanced-level")).CourseBpmn20ForProcessAutomation,
+    load: loadProgram,
   },
   "trainingprograms/build-a-collaborative-team": {
-    title: "Build a Collaborative Team | Team Training | HNI",
+    title: "Team Building and Collaboration Course in KSA | HNI",
     description:
-      "Build a Collaborative Team: help managers build teams that work well together, with clear roles, strong trust and real collaboration.",
+      "Build a Collaborative Team: team leadership training in Saudi Arabia. Roles, team culture, shared goals and motivation. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7789 full blog-1 ui-responsive",
-    styles: "trainingprograms-build-a-collaborative-team",
-    load: async () => (await import("./training/leadership-management")).CourseBuildACollaborativeTeam,
+    load: loadProgram,
   },
   "trainingprograms/business-acumen": {
-    title: "Business Acumen Training for Professionals | HNI",
+    title: "Business Acumen Course in Saudi Arabia | HNI",
     description:
-      "Business acumen training that helps professionals see the bigger picture, understand how the business works and make better decisions.",
+      "Business acumen training in KSA. Business models, financial awareness, market orientation and change, for managers who want to think commercially.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7645 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-acumen",
-    load: async () => (await import("./training/business-skills")).CourseBusinessAcumen,
+    load: loadProgram,
   },
   "trainingprograms/business-coping-with-change": {
-    title: "Coping With Change at Work | Business Training | HNI",
+    title: "Coping With Change Training in Saudi Arabia | HNI",
     description:
-      "Business Coping With Change: help your people understand their reactions to change, move past resistance and stay effective at work.",
+      "Coping with change at work: training in KSA on the change curve, readiness and practical strategies for adapting to organizational change.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8086 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-coping-with-change",
-    load: async () => (await import("./training/interpersonal-skills")).CourseBusinessCopingWithChange,
+    load: loadProgram,
   },
   "trainingprograms/business-etiquette": {
-    title: "Business Etiquette Training in UAE | HNI",
+    title: "Business Etiquette Course in Saudi Arabia | HNI",
     description:
-      "Business etiquette training that develops the professional communication, conduct and interpersonal skills to represent your organization.",
+      "Business etiquette training in KSA. First impressions, meeting, phone and email etiquette and professional presence. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7695 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-etiquette",
-    load: async () => (await import("./training/administration-skills")).CourseBusinessEtiquette,
+    load: loadProgram,
   },
   "trainingprograms/business-process-reengineering": {
-    title: "Business Process Reengineering Training | HNI",
+    title: "Business Process Reengineering Course in KSA | HNI",
     description:
-      "Business process reengineering training: learn to redesign processes, remove unnecessary complexity and improve efficiency.",
+      "Business process reengineering (BPR) training in Saudi Arabia. A five-step method to redesign processes for speed, cost and quality.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8081 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-process-reengineering",
-    load: async () => (await import("./training/management-leadership")).CourseBusinessProcessReengineering,
+    load: loadProgram,
   },
   "trainingprograms/business-skills": {
-    title: "Business Skills Courses in UAE | HNI",
+    title: "Business Skills Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's business skills courses: practical training programs that build the core capabilities professionals need, across the UAE and GCC.",
+      "Business skills training in KSA: planning, goal setting, negotiation, creativity, business acumen, critical thinking and risk management.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-11129 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-skills",
-    load: async () => (await import("./training/overview")).CourseBusinessSkills,
+    load: loadProgram,
   },
   "trainingprograms/business-writing": {
-    title: "Business Writing Course in UAE | HNI",
+    title: "Business Writing Course in Saudi Arabia | HNI",
     description:
-      "Business writing course from HNI. Build clear, professional writing skills that help your teams communicate ideas, information and decisions.",
+      "Business writing training in KSA. Clear emails, letters, memos and reports for any audience. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7702 full blog-1 ui-responsive",
-    styles: "trainingprograms-business-writing",
-    load: async () => (await import("./training/administration-skills")).CourseBusinessWriting,
+    load: loadProgram,
   },
   "trainingprograms/career-development-and-succession-planning": {
-    title: "Succession Planning & Career Development Training | HNI",
+    title: "Succession Planning Course in Saudi Arabia | HNI",
     description:
-      "Career development and succession planning training: build a clear approach to developing your people so critical roles are always covered.",
+      "Career development and succession planning course in KSA. Identify critical roles, develop successors and build a leadership pipeline. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7512 full blog-1 ui-responsive",
-    styles: "trainingprograms-career-development-and-succession-planning",
-    load: async () =>
-      (await import("./training/human-resource")).CourseCareerDevelopmentAndSuccessionPlanning,
+    load: loadProgram,
   },
   "trainingprograms/collaboration-and-teamwork": {
-    title: "Collaboration and Teamwork Training | HNI",
+    title: "Teamwork and Collaboration Training in Saudi Arabia | HNI",
     description:
-      "Collaboration and Teamwork training that helps teams break down silos, build trust across departments and work together more effectively.",
+      "Collaboration and teamwork course in KSA. Break silos, build a collaborative culture and engage teams. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8150 full blog-1 ui-responsive",
-    styles: "trainingprograms-collaboration-and-teamwork",
-    load: async () => (await import("./training/interpersonal-skills")).CourseCollaborationAndTeamwork,
+    load: loadProgram,
   },
   "trainingprograms/conflict-handling-master": {
-    title: "Conflict Resolution Training | Conflict Handling | HNI",
+    title: "Conflict Resolution Course in Saudi Arabia | HNI",
     description:
-      "Conflict Handling Master: conflict resolution training to address conflict early, choose the right resolution style and move forward.",
+      "Conflict Handling Master: conflict resolution training in KSA. Understand conflict, prevent escalation and resolve disputes. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8123 full blog-1 ui-responsive",
-    styles: "trainingprograms-conflict-handling-master",
-    load: async () => (await import("./training/overview")).CourseConflictHandlingMaster,
+    load: loadProgram,
   },
   "trainingprograms/contract-management": {
-    title: "Contract Management Training in UAE | HNI",
+    title: "Contract Management Course in Saudi Arabia | HNI",
     description:
-      "Contract management training from HNI. Build the skills to manage contracts across their full lifecycle, starting from supplier selection.",
+      "Contract management training in KSA. Requirements, proposals, negotiation, BATNA and supplier performance across the contract lifecycle.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8090 full blog-1 ui-responsive",
-    styles: "trainingprograms-contract-management",
-    load: async () => (await import("./training/management-leadership")).CourseContractManagement,
+    load: loadProgram,
   },
   "trainingprograms/contract-negotiation": {
-    title: "Contract Negotiation Course | HNI",
+    title: "Contract Negotiation Course in Saudi Arabia | HNI",
     description:
-      "Contract negotiation course for procurement teams. Develop the negotiation skills to prepare properly and reach stronger agreements.",
+      "Contract negotiation training in KSA. Negotiate terms, choose strategies for each contracting method and manage agreements. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8109 full blog-1 ui-responsive",
-    styles: "trainingprograms-contract-negotiation",
-    load: async () => (await import("./training/management-leadership")).CourseContractNegotiation,
+    load: loadProgram,
   },
   "trainingprograms/creativity-and-innovation": {
-    title: "Creativity and Innovation Training | HNI",
+    title: "Creativity and Innovation Course in KSA | HNI",
     description:
-      "Creativity and innovation training that helps your teams think beyond familiar approaches, develop fresh ideas and put them into practice.",
+      "Creativity and innovation training in Saudi Arabia. Creative thinking techniques, group ideation and an innovation culture. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7674 full blog-1 ui-responsive",
-    styles: "trainingprograms-creativity-and-innovation",
-    load: async () => (await import("./training/business-skills")).CourseCreativityAndInnovation,
+    load: loadProgram,
   },
   "trainingprograms/crisis-management": {
-    title: "Crisis Management Course in UAE | HNI",
+    title: "Crisis Management Course in Saudi Arabia | HNI",
     description:
-      "Crisis management course from HNI. Prepare your organization to respond to a crisis with a clear plan and controlled communication.",
+      "Crisis management and business continuity training in KSA. Audit readiness, plan your response and communicate under pressure. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7952 full blog-1 ui-responsive",
-    styles: "trainingprograms-crisis-management",
-    load: async () => (await import("./training/leadership-management")).CourseCrisisManagement,
+    load: loadProgram,
   },
   "trainingprograms/critical-and-analytical-thinking": {
-    title: "Critical & Analytical Thinking Training | HNI",
+    title: "Critical Thinking Course in Saudi Arabia | HNI",
     description:
-      "Critical thinking training that develops the ability to assess information objectively, question assumptions and make well-reasoned decisions.",
+      "Critical and analytical thinking training in KSA. Test assumptions, structure reasoning and analyse data for sound decisions. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7734 full blog-1 ui-responsive",
-    styles: "trainingprograms-critical-and-analytical-thinking",
-    load: async () => (await import("./training/business-skills")).CourseCriticalAndAnalyticalThinking,
+    load: loadProgram,
   },
   "trainingprograms/customer-experience": {
-    title: "Customer Experience Training in UAE | HNI",
+    title: "Customer Experience Course in Saudi Arabia | HNI",
     description:
-      "Customer experience training that helps your teams design end-to-end customer journeys and move beyond basic service.",
+      "Customer experience (CX) training in KSA. Customer mindset, journey mapping and CX skills that build loyalty. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7779 full blog-1 ui-responsive",
-    styles: "trainingprograms-customer-experience",
-    load: async () => (await import("./training/customer-service")).CourseCustomerExperience,
+    load: loadProgram,
   },
   "trainingprograms/data-analysis-ai-integration": {
-    title: "Data Analysis Course with AI Integration | HNI",
+    title: "AI for Data Analysis Course in Saudi Arabia | HNI",
     description:
-      "Data Analysis & AI Integration: a data analysis course that takes teams from raw data to reliable insights faster, with AI used responsibly.",
+      "Data analysis and AI integration training in KSA. AI-assisted querying, exploration and forecasting with proper validation. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20939 full blog-1 ui-responsive",
-    styles: "trainingprograms-data-analysis-ai-integration",
-    load: async () => (await import("./training/intermediate-level")).CourseDataAnalysisAiIntegration,
+    load: loadProgram,
   },
   "trainingprograms/data-driven-decision-making": {
-    title: "Data Driven Decision Making Course | HNI",
+    title: "Data-Driven Decision Making Course in KSA | HNI",
     description:
-      "Data driven decision making course: help your teams read data properly, separate signal from noise and base everyday decisions on evidence.",
+      "Data-driven decision making training in Saudi Arabia. Analyse data, compare options and decide with evidence. In-house in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7890 full blog-1 ui-responsive",
-    styles: "trainingprograms-data-driven-decision-making",
-    load: async () => (await import("./training/leadership-management")).CourseDataDrivenDecisionMaking,
+    load: loadProgram,
   },
   "trainingprograms/delegation-and-empowerment": {
-    title: "Delegation and Empowerment Training | HNI",
+    title: "Delegation and Empowerment Course in KSA | HNI",
     description:
-      "Delegation and Empowerment training that helps managers delegate with confidence and choose the right person for each task.",
+      "Delegation and empowerment training for managers in Saudi Arabia. Delegate effectively, monitor progress and build team ownership. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7931 full blog-1 ui-responsive",
-    styles: "trainingprograms-delegation-and-empowerment",
-    load: async () => (await import("./training/leadership-management")).CourseDelegationAndEmpowerment,
+    load: loadProgram,
   },
   "trainingprograms/design-thinking": {
-    title: "Design Thinking Course in UAE | HNI",
+    title: "Design Thinking Course in Saudi Arabia | HNI",
     description:
-      "Design thinking course from HNI. Equip your teams to understand real user needs, explore better ideas and turn them into workable solutions.",
+      "Design thinking training in KSA. Empathize with users, define problems, ideate and prototype solutions. In-person in Riyadh or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7553 full blog-1 ui-responsive",
-    styles: "trainingprograms-design-thinking",
-    load: async () => (await import("./training/business-skills")).CourseDesignThinking,
+    load: loadProgram,
   },
   "trainingprograms/digital-awareness": {
-    title: "Digital Skills Training in UAE | HNI",
+    title: "Digital Skills Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's digital skills training: programs that build digital awareness and confidence with workplace technology across the UAE and GCC.",
+      "Digital awareness training in KSA: digital transformation, digital workplace skills and Power BI reporting. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10923 full blog-1 ui-responsive",
-    styles: "trainingprograms-digital-awareness",
-    load: async () => (await import("./training/overview")).CourseDigitalAwareness,
+    load: loadProgram,
   },
   "trainingprograms/digital-marketing": {
-    title: "Digital Marketing Course in Dubai & UAE | HNI",
+    title: "Digital Marketing Course in Saudi Arabia | HNI",
     description:
-      "Digital marketing course from HNI. Build the digital marketing skills to reach the right audiences and run campaigns that deliver results.",
+      "Digital marketing and SEO training in KSA. Social media, keywords and on-page SEO to help customers find you online. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7872 full blog-1 ui-responsive",
-    styles: "trainingprograms-digital-marketing",
-    load: async () => (await import("./training/business-skills")).CourseDigitalMarketing,
+    load: loadProgram,
   },
   "trainingprograms/driving-an-agile-organization": {
-    title: "Driving an Agile Organization | Agility Training | HNI",
+    title: "Business Agility Course in Saudi Arabia | HNI",
     description:
-      "Driving an Agile Organization: help your organization work in a more agile way, with faster decisions and teams that adapt to change.",
+      "Driving an Agile Organization: business agility training for leaders in KSA. Agile mindset, Disciplined Agile and sustainable change. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7967 full blog-1 ui-responsive",
-    styles: "trainingprograms-driving-an-agile-organization",
-    load: async () => (await import("./training/management-leadership")).CourseDrivingAnAgileOrganization,
+    load: loadProgram,
   },
   "trainingprograms/effective-communication": {
-    title: "Effective Communication Training | HNI",
+    title: "Effective Communication Course in KSA | HNI",
     description:
-      "Effective communication training that builds the skills your teams need to express ideas clearly, listen well and work better together.",
+      "Effective communication skills course in Saudi Arabia. Listen actively, adapt your style and communicate with confidence. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7756 full blog-1 ui-responsive",
-    styles: "trainingprograms-effective-communication",
-    load: async () => (await import("./training/interpersonal-skills")).CourseEffectiveCommunication,
+    load: loadProgram,
   },
   "trainingprograms/effective-meetings": {
-    title: "Effective Meetings Training | HNI",
+    title: "Effective Meetings Course in Saudi Arabia | HNI",
     description:
-      "Effective Meetings training: help your teams run more focused meetings, communicate clearly and make decisions efficiently.",
+      "Effective meetings training in KSA. Plan agendas, run focused meetings and follow up on decisions, in person and online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7728 full blog-1 ui-responsive",
-    styles: "trainingprograms-effective-meetings",
-    load: async () => (await import("./training/administration-skills")).CourseEffectiveMeetings,
+    load: loadProgram,
   },
   "trainingprograms/emotional-intelligence": {
-    title: "Emotional Intelligence Course in UAE | HNI",
+    title: "Emotional Intelligence Course in Saudi Arabia | HNI",
     description:
-      "Emotional intelligence course that helps your teams understand their own emotions, read others accurately and build stronger relationships.",
+      "Emotional intelligence course in KSA. Self-awareness, self-regulation, empathy and relationship management. In-person or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8062 full blog-1 ui-responsive",
-    styles: "trainingprograms-emotional-intelligence",
-    load: async () => (await import("./training/interpersonal-skills")).CourseEmotionalIntelligence,
+    load: loadProgram,
   },
   "trainingprograms/emotionally-intelligent-leader": {
-    title: "Emotional Intelligence for Leaders | HNI",
+    title: "Emotional Intelligence for Leaders Course in KSA | HNI",
     description:
-      "Emotional intelligence for leaders: help your leaders understand and manage emotions, read their teams accurately and lead with empathy.",
+      "The Emotionally Intelligent Leader: emotional intelligence training for managers in Saudi Arabia. Self-awareness, empathy and trust. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7722 full blog-1 ui-responsive",
-    styles: "trainingprograms-emotionally-intelligent-leader",
-    load: async () => (await import("./training/leadership-management")).CourseEmotionallyIntelligentLeader,
+    load: loadProgram,
   },
   "trainingprograms/feasibility-study": {
-    title: "Feasibility Study Course | HNI",
+    title: "Feasibility Study Course in Saudi Arabia | HNI",
     description:
-      "Feasibility study course from HNI. Build the skills to assess whether a project is worth doing, starting with market and technical analysis.",
+      "Feasibility study training in KSA. Market, technical, operational and financial feasibility with a full financial model. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7960 full blog-1 ui-responsive",
-    styles: "trainingprograms-feasibility-study",
-    load: async () => (await import("./training/management-leadership")).CourseFeasibilityStudy,
+    load: loadProgram,
   },
   "trainingprograms/hni-ai-programs": {
-    title: "AI Courses in Dubai & UAE | AI Training | HNI",
+    title: "AI Training Programs in Saudi Arabia | HNI Riyadh",
     description:
-      "AI training built for the way GCC organizations actually work. Explore HNI's AI courses in Dubai and the UAE for every level of your workforce.",
+      "AI training programs in KSA at basic, intermediate and advanced levels: AI for everyone, prompt engineering, AI for HR, finance, leaders and boards.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20837 full blog-1 ui-responsive",
-    styles: "trainingprograms-hni-ai-programs",
-    load: async () => (await import("./training/overview")).CourseHniAiPrograms,
+    load: loadProgram,
   },
   "trainingprograms/human-ai-collaboration": {
-    title: "Human-AI Collaboration Training | HNI",
+    title: "Human-AI Collaboration Course in Saudi Arabia | HNI",
     description:
-      "Human-AI Collaboration: turn AI into a practical partner by helping your teams decide what to automate and what stays with people.",
+      "Human-AI collaboration training in KSA. Decide what to delegate to AI, avoid automation bias and keep human accountability. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20923 full blog-1 ui-responsive",
-    styles: "trainingprograms-human-ai-collaboration",
-    load: async () => (await import("./training/intermediate-level")).CourseHumanAiCollaboration,
+    load: loadProgram,
   },
   "trainingprograms/human-resource": {
-    title: "HR Courses in Dubai & UAE | HNI",
+    title: "HR Training Courses in Saudi Arabia | HNI Riyadh",
     description:
-      "Explore HNI's HR courses in Dubai and across the UAE: human resource training programs tailored to your organization's people and goals.",
+      "HR and L&D training courses in KSA: coaching, performance management, succession planning, instructional design and Train the Trainer.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10829 full blog-1 ui-responsive",
-    styles: "trainingprograms-human-resource",
-    load: async () => (await import("./training/overview")).CourseHumanResource,
+    load: loadProgram,
   },
   "trainingprograms/impressive-presenter": {
-    title: "Presentation Training | Impressive Presenter | HNI",
+    title: "Presentation Skills Course in Saudi Arabia | HNI",
     description:
-      "Impressive Presenter: presentation training that develops the confidence and skills to communicate ideas clearly and engage any audience.",
+      "The Impressive Presenter: presentation skills training in KSA. Structure, delivery and audience engagement. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7884 full blog-1 ui-responsive",
-    styles: "trainingprograms-impressive-presenter",
-    load: async () => (await import("./training/interpersonal-skills")).CourseImpressivePresenter,
+    load: loadProgram,
   },
   "trainingprograms/instructional-design-content-development": {
-    title: "Instructional Design Course | HNI",
+    title: "Instructional Design Course in Saudi Arabia | HNI",
     description:
-      "Instructional design course from HNI. Develop the skills to build training content with clear objectives and engaging learning activities.",
+      "Five-day instructional design and content development course for L&D teams in KSA. ADDIE, learning objectives, e-learning design and evaluation.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7632 full blog-1 ui-responsive",
-    styles: "trainingprograms-instructional-design-content-development",
-    load: async () => (await import("./training/human-resource")).CourseInstructionalDesignContentDevelopment,
+    load: loadProgram,
   },
   "trainingprograms/intermediate-ms-excel": {
-    title: "Intermediate Excel Course in Dubai & UAE | HNI",
+    title: "Intermediate Excel Course in Saudi Arabia | HNI",
     description:
-      "Intermediate Excel course in Dubai and the UAE. Strengthen your skills to work more confidently with data, formulas and functions.",
+      "Intermediate Microsoft Excel training in KSA. Formulas, functions, data lists, charts and conditional formatting. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7854 full blog-1 ui-responsive",
-    styles: "trainingprograms-intermediate-ms-excel",
-    load: async () => (await import("./training/business-skills")).CourseIntermediateMsExcel,
+    load: loadProgram,
   },
   "trainingprograms/interpersonal-skills": {
-    title: "Soft Skills Training in UAE | Interpersonal Skills | HNI",
+    title: "Soft Skills Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's soft skills training: interpersonal skills programs that help teams across the UAE communicate, collaborate and perform.",
+      "Interpersonal and soft skills training in KSA: communication, emotional intelligence, presentation, public speaking, resilience and conflict.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10932 full blog-1 ui-responsive",
-    styles: "trainingprograms-interpersonal-skills",
-    load: async () => (await import("./training/overview")).CourseInterpersonalSkills,
+    load: loadProgram,
   },
   "trainingprograms/intro-to-claude": {
-    title: "Intro to Claude | Claude AI Training | HNI",
+    title: "Claude AI Training Course in Saudi Arabia | HNI",
     description:
-      "Intro to Claude: give your teams a practical way to use Claude for reviewing, analyzing and working with long, complex documents.",
+      "Intro to Claude training in KSA. Analyse long documents, structure research and use Claude responsibly at work. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20908 full blog-1 ui-responsive",
-    styles: "trainingprograms-intro-to-claude",
-    load: async () => (await import("./training/basic-level")).CourseIntroToClaude,
+    load: loadProgram,
   },
   "trainingprograms/intro-to-digital-transformation": {
-    title: "Digital Transformation Training | Intro Course | HNI",
+    title: "Digital Transformation Course in Saudi Arabia | HNI",
     description:
-      "Intro to Digital Transformation training: give your teams a clear view of what digital transformation involves and the technology behind it.",
+      "Introduction to digital transformation training in KSA. Digital trends, strategy blueprint and how to start the journey. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7905 full blog-1 ui-responsive",
-    styles: "trainingprograms-intro-to-digital-transformation",
-    load: async () => (await import("./training/digital-awareness")).CourseIntroToDigitalTransformation,
+    load: loadProgram,
   },
   "trainingprograms/introduction-to-ai-in-financial-services": {
-    title: "AI in Financial Services | Intro Course | HNI",
+    title: "AI in Financial Services Course in KSA | HNI",
     description:
-      "Introduction to AI in Financial Services: practical AI skills for financial teams working with sensitive, regulated data in the GCC.",
+      "AI in financial services training in Saudi Arabia. Fraud, credit and analytics use cases with responsible AI and privacy checks.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20935 full blog-1 ui-responsive",
-    styles: "trainingprograms-introduction-to-ai-in-financial-services",
-    load: async () =>
-      (await import("./training/intermediate-level")).CourseIntroductionToAiInFinancialServices,
+    load: loadProgram,
   },
   "trainingprograms/key-account-management": {
-    title: "Key Account Management Training | HNI",
+    title: "Key Account Management Course in Saudi Arabia | HNI",
     description:
-      "Key account management training that develops the skills to manage high-value accounts and strengthen long-term client relationships.",
+      "Key account management (KAM) training in KSA. Analyse, plan and grow key accounts and distributor relationships. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7866 full blog-1 ui-responsive",
-    styles: "trainingprograms-key-account-management",
-    load: async () => (await import("./training/business-skills")).CourseKeyAccountManagement,
+    load: loadProgram,
   },
   "trainingprograms/lead-the-change": {
-    title: "Lead The Change | Change Leadership Training | HNI",
+    title: "Change Leadership Course in Saudi Arabia | HNI",
     description:
-      "Lead The Change: equip your leaders to guide people through organizational change, handle resistance and keep teams engaged.",
+      "Lead the Change: a change management and leadership course in KSA. Plan, lead and sustain change with your team. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7922 full blog-1 ui-responsive",
-    styles: "trainingprograms-lead-the-change",
-    load: async () => (await import("./training/leadership-management")).CourseLeadTheChange,
+    load: loadProgram,
   },
   "trainingprograms/leadership-management": {
-    title: "Leadership Courses in Dubai & UAE | HNI",
+    title: "Leadership Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's leadership courses in Dubai and across the UAE: leadership and management training for every level of your organization.",
+      "Leadership and management training courses in KSA: leadership skills, strategy, change, delegation, decision making and resilience. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10845 full blog-1 ui-responsive",
-    styles: "trainingprograms-leadership-management",
-    load: async () => (await import("./training/overview")).CourseLeadershipManagement,
+    load: loadProgram,
   },
   "trainingprograms/leadership-skills": {
-    title: "Leadership Training in Dubai & UAE | HNI",
+    title: "Leadership Skills Course in Saudi Arabia | HNI Riyadh",
     description:
-      "Leadership training in Dubai and the UAE. Build the core leadership skills managers need to adapt their style, delegate and develop teams.",
+      "Leadership skills training for managers in KSA. Situational leadership, delegation, motivation and coaching. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7691 full blog-1 ui-responsive",
-    styles: "trainingprograms-leadership-skills",
-    load: async () => (await import("./training/leadership-management")).CourseLeadershipSkills,
+    load: loadProgram,
   },
   "trainingprograms/leading-ai-change-management": {
-    title: "Leading AI Change Management Training | HNI",
+    title: "AI Change Management Course in Saudi Arabia | HNI",
     description:
-      "Leading AI Change Management: equip leaders with practical tools to understand resistance, communicate change and make AI adoption stick.",
+      "Leading AI change management training in KSA. Diagnose resistance, communicate clearly and build a 60-day AI adoption roadmap.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20941 full blog-1 ui-responsive",
-    styles: "trainingprograms-leading-ai-change-management",
-    load: async () => (await import("./training/intermediate-level")).CourseLeadingAiChangeManagement,
+    load: loadProgram,
   },
   "trainingprograms/managing-difficult-conversations": {
-    title: "Difficult Conversations Training for Managers | HNI",
+    title: "Difficult Conversations Course in Saudi Arabia | HNI",
     description:
-      "Difficult conversations training that gives managers a practical way to handle the conversations they avoid and stay calm under pressure.",
+      "Managing difficult conversations training in KSA. Prepare, structure and lead tough conversations on performance and behaviour. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8108 full blog-1 ui-responsive",
-    styles: "trainingprograms-managing-difficult-conversations",
-    load: async () => (await import("./training/interpersonal-skills")).CourseManagingDifficultConversations,
+    load: loadProgram,
   },
   "trainingprograms/motivating-and-influencing-others": {
-    title: "Motivating and Influencing Others Training | HNI",
+    title: "Motivating and Influencing Others Course | HNI KSA",
     description:
-      "Motivating and Influencing Others: build the influencing and motivation skills that help professionals bring people with them.",
+      "Motivation and influence training for managers in Saudi Arabia. Build an engaged team culture and lead without relying on authority. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7899 full blog-1 ui-responsive",
-    styles: "trainingprograms-motivating-and-influencing-others",
-    load: async () => (await import("./training/leadership-management")).CourseMotivatingAndInfluencingOthers,
+    load: loadProgram,
   },
   "trainingprograms/ms-office": {
-    title: "MS Office Courses in UAE | Excel & PowerPoint | HNI",
+    title: "Excel and PowerPoint Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's MS Office courses in the UAE, including Excel and PowerPoint training that builds practical skills for everyday work.",
+      "Microsoft Office training in KSA: intermediate and advanced Excel and PowerPoint. Hands-on courses in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-11121 full blog-1 ui-responsive",
-    styles: "trainingprograms-ms-office",
-    load: async () => (await import("./training/overview")).CourseMsOffice,
+    load: loadProgram,
   },
   "trainingprograms/ms-powerpoint": {
-    title: "PowerPoint Training in UAE | HNI",
+    title: "PowerPoint Course in Saudi Arabia | HNI",
     description:
-      "PowerPoint training from HNI. Build practical skills to create clear, engaging presentations and communicate your ideas with impact.",
+      "Microsoft PowerPoint training in KSA. Infographics, advanced charts and professional slide design. Hands-on, in-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8341 full blog-1 ui-responsive",
-    styles: "trainingprograms-ms-powerpoint",
-    load: async () => (await import("./training/business-skills")).CourseMsPowerpoint,
+    load: loadProgram,
   },
   "trainingprograms/office-management": {
-    title: "Office Management Course in UAE | HNI",
+    title: "Office Management Course in Saudi Arabia | HNI",
     description:
-      "Office management course that builds the practical skills office managers need to organize priorities and keep operations running smoothly.",
+      "Office management training in KSA for administrators and executive assistants. Planning, coordination, hosting and business writing.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7768 full blog-1 ui-responsive",
-    styles: "trainingprograms-office-management",
-    load: async () => (await import("./training/administration-skills")).CourseOfficeManagement,
-  },
-  "trainingprograms/operational-excellence-list": {
-    title: "Operational Excellence & Operations Courses | HNI",
-    description:
-      "Explore HNI's operational excellence and operations management courses, promoting efficiency, quality and ongoing improvement.",
-    className:
-      "site-singular trainingprograms-template-default single single-trainingprograms postid-10878 full blog-1 ui-responsive",
-    styles: "trainingprograms-operational-excellence-list",
-    load: async () => (await import("./training/overview")).CourseOperationalExcellenceList,
+    load: loadProgram,
   },
   "trainingprograms/operational-excellence": {
-    title: "Operational Excellence Course | HNI",
+    title: "Operational Excellence Course in Saudi Arabia | HNI",
     description:
-      "Operational excellence course from HNI. Build a practical understanding of how operations drive performance and where efficiency is won.",
+      "Operational excellence training in KSA. Operations strategy, process improvement, inventory and people. In-house in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8064 full blog-1 ui-responsive",
-    styles: "trainingprograms-operational-excellence",
-    load: async () => (await import("./training/management-leadership")).CourseOperationalExcellence,
+    load: loadProgram,
+  },
+  "trainingprograms/operational-excellence-list": {
+    title: "Operational Excellence Training in Saudi Arabia | HNI",
+    description:
+      "Operational excellence courses in KSA: process reengineering, design thinking, business agility, feasibility studies and crisis management.",
+    className:
+      "site-singular trainingprograms-template-default single single-trainingprograms postid-10878 full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "trainingprograms/page/2": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 2 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-2 post-type-paged-2 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage2,
+    load: loadArchive,
   },
   "trainingprograms/page/3": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 3 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-3 post-type-paged-3 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage3,
+    load: loadArchive,
   },
   "trainingprograms/page/4": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 4 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-4 post-type-paged-4 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage4,
+    load: loadArchive,
   },
   "trainingprograms/page/5": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 5 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-5 post-type-paged-5 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage5,
+    load: loadArchive,
   },
   "trainingprograms/page/6": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 6 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-6 post-type-paged-6 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage6,
+    load: loadArchive,
   },
   "trainingprograms/page/7": {
-    title: "Corporate Training Courses in Dubai & UAE | HNI",
-    description:
-      "Browse HNI's corporate training courses in Dubai and across the UAE: leadership, AI, business skills, project management and more.",
+    title: "Training Programs Archive - Page 7 of 7 - HNI Saudi Arabia",
+    description: "",
     className:
       "archive paged post-type-archive post-type-archive-trainingprograms paged-7 post-type-paged-7 full blog-1 ui-responsive",
-    styles: null,
-    load: async () => (await import("./catalog")).CoursePage7,
+    load: loadArchive,
   },
   "trainingprograms/performance-management": {
-    title: "Performance Management Course for Managers | HNI",
+    title: "Performance Management Training in Saudi Arabia | HNI",
     description:
-      "Performance management course that gives managers a practical approach to setting clear goals and managing performance with confidence.",
+      "Performance management course for managers and HR teams in KSA. Goal setting, appraisal methods and the full performance cycle. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7578 full blog-1 ui-responsive",
-    styles: "trainingprograms-performance-management",
-    load: async () => (await import("./training/human-resource")).CoursePerformanceManagement,
+    load: loadProgram,
   },
   "trainingprograms/personal-branding": {
-    title: "Personal Branding Course | HNI",
+    title: "Personal Branding Course in Saudi Arabia | HNI",
     description:
-      "Personal branding course that helps professionals define how they want to be known and build a credible personal brand.",
+      "Personal branding training in KSA. Clarify your values, manage impressions and build a credible professional brand. In-person or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7818 full blog-1 ui-responsive",
-    styles: "trainingprograms-personal-branding",
-    load: async () => (await import("./training/leadership-management")).CoursePersonalBranding,
+    load: loadProgram,
   },
   "trainingprograms/power-bi": {
-    title: "Power BI Course in Dubai & UAE | HNI",
+    title: "Power BI Course in Saudi Arabia | HNI Riyadh",
     description:
-      "Power BI course from HNI. Build practical Power BI skills to connect your data sources, shape and model data, and report with confidence.",
+      "Hands-on Power BI training in KSA. Connect data, model it and build interactive dashboards and reports. In-person in Riyadh or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7842 full blog-1 ui-responsive",
-    styles: "trainingprograms-power-bi",
-    load: async () => (await import("./training/digital-awareness")).CoursePowerBi,
+    load: loadProgram,
   },
   "trainingprograms/powerful-negotations": {
-    title: "Negotiation Training | Powerful Negotiations | HNI",
+    title: "Negotiation Skills Course in Saudi Arabia | HNI",
     description:
-      "Powerful Negotiations: practical negotiation training that helps your teams communicate confidently and reach better agreements.",
+      "Powerful Negotiations: a negotiation skills course in Riyadh and across KSA. Plan, persuade and close win-win agreements. Arabic or English delivery.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7622 full blog-1 ui-responsive",
-    styles: "trainingprograms-powerful-negotations",
-    load: async () => (await import("./training/business-skills")).CoursePowerfulNegotations,
+    load: loadProgram,
   },
   "trainingprograms/problem-solving-and-decision-making": {
-    title: "Problem Solving and Decision Making Course | HNI",
+    title: "Problem Solving and Decision Making Course in KSA | HNI",
     description:
-      "Problem solving and decision making course that develops the structured thinking to get to the root of a problem and weigh the options.",
+      "Problem solving and decision making training in Saudi Arabia. Root cause analysis, SIT tools and clear decision criteria. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7812 full blog-1 ui-responsive",
-    styles: "trainingprograms-problem-solving-and-decision-making",
-    load: async () => (await import("./training/interpersonal-skills")).CourseProblemSolvingAndDecisionMaking,
+    load: loadProgram,
   },
   "trainingprograms/process-management": {
-    title: "Business Process Management Course | HNI",
+    title: "Process and Quality Management Course in KSA | HNI",
     description:
-      "Business process management course: build a clear, efficient approach to managing business processes and improving how work gets done.",
+      "Process and quality management training in Saudi Arabia. Quality assurance, metrics, QMS implementation and continual improvement.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8321 full blog-1 ui-responsive",
-    styles: "trainingprograms-process-management",
-    load: async () => (await import("./training/professional-development")).CourseProcessManagement,
+    load: loadProgram,
   },
   "trainingprograms/procurement-management": {
-    title: "Procurement Courses in UAE | HNI",
+    title: "Procurement Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's procurement courses in the UAE: training in strategic sourcing and managing supplier relationships for maximum impact.",
+      "Procurement and contract management training in KSA: contract management, contract negotiation and negotiation skills. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10896 full blog-1 ui-responsive",
-    styles: "trainingprograms-procurement-management",
-    load: async () => (await import("./training/overview")).CourseProcurementManagement,
+    load: loadProgram,
   },
   "trainingprograms/product-management": {
-    title: "Product Management Course in UAE | HNI",
+    title: "Product Management Course in Saudi Arabia | HNI",
     description:
-      "Product management course from HNI. Develop the skills product managers need to shape a product from idea to launch and beyond.",
+      "Five-day product management course in KSA. The product manager role, new product development and cross-functional leadership. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8162 full blog-1 ui-responsive",
-    styles: "trainingprograms-product-management",
-    load: async () => (await import("./training/management-leadership")).CourseProductManagement,
-  },
-  "trainingprograms/project-management-fundamentals": {
-    title: "Project Management Fundamentals Course | HNI",
-    description:
-      "Project Management Fundamentals: a project management basics course on how to plan, run and control a project from start to finish.",
-    className:
-      "site-singular trainingprograms-template-default single single-trainingprograms postid-8130 full blog-1 ui-responsive",
-    styles: "project-management",
-    load: async () => (await import("./training/management-leadership")).CourseProjectManagementFundamentals,
-  },
-  "trainingprograms/project-management-professional-pmp": {
-    title: "PMP Course in Dubai & UAE | HNI",
-    description:
-      "PMP course in Dubai and the UAE from HNI. Build professional-level project management capability across the PMI process groups.",
-    className:
-      "site-singular trainingprograms-template-default single single-trainingprograms postid-8138 full blog-1 ui-responsive",
-    styles: "trainingprograms-project-management-professional-pmp",
-    load: async () =>
-      (await import("./training/management-leadership")).CourseProjectManagementProfessionalPmp,
+    load: loadProgram,
   },
   "trainingprograms/project-management": {
-    title: "Project Management Courses in UAE | HNI",
+    title: "Project Management Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's project management courses in the UAE, guiding every stage from concept to completion with clarity and purpose.",
+      "Project management training in KSA: fundamentals, agile project management, PMP exam preparation and product management. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10905 full blog-1 ui-responsive",
-    styles: "trainingprograms-project-management",
-    load: async () => (await import("./training/overview")).CourseProjectManagement,
+    load: loadProgram,
+  },
+  "trainingprograms/project-management-fundamentals": {
+    title: "Project Management Course in Saudi Arabia | HNI Riyadh",
+    description:
+      "Project management fundamentals course in KSA. Planning, tracking, risk and closure with practical tools. In-person in Riyadh or online.",
+    className:
+      "site-singular trainingprograms-template-default single single-trainingprograms postid-8130 full blog-1 ui-responsive",
+    load: loadProgram,
+  },
+  "trainingprograms/project-management-professional-pmp": {
+    title: "PMP Exam Preparation Course in Saudi Arabia | HNI",
+    description:
+      "Five-day PMP exam preparation course in KSA covering all project management knowledge areas with exam-style practice. In-person or online.",
+    className:
+      "site-singular trainingprograms-template-default single single-trainingprograms postid-8138 full blog-1 ui-responsive",
+    load: loadProgram,
   },
   "trainingprograms/prompt-engineering": {
-    title: "Prompt Engineering Course | HNI",
+    title: "Prompt Engineering Course in Saudi Arabia | HNI",
     description:
-      "Prompt engineering course from HNI. Build the practical prompting skills your teams need to get more accurate, useful results from AI.",
+      "Prompt engineering training in KSA. Structured prompts, Arabic and bilingual outputs and a reusable prompt library. Three days.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-20918 full blog-1 ui-responsive",
-    styles: "trainingprograms-prompt-engineering",
-    load: async () => (await import("./training/intermediate-level")).CoursePromptEngineering,
+    load: loadProgram,
   },
   "trainingprograms/public-speaking": {
-    title: "Public Speaking Course in Dubai & UAE | HNI",
+    title: "Public Speaking Course in Saudi Arabia | HNI",
     description:
-      "Public speaking course from HNI. Build the confidence and delivery skills to structure a talk clearly and hold an audience.",
+      "Public speaking training in KSA. Overcome nerves, structure your message and speak with confidence. In-person in Riyadh or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8181 full blog-1 ui-responsive",
-    styles: "trainingprograms-public-speaking",
-    load: async () => (await import("./training/interpersonal-skills")).CoursePublicSpeaking,
+    load: loadProgram,
   },
   "trainingprograms/quality-control-management": {
-    title: "Quality Control Course | HNI",
+    title: "Quality Control Course in Saudi Arabia | HNI",
     description:
-      "Quality control course that equips your teams with the knowledge and practical skills to strengthen quality across your operations.",
+      "Quality control management training in KSA. SPC, control charts, sampling, process capability and cost of quality. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8334 full blog-1 ui-responsive",
-    styles: "trainingprograms-quality-control-management",
-    load: async () => (await import("./training/professional-development")).CourseQualityControlManagement,
+    load: loadProgram,
   },
   "trainingprograms/quality-management": {
-    title: "Quality Management Courses in UAE | HNI",
+    title: "Quality Management Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's quality management courses in the UAE: training programs tailored to your organization's quality standards and goals.",
+      "Quality management training in KSA: Lean Six Sigma Yellow and Green Belt, quality control, process management and BPR.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-11096 full blog-1 ui-responsive",
-    styles: "trainingprograms-quality-management",
-    load: async () => (await import("./training/overview")).CourseQualityManagement,
+    load: loadProgram,
   },
   "trainingprograms/report-writing": {
-    title: "Report Writing Course in UAE | HNI",
+    title: "Report Writing Course in Saudi Arabia | HNI",
     description:
-      "Report writing course from HNI. Develop the skills to organize information clearly and present findings effectively in every report.",
+      "Report writing course in KSA for business and technical reports. Structure, clarity, recommendations and editing. Arabic or English, in-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7711 full blog-1 ui-responsive",
-    styles: "trainingprograms-report-writing",
-    load: async () => (await import("./training/business-skills")).CourseReportWriting,
+    load: loadProgram,
   },
   "trainingprograms/resilience": {
-    title: "Resilience Training for Teams | HNI",
+    title: "Resilience Training in Saudi Arabia | HNI",
     description:
-      "Resilience training that helps your people recover from setbacks faster, stay steady under pressure and keep performing through change.",
+      "Resilience training in KSA. Build mental toughness and emotional fitness with the PERMA model and a personal resilience plan.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8199 full blog-1 ui-responsive",
-    styles: "trainingprograms-resilience",
-    load: async () => (await import("./training/interpersonal-skills")).CourseResilience,
+    load: loadProgram,
   },
   "trainingprograms/resilient-leader": {
-    title: "Resilient Leadership Training | HNI",
+    title: "Resilient Leadership Course in Saudi Arabia | HNI",
     description:
-      "Resilient leadership training that helps your leaders stay steady under pressure, recover quickly from setbacks and keep teams moving.",
+      "The Resilient Leader: resilience training for managers in KSA. Stay focused under pressure, adapt to change and keep teams steady. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7946 full blog-1 ui-responsive",
-    styles: "trainingprograms-resilient-leader",
-    load: async () => (await import("./training/leadership-management")).CourseResilientLeader,
+    load: loadProgram,
   },
   "trainingprograms/risk-management": {
-    title: "Risk Management Course in UAE | HNI",
+    title: "Risk Management Course in Saudi Arabia | HNI",
     description:
-      "Risk management course from HNI. Build practical risk management skills to identify potential risks, assess their impact and respond.",
+      "Risk management training in KSA. Identify, assess and control risks with a practical process and risk register. In-house or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7740 full blog-1 ui-responsive",
-    styles: "trainingprograms-risk-management",
-    load: async () => (await import("./training/business-skills")).CourseRiskManagement,
+    load: loadProgram,
   },
   "trainingprograms/sales-marketing": {
-    title: "Sales and Marketing Courses in UAE | HNI",
+    title: "Sales and Marketing Training in Saudi Arabia | HNI",
     description:
-      "Explore HNI's sales and marketing courses in the UAE: training programs that sharpen your team's selling, marketing and customer skills.",
+      "Sales and marketing courses in KSA: sales skills, key account management, customer experience, digital marketing and negotiation.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-11105 full blog-1 ui-responsive",
-    styles: "trainingprograms-sales-marketing",
-    load: async () => (await import("./training/overview")).CourseSalesMarketing,
+    load: loadProgram,
   },
   "trainingprograms/six-sigma-green-belt": {
-    title: "Six Sigma Green Belt Training in UAE | HNI",
+    title: "Lean Six Sigma Green Belt Course in KSA | HNI",
     description:
-      "Six Sigma Green Belt training from HNI. Develop advanced process improvement skills to reduce variation and solve complex quality problems.",
+      "Lean Six Sigma Green Belt training in Saudi Arabia. Lead DMAIC projects with data-driven tools that cut waste and variation.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8314 full blog-1 ui-responsive",
-    styles: "trainingprograms-six-sigma-green-belt",
-    load: async () => (await import("./training/professional-development")).CourseSixSigmaGreenBelt,
+    load: loadProgram,
   },
   "trainingprograms/six-sigma-yellow-belt": {
-    title: "Six Sigma Yellow Belt Training in UAE | HNI",
+    title: "Lean Six Sigma Yellow Belt Course in KSA | HNI",
     description:
-      "Six Sigma Yellow Belt training from HNI. Build practical process improvement skills to identify inefficiencies and reduce errors.",
+      "Lean Six Sigma Yellow Belt training in Saudi Arabia. Waste, DMAIC and basic improvement tools for project team members.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8270 full blog-1 ui-responsive",
-    styles: "trainingprograms-six-sigma-yellow-belt",
-    load: async () => (await import("./training/professional-development")).CourseSixSigmaYellowBelt,
+    load: loadProgram,
   },
   "trainingprograms/strategic-thinking-and-planning": {
-    title: "Strategic Thinking and Planning Training | HNI",
+    title: "Strategic Planning Course in Saudi Arabia | HNI",
     description:
-      "Strategic thinking training that builds the skills to read the bigger picture, set a clear direction and plan how to get there.",
+      "Strategic thinking and planning training in KSA. Analyse your environment, set objectives and build a plan aligned with Vision 2030 goals.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7938 full blog-1 ui-responsive",
-    styles: "trainingprograms-strategic-thinking-and-planning",
-    load: async () => (await import("./training/leadership-management")).CourseStrategicThinkingAndPlanning,
+    load: loadProgram,
   },
   "trainingprograms/stress-management": {
-    title: "Stress Management Course | HNI",
+    title: "Stress Management Course in Saudi Arabia | HNI",
     description:
-      "Stress management course that helps your people recognize what drives their stress and apply practical techniques to manage it.",
+      "Stress management training in KSA. Recognize stress, respond to pressure in healthy ways and improve work-life balance. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8098 full blog-1 ui-responsive",
-    styles: "trainingprograms-stress-management",
-    load: async () => (await import("./training/interpersonal-skills")).CourseStressManagement,
+    load: loadProgram,
   },
   "trainingprograms/team-collaboration": {
-    title: "Team Development Programs in UAE | HNI",
+    title: "Teamwork Training Courses in Saudi Arabia | HNI",
     description:
-      "Explore HNI's team development programs: training that helps teams grow stronger, collaborate better and achieve more together.",
+      "Teamwork and collaboration courses in KSA: build collaborative teams, manage team conflict and handle difficult conversations.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-10915 full blog-1 ui-responsive",
-    styles: "trainingprograms-team-collaboration",
-    load: async () => (await import("./training/overview")).CourseTeamCollaboration,
+    load: loadProgram,
   },
   "trainingprograms/team-conflict-management": {
-    title: "Team Conflict Management Training | HNI",
+    title: "Team Conflict Management Course in KSA | HNI",
     description:
-      "Team conflict management training that equips team leaders to surface tension early and manage disagreements fairly.",
+      "Team conflict management training in Saudi Arabia. Understand conflict, prevent escalation and resolve disputes fairly. Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-8182 full blog-1 ui-responsive",
-    styles: "trainingprograms-team-conflict-management",
-    load: async () => (await import("./training/management-leadership")).CourseTeamConflictManagement,
+    load: loadProgram,
   },
-  "trainingprograms/the-digital-savvy": {
-    title: "The Digital Savvy | Digital Skills Course | HNI",
+  "trainingprograms/the-digital-savy": {
+    title: "Digital Skills Course for Employees in KSA | HNI",
     description:
-      "The Digital Savvy: a digital skills course that helps your teams keep pace with workplace technology and adopt new tools with confidence.",
+      "The Digital Savvy: digital workplace skills training in Saudi Arabia. Task tools, digital organization and communication platforms.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7997 full blog-1 ui-responsive",
-    styles: "trainingprograms-the-digital-savvy",
-    load: async () => (await import("./training/digital-awareness")).CourseTheDigitalSavvy,
+    load: loadProgram,
   },
   "trainingprograms/the-goal-scorer": {
-    title: "The Goal Scorer | Goal Setting Training | HNI",
+    title: "Goal Setting Course in Saudi Arabia | HNI",
     description:
-      "The Goal Scorer: goal setting training that helps your teams turn ambitious goals into clear actions and focused priorities.",
+      "The Goal Scorer: a goal setting and execution course in KSA. Write SMART goals, align them with strategy and measure results. In-house or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7602 full blog-1 ui-responsive",
-    styles: "trainingprograms-the-goal-scorer",
-    load: async () => (await import("./training/business-skills")).CourseTheGoalScorer,
+    load: loadProgram,
   },
   "trainingprograms/the-professional-planning": {
-    title: "The Professional Planning | Planning Skills | HNI",
+    title: "Planning and Time Management Course in KSA | HNI",
     description:
-      "The Professional Planning: build practical planning skills that help professionals set clear priorities and organize their work.",
+      "The Professional Planning course in Saudi Arabia: plan, prioritize and manage time with practical tools. In-person in Riyadh or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7595 full blog-1 ui-responsive",
-    styles: "trainingprograms-the-professional-planning",
-    load: async () => (await import("./training/business-skills")).CourseTheProfessionalPlanning,
+    load: loadProgram,
   },
   "trainingprograms/the-sales-achiever": {
-    title: "Sales Training in Dubai & UAE | The Sales Achiever | HNI",
+    title: "Sales Skills Course in Saudi Arabia | HNI",
     description:
-      "The Sales Achiever: sales training in Dubai and the UAE that equips your sales team to build stronger customer relationships.",
+      "The Sales Achiever: sales skills training in KSA. Customer-centred selling, cross-selling and up-selling techniques. In-person or online.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7860 full blog-1 ui-responsive",
-    styles: "trainingprograms-the-sales-achiever",
-    load: async () => (await import("./training/business-skills")).CourseTheSalesAchiever,
+    load: loadProgram,
   },
   "trainingprograms/train-the-trainer": {
-    title: "Train the Trainer Program in UAE | HNI",
+    title: "Train the Trainer Course in Saudi Arabia | HNI Riyadh",
     description:
-      "Train the Trainer program from HNI. Equip your trainers with adult learning principles, delivery methods and facilitation skills.",
+      "Train the Trainer course in Riyadh and across KSA. Equip internal experts to design, facilitate and evaluate training. In-person or online, Arabic or English.",
     className:
       "site-singular trainingprograms-template-default single single-trainingprograms postid-7599 full blog-1 ui-responsive",
-    styles: "trainingprograms-train-the-trainer",
-    load: async () => (await import("./training/human-resource")).CourseTrainTheTrainer,
+    load: loadProgram,
+  },
+  search: {
+    title: "Search - HNI Saudi Arabia",
+    description: "",
+    className: "search search-results full blog-1 ui-responsive",
+    load: async () => (await import("./search")).Search,
   },
 };

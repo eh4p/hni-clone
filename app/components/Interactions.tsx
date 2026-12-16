@@ -32,7 +32,7 @@ export default function Interactions() {
     }
 
     function scroll() {
-      const stuck = window.scrollY > 160;
+      const stuck = window.scrollY > header.offsetHeight;
       if (stuck === bar.classList.contains("sticky")) return;
       header.style.height = stuck ? header.offsetHeight + "px" : "";
       header.classList.toggle("sticky-header", stuck);
@@ -75,6 +75,14 @@ export default function Interactions() {
       } else if (item && (target.closest(".arrow") || link?.getAttribute("href") === "#")) {
         const open = item.classList.toggle("open");
         item.querySelector(":scope > .arrow")?.setAttribute("aria-expanded", String(open));
+      } else if (link?.closest(".ui-tta-panel-title")) {
+        const panel = link.closest(".ui-tta-panel")!;
+        const open = !panel.classList.contains("ui-active");
+        panel.parentElement?.querySelectorAll(".ui-tta-panel").forEach((item) => {
+          const active = open && item === panel;
+          item.classList.toggle("ui-active", active);
+          item.querySelector(".ui-tta-panel-title a")?.setAttribute("aria-expanded", String(active));
+        });
       } else if (target.closest(".toggle > label")) {
         const section = target.closest(".toggle")!;
         const active = section.classList.toggle("active");
@@ -102,9 +110,9 @@ export default function Interactions() {
               el.classList.toggle("show", active);
             }
           });
-      } else if (link?.closest(".site-gallery.lightbox")) {
+      } else if (link?.closest(".site-gallery.lightbox, .block-image_grid_ul")) {
         const images = Array.from(
-          link.closest(".lightbox")!.querySelectorAll<HTMLAnchorElement>("a"),
+          link.closest(".lightbox, .block-image_grid_ul")!.querySelectorAll<HTMLAnchorElement>("a"),
           (a) => a.pathname,
         );
         setMedia({ images, index: images.indexOf(link.pathname) });

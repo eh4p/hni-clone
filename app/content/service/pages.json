@@ -1,0 +1,1527 @@
+{
+  "service/assessment-centers": {
+    "article": "post-8740 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Assessment Centers",
+      "label": "HNI Services",
+      "title": "Assessment & Development Centers in Saudi Arabia",
+      "description": "Clear, fair evidence for hiring, promotion and succession decisions, using international assessment tools and realistic workplace exercises.",
+      "action": "Request a Proposal",
+      "caption": "Better insight. Better decisions.",
+      "image": {
+        "src": "/media/2026/12/ksa-assessment-centers-hero.webp",
+        "alt": "Assessors observing a group exercise through a glass wall while candidates discuss a business case",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Talent Assessment",
+      "title": "Better Decisions Start With Better Evidence",
+      "paragraphs": [
+        "Promotion and hiring decisions should not depend on opinions, job titles or day-to-day impressions. Leaders need a clearer view of people’s skills, behaviors, strengths, gaps and future potential.",
+        "HNI designs assessment and development centers that give you that view. We combine psychometric tools from international partners with role plays, case studies and interviews that mirror the real job, so every decision is backed by evidence."
+      ],
+      "items": [
+        "Competency-based and linked to your leadership framework",
+        "Delivered by trained, certified assessors",
+        "Individual reports and development plans for every participant"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-assessment-centers-overview-1.webp",
+        "alt": "An assessor taking structured notes on a scoring form during a role-play",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Assessment Solutions",
+      "title": "Tools That Show the Full Picture",
+      "description": "Different roles need different types of assessment. We choose the mix that fits each role, level and business goal.",
+      "items": [
+        {
+          "title": "Assessment Centers",
+          "icon": "fas fa-lightbulb",
+          "description": "Structured selection and promotion processes using exercises that simulate the real role, scored against clear competencies."
+        },
+        {
+          "title": "Development Centers",
+          "icon": "fas fa-lightbulb",
+          "description": "The same rigor as an assessment center, focused on building individual development plans for current and future leaders."
+        },
+        {
+          "title": "Psychometric Assessments",
+          "icon": "fas fa-lightbulb",
+          "description": "Personality, motivation and reasoning tools from internationally recognized providers, interpreted by certified practitioners."
+        },
+        {
+          "title": "360-Degree Feedback",
+          "icon": "fas fa-users",
+          "description": "Structured feedback from managers, peers and direct reports that shows how leadership behavior is experienced day to day."
+        },
+        {
+          "title": "Competency Frameworks",
+          "icon": "fas fa-lightbulb",
+          "description": "Clear definitions of the skills and behaviors each role needs, written for your organization and culture."
+        },
+        {
+          "title": "Succession Planning",
+          "icon": "fas fa-lightbulb",
+          "description": "Identify high-potential talent and ready-now successors for critical roles, with plans to close the gaps."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Approach",
+      "title": "How an HNI Assessment Center Works",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Define success",
+          "description": "We agree the competencies and standards that matter for the role, using your framework or building one with you."
+        },
+        {
+          "number": "02",
+          "title": "Design the center",
+          "description": "We select tools and design exercises such as role plays, in-tray tasks and case studies that reflect real work."
+        },
+        {
+          "number": "03",
+          "title": "Assess with care",
+          "description": "Certified assessors observe and score each participant consistently, with a clear and respectful candidate experience."
+        },
+        {
+          "number": "04",
+          "title": "Report and develop",
+          "description": "You receive individual and group reports, and participants receive feedback and a practical development plan."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What You Gain",
+      "background": "spacing-9e80654",
+      "items": [
+        "Fairer, evidence-based hiring and promotion decisions",
+        "A clear view of leadership bench strength",
+        "Targeted development instead of generic training",
+        "Higher confidence in succession plans",
+        "Data to support Saudization and localization goals",
+        "Engaged participants who understand their next steps"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83016703515838",
+        "title": "What is the difference between an assessment center and a development center?",
+        "content": "An assessment center supports a decision such as hiring or promotion. A development center uses similar exercises to identify strengths and gaps, then turns the results into individual development plans."
+      },
+      {
+        "id": "ksa-83016703515839",
+        "title": "Which psychometric tools do you use?",
+        "content": "We work with internationally recognized assessment providers and select the tools that match the role and purpose. Our practitioners are certified to administer and interpret them."
+      },
+      {
+        "id": "ksa-83016703515840",
+        "title": "Can assessments be run in Arabic?",
+        "content": "Yes. Many of our tools and exercises are available in Arabic, and our assessors can run interviews and role plays in Arabic or English."
+      },
+      {
+        "id": "ksa-83016703515841",
+        "title": "How many participants can you assess at once?",
+        "content": "A typical center assesses six to twelve participants per day. For larger groups we run several centers in parallel or over consecutive days."
+      }
+    ],
+    "enquiry": {
+      "title": "Need Clearer Talent Decisions?",
+      "description": "Talk to our Riyadh team about building an assessment or development center for your organization."
+    }
+  },
+  "service/coaching": {
+    "article": "post-6907 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Coaching",
+      "label": "HNI Services",
+      "title": "Executive & Leadership Coaching in Saudi Arabia",
+      "description": "One-to-one and group coaching that helps leaders think clearly, build better habits and lead with more impact, at every stage of their career.",
+      "action": "Request a Proposal",
+      "caption": "Reflect. Practice. Lead.",
+      "image": {
+        "src": "/media/2026/12/ksa-coaching-hero-1.webp",
+        "alt": "A one-to-one executive coaching conversation between a Saudi coach and a senior manager in a calm meeting room",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Coaching",
+      "title": "Coaching That Builds Better Leaders",
+      "paragraphs": [
+        "Leadership is not built by attending one session. It grows through reflection, practice, honest conversations and small changes that become part of how a person leads every day.",
+        "HNI coaching programs help people understand themselves, work on real goals and apply new behaviors at work. Each journey is confidential, structured and linked to what the organization needs from the leader."
+      ],
+      "items": [
+        "Certified coaches with corporate leadership experience",
+        "Sessions in Arabic or English, in person in Riyadh or online",
+        "Clear goals agreed with the coachee and sponsor"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-coaching-overview.webp",
+        "alt": "Close-up of a coach listening attentively, notebook on the table, warm light",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Coaching Programs",
+      "title": "Coaching for Every Leadership Stage",
+      "description": "A graduate starting out does not need the same journey as a senior executive. We adapt each program to the person's level, role and challenges.",
+      "items": [
+        {
+          "title": "Executive Coaching",
+          "icon": "fas fa-star",
+          "description": "Confidential one-to-one coaching for senior leaders working on strategy, influence, decision making and leading through change."
+        },
+        {
+          "title": "Manager Coaching",
+          "icon": "fas fa-lightbulb",
+          "description": "Support for first-time and mid-level managers as they learn to delegate, give feedback and build high-performing teams."
+        },
+        {
+          "title": "Graduate & Early-Career Coaching",
+          "icon": "fas fa-lightbulb",
+          "description": "Guidance for young Saudi talent on confidence, professional habits and building a clear career direction."
+        },
+        {
+          "title": "Team Coaching",
+          "icon": "fas fa-users",
+          "description": "Facilitated sessions that help leadership teams improve trust, alignment and the way they make decisions together."
+        },
+        {
+          "title": "Women in Leadership Coaching",
+          "icon": "fas fa-heart",
+          "description": "Coaching that supports women stepping into bigger roles, with focus on presence, influence and career growth."
+        },
+        {
+          "title": "Coaching Skills for Managers",
+          "icon": "fas fa-comments",
+          "description": "Training that teaches managers to use a coaching style in everyday conversations with their teams."
+        }
+      ]
+    },
+    "steps": {
+      "label": "The Coaching Journey",
+      "title": "How Our Coaching Works",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Chemistry & goals",
+          "description": "A first meeting to make sure coach and coachee are a good fit, and to agree clear goals with the sponsor."
+        },
+        {
+          "number": "02",
+          "title": "Assess",
+          "description": "Where useful, we use psychometric tools or 360-degree feedback to give the coachee a clear starting point."
+        },
+        {
+          "number": "03",
+          "title": "Coach & practice",
+          "description": "Regular sessions, usually every two to four weeks, with real actions to try between sessions."
+        },
+        {
+          "number": "04",
+          "title": "Review progress",
+          "description": "A closing review with the coachee and sponsor to measure progress and plan the next steps."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What Leaders Gain From Coaching",
+      "background": "spacing-be1dba3",
+      "items": [
+        "Clearer thinking and better decisions",
+        "More confidence in difficult conversations",
+        "Stronger influence with peers and stakeholders",
+        "Better delegation and team performance",
+        "Healthier habits under pressure",
+        "A personal plan for continued growth"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83018655816090",
+        "title": "How long does a coaching program last?",
+        "content": "Most programs run for three to six months, with six to ten sessions of 60 to 90 minutes each. Executive programs can be longer."
+      },
+      {
+        "id": "ksa-83018655816091",
+        "title": "Is coaching confidential?",
+        "content": "Yes. What is discussed in sessions stays between the coach and coachee. Sponsors receive agreed progress updates on goals, not the content of conversations."
+      },
+      {
+        "id": "ksa-83018655816092",
+        "title": "Can coaching be delivered online?",
+        "content": "Yes. Sessions can take place in person in Riyadh, online or as a mix of both."
+      },
+      {
+        "id": "ksa-83018655816093",
+        "title": "Do your coaches speak Arabic?",
+        "content": "Yes. We can match leaders with coaches who work in Arabic, English or both."
+      }
+    ],
+    "enquiry": {
+      "title": "Ready to Invest in Your Leaders?",
+      "description": "Tell us about the leaders you want to develop, and we will suggest the right coaching approach."
+    }
+  },
+  "service/content-design-and-gamifications": {
+    "article": "post-6874 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Content Design & Gamification",
+      "label": "HNI Services",
+      "title": "Training Content Design & Gamification",
+      "description": "Learning materials, simulations and game-based activities that make complex topics easier to understand, practice and remember, written for Saudi audiences.",
+      "action": "Request a Proposal",
+      "caption": "Learn by doing.",
+      "image": {
+        "src": "/media/2026/12/ksa-content-design-and-gamifications-hero-1.webp",
+        "alt": "Participants playing a serious business simulation board game on a large table, laughing and collaborating",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Content Design",
+      "title": "Content People Want to Use",
+      "paragraphs": [
+        "Good training content is clear, practical and built around the way people actually learn. HNI turns your knowledge, processes and goals into learning materials that are easy to deliver and easy to remember.",
+        "We also add play where it helps. Gamified activities, simulations and challenges turn passive listening into active practice, so participants make decisions, see results and learn from them."
+      ],
+      "items": [
+        "Instructional design based on clear learning objectives",
+        "Arabic and English content reviewed by native speakers",
+        "Materials ready for classroom, virtual or digital delivery"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-content-design-and-gamifications-overview.webp",
+        "alt": "Instructional designers storyboarding a gamified course on a whiteboard and tablet",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "What We Create",
+      "title": "Content and Gamification Services",
+      "items": [
+        {
+          "title": "Instructional Design",
+          "icon": "fas fa-lightbulb",
+          "description": "Program structure, learning objectives, activities and assessments designed around measurable outcomes."
+        },
+        {
+          "title": "Facilitator & Participant Guides",
+          "icon": "fas fa-lightbulb",
+          "description": "Ready-to-deliver guides, workbooks and slides so your internal trainers can run programs consistently."
+        },
+        {
+          "title": "Gamified Learning",
+          "icon": "fas fa-gamepad",
+          "description": "Challenges, points, levels and team competitions that raise engagement and encourage practice."
+        },
+        {
+          "title": "Business Simulations",
+          "icon": "fas fa-lightbulb",
+          "description": "Realistic simulations where teams run a business, a project or a crisis and see the results of their decisions."
+        },
+        {
+          "title": "Escape Rooms & Serious Games",
+          "icon": "fas fa-lightbulb",
+          "description": "Custom learning games built around your topics, from compliance to customer service and teamwork."
+        },
+        {
+          "title": "Digital Assets",
+          "icon": "fas fa-desktop",
+          "description": "Infographics, job aids, videos and interactive PDFs that support learning after the session ends."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Process",
+      "title": "From Raw Knowledge to Ready Content",
+      "background": "spacing-91d0a52",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Discover",
+          "description": "We interview your subject matter experts and review existing materials, audience and goals."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We build the learning flow, activities and game mechanics, and share a prototype for feedback."
+        },
+        {
+          "number": "03",
+          "title": "Develop",
+          "description": "We produce the materials, guides and assets, with careful review of language and tone."
+        },
+        {
+          "number": "04",
+          "title": "Pilot & refine",
+          "description": "We test the content with a pilot group and improve it before full rollout."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Benefits",
+      "title": "Why Gamified Content Works",
+      "background": "spacing-844a472",
+      "items": [
+        "Higher engagement and participation",
+        "Better retention of key messages",
+        "Safe practice of real decisions",
+        "Consistent delivery across trainers",
+        "Content that matches your culture",
+        "Clear links between learning and performance"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83019151916145",
+        "title": "Can you design content for our internal trainers?",
+        "content": "Yes. We create complete facilitator kits with guides, slides, activities and participant materials, and can run train-the-trainer sessions."
+      },
+      {
+        "id": "ksa-83019151916146",
+        "title": "Is gamification suitable for senior audiences?",
+        "content": "Yes, when it is designed well. Business simulations and strategy games are especially effective with managers and executives."
+      },
+      {
+        "id": "ksa-83019151916147",
+        "title": "Can the content be in Arabic?",
+        "content": "Yes. We develop content in Arabic, English or bilingual formats."
+      }
+    ],
+    "enquiry": {
+      "title": "Have a Topic That Needs Better Content?",
+      "description": "Share your subject and audience, and we will propose a content and gamification approach."
+    }
+  },
+  "service/e-learning": {
+    "article": "post-6817 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "E-Learning",
+      "label": "HNI Services",
+      "title": "E-Learning Solutions for Saudi Organizations",
+      "description": "Bilingual digital learning that people can open anytime, finish at their own pace and actually use at work, from onboarding to leadership.",
+      "action": "Request a Proposal",
+      "caption": "Learn anytime. Apply every day.",
+      "image": {
+        "src": "/media/2026/12/ksa-e-learning-hero.webp",
+        "alt": "A Saudi employee taking a bilingual Arabic-English e-learning course on a laptop in a bright modern office",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Digital Learning",
+      "title": "Built Around Real Business Needs",
+      "paragraphs": [
+        "Not every topic needs a classroom. Some knowledge works better when people can open it on their phone, move through it in short steps and come back to it when they need a reminder.",
+        "HNI designs and builds e-learning for onboarding, compliance, product knowledge, internal processes, soft skills and leadership. Every course is written for your audience, in Arabic, English or both, and built to work on any device."
+      ],
+      "items": [
+        "Arabic and English courses with right-to-left layouts done properly",
+        "Mobile-friendly and ready for your LMS",
+        "Short, focused modules that fit busy schedules"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-e-learning-overview-1.webp",
+        "alt": "Close-up of a laptop and phone showing a clean e-learning interface with progress bars",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "What We Build",
+      "title": "E-Learning Formats",
+      "description": "Pick the format that suits your content, audience and budget.",
+      "items": [
+        {
+          "title": "Custom E-Learning Courses",
+          "icon": "fas fa-desktop",
+          "description": "Interactive courses with scenarios, knowledge checks and clear progress tracking, designed around your content."
+        },
+        {
+          "title": "Microlearning",
+          "icon": "fas fa-lightbulb",
+          "description": "Short lessons of three to seven minutes that employees can complete between tasks and revisit when needed."
+        },
+        {
+          "title": "Video-Based Learning",
+          "icon": "fas fa-desktop",
+          "description": "Scripted explainer videos, animations and filmed demonstrations that make complex topics easy to follow."
+        },
+        {
+          "title": "Gamified Learning",
+          "icon": "fas fa-gamepad",
+          "description": "Points, levels and challenges that keep learners engaged and encourage them to finish what they start."
+        },
+        {
+          "title": "Compliance Training",
+          "icon": "fas fa-lightbulb",
+          "description": "Clear, trackable courses on policies, safety and regulations, with assessments and completion records."
+        },
+        {
+          "title": "Blended Journeys",
+          "icon": "fas fa-lightbulb",
+          "description": "Online modules combined with live workshops and coaching for programs that need both knowledge and practice."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Process",
+      "title": "How We Build Your Course",
+      "background": "spacing-91d0a52",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Analyse",
+          "description": "We agree learning objectives, audience, tone and the systems the course will run on."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We write the storyboard and script, and you review the flow, content and visuals before production."
+        },
+        {
+          "number": "03",
+          "title": "Develop",
+          "description": "We build the course, record voice-over where needed, and test it on desktop and mobile."
+        },
+        {
+          "number": "04",
+          "title": "Launch & improve",
+          "description": "We publish the SCORM package to your LMS, or host it for you, and review completion data to improve it."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Benefits",
+      "title": "Why Organizations Move Training Online",
+      "background": "spacing-ed048a1",
+      "items": [
+        "Consistent training for every branch and region",
+        "Lower travel and venue costs",
+        "Faster onboarding for new joiners",
+        "Learning available on any device, anytime",
+        "Clear completion and assessment data for HR",
+        "Content that is easy to update as policies change"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83020240116254",
+        "title": "Can you build e-learning in Arabic?",
+        "content": "Yes. We create courses in Arabic, English or bilingual versions, with right-to-left layouts, Arabic voice-over and on-screen text reviewed by native speakers."
+      },
+      {
+        "id": "ksa-83020240116255",
+        "title": "Will the courses work on our LMS?",
+        "content": "Our courses are published as SCORM packages that work on most learning management systems. If you do not have an LMS, we can recommend options or host the course for you."
+      },
+      {
+        "id": "ksa-83020240116256",
+        "title": "How long does it take to build a course?",
+        "content": "A short microlearning module can be ready in a few weeks. Longer interactive courses usually take six to ten weeks, depending on content and review cycles."
+      },
+      {
+        "id": "ksa-83020240116257",
+        "title": "Can you convert our existing materials?",
+        "content": "Yes. We can turn presentations, manuals and classroom programs into structured, interactive online courses."
+      }
+    ],
+    "enquiry": {
+      "title": "Ready to Take Your Training Online?",
+      "description": "Share your topic and audience, and our team will suggest the right e-learning format and timeline."
+    }
+  },
+  "service/hr-consulting": {
+    "article": "post-6779 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "HR Consultancy",
+      "label": "HNI Services",
+      "title": "HR Consultancy in Saudi Arabia",
+      "description": "Practical HR consulting that helps Saudi organizations build clear structures, strong talent processes and a workplace people want to stay in.",
+      "action": "Request a Proposal",
+      "caption": "People. Structure. Growth.",
+      "image": {
+        "src": "/media/2026/12/ksa-hr-consulting-hero-2.webp",
+        "alt": "An HNI consultant presenting an organization chart and competency framework to Saudi HR leaders around a boardroom table",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "HR Consulting",
+      "title": "HR That Supports the Business",
+      "paragraphs": [
+        "Fast-growing organizations often outgrow their HR structures. Roles become unclear, performance reviews lose meaning and talent decisions depend on who shouts loudest.",
+        "HNI works with HR and business leaders to design the structures, frameworks and processes that keep people aligned and growing. Our consultants combine HR expertise with practical delivery, so recommendations turn into real change."
+      ],
+      "items": [
+        "Solutions designed for the Saudi labor market",
+        "Aligned with Saudization and workforce goals",
+        "Hands-on support from design to rollout"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-hr-consulting-overview-1.webp",
+        "alt": "Close-up of hands reviewing printed HR policies and a competency matrix on a tablet",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Our Services",
+      "title": "HR Consultancy Services",
+      "items": [
+        {
+          "title": "Organization Design",
+          "icon": "fas fa-building",
+          "description": "Structures, roles and responsibilities that match your strategy and make accountability clear."
+        },
+        {
+          "title": "Competency Frameworks",
+          "icon": "fas fa-lightbulb",
+          "description": "Clear definitions of the skills and behaviors each role needs, used for hiring, development and reviews."
+        },
+        {
+          "title": "Performance Management",
+          "icon": "fas fa-lightbulb",
+          "description": "Goal setting, review processes and manager tools that make performance conversations meaningful."
+        },
+        {
+          "title": "Succession Planning",
+          "icon": "fas fa-lightbulb",
+          "description": "Identify critical roles and ready successors, with development plans to close the gaps."
+        },
+        {
+          "title": "HR Policies & Processes",
+          "icon": "fas fa-lightbulb",
+          "description": "Practical policies and procedures that are clear for employees and easy for HR to run."
+        },
+        {
+          "title": "Engagement & Culture",
+          "icon": "fas fa-heart",
+          "description": "Engagement surveys, culture programs and action plans that improve retention and morale."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Approach",
+      "title": "How We Work With HR Teams",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Diagnose",
+          "description": "We review your structure, policies, data and people experience to understand the real issues."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We co-design solutions with your HR and business leaders."
+        },
+        {
+          "number": "03",
+          "title": "Implement",
+          "description": "We support rollout with communication, manager training and tools."
+        },
+        {
+          "number": "04",
+          "title": "Measure",
+          "description": "We track adoption and results, and adjust where needed."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What Changes for Your Organization",
+      "background": "spacing-aa9e5d8",
+      "items": [
+        "Clear roles and accountability",
+        "Fairer, more consistent talent decisions",
+        "Meaningful performance conversations",
+        "A stronger pipeline of future leaders",
+        "Higher engagement and retention",
+        "HR processes that scale with growth"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83020804316309",
+        "title": "Do you work with government and semi-government entities?",
+        "content": "Yes. We work with private, semi-government and public-sector organizations, adapting our approach to each one’s governance and regulations."
+      },
+      {
+        "id": "ksa-83020804316310",
+        "title": "Can you support only one HR project?",
+        "content": "Yes. You can engage us for a single project, such as a competency framework or a performance system, or for a wider HR transformation."
+      },
+      {
+        "id": "ksa-83020804316311",
+        "title": "Do you also train managers on new HR processes?",
+        "content": "Yes. We train managers and HR teams so new processes are understood and used correctly."
+      }
+    ],
+    "enquiry": {
+      "title": "Need Support With an HR Challenge?",
+      "description": "Talk to our HR consultants in Riyadh about your structure, talent or performance goals."
+    }
+  },
+  "service/ld-academy": {
+    "article": "post-6859 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "L&D Academy",
+      "label": "HNI Services",
+      "title": "Corporate L&D Academies in Saudi Arabia",
+      "description": "From the first concept to a fully running internal academy, we help Saudi organizations build, launch and promote learning that their people want to join.",
+      "action": "Request a Proposal",
+      "caption": "Your academy. Your culture.",
+      "image": {
+        "src": "/media/2026/12/ksa-ld-academy-hero-1.webp",
+        "alt": "Wide view of a corporate academy classroom in Riyadh with a facilitator and engaged participants",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "L&D Academy",
+      "title": "An Academy That Works for Your Organization",
+      "paragraphs": [
+        "Whether you need a general learning academy, a sales academy or a leadership academy, HNI supports large organizations in setting up their own internal academies. We stay with you through every stage, from the concept and structure to the learning materials and the handover to your L&D team.",
+        "Because a great program still needs people to sign up, we also handle the marketing side of L&D: the academy identity, launch campaigns and internal communication that build interest and keep participation high."
+      ],
+      "items": [
+        "Academy strategy, structure and learning paths",
+        "Branding, launch and internal communication",
+        "Train-the-trainer support for your in-house team"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-ld-academy-overview-1.webp",
+        "alt": "A learning journey wall with sticky notes and a facilitator planning learning paths with a client team",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "What We Offer",
+      "title": "Academy Setup and L&D Marketing",
+      "items": [
+        {
+          "title": "Academy Strategy",
+          "icon": "fas fa-lightbulb",
+          "description": "We define the academy purpose, audiences, governance and success measures, aligned with your business and people strategy."
+        },
+        {
+          "title": "Learning Paths & Curricula",
+          "icon": "fas fa-lightbulb",
+          "description": "Structured paths for each role and level, mixing classroom, digital and on-the-job learning."
+        },
+        {
+          "title": "Content Development",
+          "icon": "fas fa-lightbulb",
+          "description": "Programs, facilitator guides and participant materials written for your organization and ready to deliver."
+        },
+        {
+          "title": "L&D Marketing & Launch",
+          "icon": "fas fa-bullhorn",
+          "description": "Academy naming, visual identity, launch events and campaigns that make learning visible and attractive."
+        },
+        {
+          "title": "Train the Trainer",
+          "icon": "fas fa-users",
+          "description": "We prepare your internal trainers and subject matter experts to deliver programs with confidence."
+        },
+        {
+          "title": "Measurement & Reporting",
+          "icon": "fas fa-chart-line",
+          "description": "Dashboards and evaluation tools that show participation, learning results and business impact."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Process",
+      "title": "From Idea to a Running Academy",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Discover",
+          "description": "We review your strategy, current programs and capability gaps to define what the academy must achieve."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We design the academy model, learning paths, governance and brand."
+        },
+        {
+          "number": "03",
+          "title": "Build",
+          "description": "We develop the content and tools, prepare your trainers and set up evaluation."
+        },
+        {
+          "number": "04",
+          "title": "Launch & hand over",
+          "description": "We launch the academy with a clear communication plan and hand it over to your team with ongoing support."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Benefits",
+      "title": "Why Build an Internal Academy",
+      "background": "spacing-8bc5b88",
+      "items": [
+        "Consistent learning across the whole organization",
+        "Programs tailored to your culture and processes",
+        "A visible employer brand that attracts talent",
+        "Lower long-term training costs",
+        "Stronger internal trainers and subject matter experts",
+        "Learning linked directly to business priorities"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83019609216199",
+        "title": "How long does it take to set up a corporate academy?",
+        "content": "A focused academy with a few learning paths can be launched in three to four months. Larger academies are usually rolled out in phases over six to twelve months."
+      },
+      {
+        "id": "ksa-83019609216200",
+        "title": "Do we need our own trainers?",
+        "content": "Not at the start. HNI can deliver programs while we prepare your internal trainers, so the academy can run independently over time."
+      },
+      {
+        "id": "ksa-83019609216201",
+        "title": "Can you promote an existing academy?",
+        "content": "Yes. We can refresh your academy brand, plan campaigns and create communication materials to increase awareness and enrollment."
+      }
+    ],
+    "enquiry": {
+      "title": "Thinking About Your Own Academy?",
+      "description": "Let us help you shape an academy that fits your people, your culture and your growth plans."
+    }
+  },
+  "service/onboarding-programs": {
+    "article": "post-6913 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Onboarding Programs",
+      "label": "HNI Services",
+      "title": "Employee Onboarding Programs in Saudi Arabia",
+      "description": "Structured onboarding that helps new hires feel welcome, understand your culture and become productive faster, from their first day to their first year.",
+      "action": "Request a Proposal",
+      "caption": "A strong start.",
+      "image": {
+        "src": "/media/2026/12/ksa-onboarding-programs-hero-1.webp",
+        "alt": "New joiners being welcomed by an HR partner at a reception area, receiving welcome kits",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Onboarding",
+      "title": "First Impressions That Last",
+      "paragraphs": [
+        "The first weeks in a new job shape how long people stay and how quickly they perform. Yet many new hires still receive a pile of documents and little real guidance.",
+        "HNI designs onboarding journeys that combine welcome experiences, practical learning and support from managers and buddies. New joiners understand where they fit, what is expected of them and how to succeed in your organization."
+      ],
+      "items": [
+        "Onboarding journeys for graduates, professionals and leaders",
+        "Blended programs with classroom and digital modules",
+        "Toolkits that help managers support new team members"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-onboarding-programs-overview-1.webp",
+        "alt": "A new employee shaking hands with their manager on the first day, office in background",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Our Solutions",
+      "title": "Onboarding Programs We Design",
+      "items": [
+        {
+          "title": "New Joiner Journeys",
+          "icon": "fas fa-users",
+          "description": "Structured first-90-day journeys covering culture, values, processes and the essentials of each role."
+        },
+        {
+          "title": "Graduate Onboarding",
+          "icon": "fas fa-lightbulb",
+          "description": "Programs that help Saudi graduates move from university to work with confidence and the right professional habits."
+        },
+        {
+          "title": "Leader Onboarding",
+          "icon": "fas fa-star",
+          "description": "Support for senior hires to build relationships, understand the business and deliver early wins."
+        },
+        {
+          "title": "Manager & Buddy Toolkits",
+          "icon": "fas fa-lightbulb",
+          "description": "Simple guides and checklists that help managers and buddies make every new hire feel supported."
+        },
+        {
+          "title": "Digital Onboarding",
+          "icon": "fas fa-desktop",
+          "description": "Online modules and microlearning that new joiners can complete before and after their first day."
+        },
+        {
+          "title": "Onboarding Evaluation",
+          "icon": "fas fa-chart-line",
+          "description": "Surveys and check-ins that measure the new joiner experience and highlight what to improve."
+        }
+      ]
+    },
+    "steps": {
+      "label": "How We Work",
+      "title": "Building Your Onboarding Program",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Review",
+          "description": "We map your current onboarding steps and gather feedback from recent joiners and managers."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We design the journey, content and responsibilities for HR, managers and buddies."
+        },
+        {
+          "number": "03",
+          "title": "Build & launch",
+          "description": "We develop the materials and digital modules and help you launch with the first cohort."
+        },
+        {
+          "number": "04",
+          "title": "Improve",
+          "description": "We review results with you and refine the program for future intakes."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What Good Onboarding Delivers",
+      "background": "spacing-9613887",
+      "items": [
+        "Faster time to productivity",
+        "Higher retention in the first year",
+        "Stronger connection to company culture",
+        "Confident managers who know how to support new hires",
+        "A consistent experience across branches",
+        "A better employer brand for future talent"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83018145216035",
+        "title": "How long should an onboarding program be?",
+        "content": "Most effective programs cover the first 90 days, with key moments before day one, in the first week and at the end of the first and third months."
+      },
+      {
+        "id": "ksa-83018145216036",
+        "title": "Can onboarding include e-learning?",
+        "content": "Yes. We often combine live sessions with short online modules so new hires can learn at their own pace."
+      },
+      {
+        "id": "ksa-83018145216037",
+        "title": "Do you design onboarding for graduate programs?",
+        "content": "Yes. We design graduate onboarding that supports young Saudi talent as they start their careers."
+      }
+    ],
+    "enquiry": {
+      "title": "Give Your New Hires a Better Start",
+      "description": "Talk to our team about designing an onboarding program for your next intake."
+    }
+  },
+  "service/team-building": {
+    "article": "post-6924 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Team Building",
+      "label": "HNI Services",
+      "title": "Corporate Team Building in Saudi Arabia",
+      "description": "Team experiences in Riyadh and across the Kingdom that build trust, sharpen collaboration and give people a shared language they keep using back at work.",
+      "action": "Request a Proposal",
+      "caption": "Stronger teams. Shared goals.",
+      "image": {
+        "src": "/media/2026/12/ksa-team-building-hero.webp",
+        "alt": "A Saudi corporate team completing a collaborative building challenge outdoors in a desert camp setting at golden hour",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Team Building & Retreats",
+      "title": "More Than a Day Out of the Office",
+      "paragraphs": [
+        "A good team building day is remembered. A great one changes how people work together on Sunday morning. HNI designs team experiences with a clear business purpose, whether you need a one-day session for a department, a strategy retreat for senior leaders or a company-wide gathering.",
+        "Every activity is linked to a real team challenge, debriefed by an experienced facilitator and followed by simple actions your managers can keep alive after the event."
+      ],
+      "items": [
+        "Designed around your team goals, not a generic activity menu",
+        "Facilitated in Arabic, English or both",
+        "Indoor, outdoor and hybrid formats for any group size"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-team-building-overview-1.webp",
+        "alt": "Team members giving high-fives after a team challenge in a modern venue",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Our Formats",
+      "title": "Team Building Programs We Deliver",
+      "description": "Choose one format or combine them into a full team journey.",
+      "items": [
+        {
+          "title": "Skills-Based Team Building",
+          "icon": "fas fa-lightbulb",
+          "description": "Hands-on challenges that build the skills a team uses every day: communication, problem solving, planning and making decisions under pressure."
+        },
+        {
+          "title": "Personality-Based Team Building",
+          "icon": "fas fa-users",
+          "description": "Using recognized personality tools, teams learn how each member thinks and works, then agree how to use those differences instead of clashing over them."
+        },
+        {
+          "title": "Team Bonding Experiences",
+          "icon": "fas fa-heart",
+          "description": "Relaxed, energetic experiences that help new and growing teams connect, build trust and feel part of one culture."
+        },
+        {
+          "title": "Leadership Retreats",
+          "icon": "fas fa-lightbulb",
+          "description": "Focused off-site retreats where senior teams align on strategy, priorities and the way they lead together."
+        },
+        {
+          "title": "Outdoor & Desert Experiences",
+          "icon": "fas fa-lightbulb",
+          "description": "Outdoor programs that take teams out of the meeting room and test collaboration in a completely new setting."
+        },
+        {
+          "title": "Virtual & Hybrid Sessions",
+          "icon": "fas fa-desktop",
+          "description": "Interactive online challenges for teams spread across branches, regions or countries."
+        }
+      ]
+    },
+    "steps": {
+      "label": "How It Works",
+      "title": "From Brief to Lasting Change",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Understand the team",
+          "description": "We start with a short discovery call and, where useful, a quick survey to understand the team, its goals and its friction points."
+        },
+        {
+          "number": "02",
+          "title": "Design the experience",
+          "description": "We build a program around your objectives, group size, venue and timing, and share a clear agenda before anything is booked."
+        },
+        {
+          "number": "03",
+          "title": "Deliver and debrief",
+          "description": "Our facilitators run the day and connect every activity back to how the team works, with practical takeaways."
+        },
+        {
+          "number": "04",
+          "title": "Keep it going",
+          "description": "You receive a summary of insights and simple follow-up actions so managers can reinforce the learning."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What Your Team Takes Back to Work",
+      "background": "spacing-96967a7",
+      "description": "Results our clients look for after a team building program.",
+      "items": [
+        "Higher trust between team members and across departments",
+        "Clearer communication and fewer misunderstandings",
+        "Stronger collaboration on shared targets",
+        "New team members integrated faster",
+        "Managers with a shared language for feedback",
+        "Renewed energy and commitment to team goals"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83017637815979",
+        "title": "Where do you run team building programs in Saudi Arabia?",
+        "content": "We deliver in Riyadh and in other cities across the Kingdom, at your offices, at hotels and event venues, or at outdoor locations, depending on the format you choose."
+      },
+      {
+        "id": "ksa-83017637815980",
+        "title": "How many people can join one session?",
+        "content": "Programs can be designed for small leadership teams of eight to ten people up to large company events with several hundred participants, with enough facilitators for every group."
+      },
+      {
+        "id": "ksa-83017637815981",
+        "title": "Can the program be delivered in Arabic?",
+        "content": "Yes. Our facilitators can run sessions in Arabic, English or a mix of both, based on your team."
+      },
+      {
+        "id": "ksa-83017637815982",
+        "title": "How long does a team building program take?",
+        "content": "Most programs run from half a day to two days. Leadership retreats and multi-stage team journeys can run over several weeks."
+      },
+      {
+        "id": "ksa-83017637815983",
+        "title": "How do we measure the impact?",
+        "content": "We agree success measures with you upfront and can include short pre and post surveys, facilitator observations and a summary report with recommended next steps."
+      }
+    ],
+    "enquiry": {
+      "title": "Planning a Team Event in Riyadh?",
+      "description": "Tell us about your team and your goals, and we will send you a tailored team building proposal."
+    }
+  },
+  "service/training-needs-analysis": {
+    "article": "post-20781 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Training Needs Analysis",
+      "label": "HNI Services",
+      "title": "Training Needs Analysis in Saudi Arabia",
+      "description": "Find out exactly which skills your people need, where the gaps are and which programs will make the biggest difference, before you spend your training budget.",
+      "action": "Request a Proposal",
+      "caption": "Train what matters.",
+      "image": {
+        "src": "/media/2026/12/ksa-training-needs-analysis-hero-1.webp",
+        "alt": "An HNI analyst running a focus group with Saudi managers, flipchart with skills-gap sketch",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "TNA",
+      "title": "Stop Guessing What Training Your People Need",
+      "paragraphs": [
+        "Many training plans are built from course catalogs, last year’s plan or individual requests. The result is busy calendars and little change in performance.",
+        "A training needs analysis gives you a clear picture of the skills each role needs, how your people compare today and which gaps matter most to the business. HNI turns that picture into a practical, prioritized training plan, so every riyal of your training budget goes where it makes the biggest difference."
+      ],
+      "items": [
+        "Linked to your strategy, roles and competencies",
+        "Organization, team and individual level insights",
+        "A prioritized annual training plan"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-training-needs-analysis-overview-1.webp",
+        "alt": "Close-up of a laptop dashboard with skills-gap charts and printed survey forms",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "What We Analyse",
+      "title": "Three Levels of Analysis",
+      "items": [
+        {
+          "title": "Organization Level",
+          "icon": "fas fa-building",
+          "description": "Where the business is heading, which capabilities it needs and how training should support strategic goals."
+        },
+        {
+          "title": "Team & Role Level",
+          "icon": "fas fa-users",
+          "description": "The skills and behaviors each role and department needs to perform, and where teams fall short today."
+        },
+        {
+          "title": "Individual Level",
+          "icon": "fas fa-lightbulb",
+          "description": "Each employee’s strengths and development needs, ready to feed into individual development plans."
+        }
+      ]
+    },
+    "steps": {
+      "label": "Our Method",
+      "title": "How We Run a TNA",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Align",
+          "description": "We meet leadership to understand strategy, priorities and the roles in scope."
+        },
+        {
+          "number": "02",
+          "title": "Gather data",
+          "description": "We use surveys, interviews, focus groups, performance data and competency assessments."
+        },
+        {
+          "number": "03",
+          "title": "Analyse",
+          "description": "We identify the most important skill gaps and their impact on performance."
+        },
+        {
+          "number": "04",
+          "title": "Plan",
+          "description": "We deliver a prioritized training plan with programs, audiences, formats and budget guidance."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Benefits",
+      "title": "What a TNA Gives You",
+      "background": "spacing-c0706d7",
+      "items": [
+        "Training linked directly to business goals",
+        "Clear priorities for limited budgets",
+        "Programs designed for real gaps",
+        "Data to justify training investment",
+        "Better input for individual development plans",
+        "A baseline to measure future progress"
+      ]
+    },
+    "audience": {
+      "label": "Sectors",
+      "title": "Built for Teams Across the Kingdom",
+      "description": "We shape every program around the realities of your sector, your workforce mix and your goals.",
+      "items": [
+        "Government & semi-government",
+        "Banking & finance",
+        "Energy & petrochemicals",
+        "Healthcare",
+        "Telecom & technology",
+        "Retail & FMCG",
+        "Aviation & logistics",
+        "Real estate & construction",
+        "Education"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83015764815731",
+        "title": "How long does a training needs analysis take?",
+        "content": "For a single department it can take two to four weeks. An organization-wide analysis usually takes six to ten weeks."
+      },
+      {
+        "id": "ksa-83015764815732",
+        "title": "What do we receive at the end?",
+        "content": "A report with the main findings, the skill gaps by role and level, and a prioritized training plan with recommended programs and formats."
+      },
+      {
+        "id": "ksa-83015764815733",
+        "title": "Can you deliver the training afterward?",
+        "content": "Yes. HNI can deliver the recommended programs, but the plan is yours to use with any provider."
+      }
+    ],
+    "enquiry": {
+      "title": "Planning Next Year's Training?",
+      "description": "Start with a clear analysis. Our Riyadh team can scope a TNA for your organization."
+    }
+  },
+  "service/youth-camps": {
+    "article": "post-20728 service type-service format-standard has-post-thumbnail hentry",
+    "hero": {
+      "parent": "Our Solutions",
+      "parentHref": "/service/",
+      "name": "Youth Camps",
+      "label": "HNI Services",
+      "title": "Youth Camps in Saudi Arabia",
+      "description": "Summer and winter camps that mix short learning sessions, hands-on projects and games, so young people build real skills while having fun.",
+      "action": "Request a Proposal",
+      "caption": "Learn. Create. Grow.",
+      "image": {
+        "src": "/media/2026/12/ksa-youth-camps-hero-1.webp",
+        "alt": "Saudi teenagers in a STEM and leadership camp building a small robot together with a facilitator",
+        "width": 1200,
+        "height": 1000
+      }
+    },
+    "overview": {
+      "label": "Youth Camps",
+      "title": "Camps That Feel Fun, Useful and Different",
+      "paragraphs": [
+        "Since 2019, HNI has designed and delivered summer and winter camps for young people and for employees’ children. Each camp combines short learning sessions, hands-on activities and gamified challenges, so participants learn without feeling they are sitting in a classroom.",
+        "The goal is simple: give young people in the Kingdom a space to explore, think, create and grow, and send them home with skills they can use at school and beyond."
+      ],
+      "items": [
+        "Age-appropriate programs for different groups",
+        "Themes linked to future skills and Saudi Vision 2030",
+        "Corporate camps for employees’ children"
+      ],
+      "image": {
+        "src": "/media/2026/12/ksa-youth-camps-overview-1.webp",
+        "alt": "Young participants presenting their sustainability project to peers",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    "cards": {
+      "label": "Camp Themes",
+      "title": "A Camp Experience With a Purpose",
+      "description": "Each camp is built around a theme, so participants leave with something valuable.",
+      "items": [
+        {
+          "title": "Communication & Confidence",
+          "icon": "fas fa-microphone",
+          "description": "Public speaking, teamwork and self-expression activities that help young people speak up with confidence."
+        },
+        {
+          "title": "Entrepreneurship",
+          "icon": "fas fa-lightbulb",
+          "description": "Participants turn ideas into simple business plans and pitch them, learning creativity and problem solving."
+        },
+        {
+          "title": "STEM & Technology",
+          "icon": "fas fa-cog",
+          "description": "Hands-on challenges in coding, robotics and science that make technical topics exciting."
+        },
+        {
+          "title": "Sustainability",
+          "icon": "fas fa-lightbulb",
+          "description": "Projects on the environment and green design that connect learning with real-world issues."
+        },
+        {
+          "title": "Leadership",
+          "icon": "fas fa-star",
+          "description": "Team missions and role plays that help young people practice leading, deciding and supporting others."
+        },
+        {
+          "title": "Design & Creativity",
+          "icon": "fas fa-lightbulb",
+          "description": "Creative workshops in design thinking, art and digital content creation."
+        }
+      ]
+    },
+    "steps": {
+      "label": "How It Works",
+      "title": "Planning Your Camp",
+      "background": "spacing-7cf8a30",
+      "align": "left",
+      "items": [
+        {
+          "number": "01",
+          "title": "Choose the theme",
+          "description": "We agree the theme, age groups, duration and location with you."
+        },
+        {
+          "number": "02",
+          "title": "Design the journey",
+          "description": "We build a daily program that balances learning, activities and fun."
+        },
+        {
+          "number": "03",
+          "title": "Run the camp",
+          "description": "Our trained facilitators deliver the camp with a strong focus on safety and engagement."
+        },
+        {
+          "number": "04",
+          "title": "Celebrate",
+          "description": "Each camp ends with a showcase where participants present what they created."
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Outcomes",
+      "title": "What Young People Take Home",
+      "background": "spacing-bae6d46",
+      "items": [
+        "More confidence speaking and presenting",
+        "Teamwork and leadership experience",
+        "Creative problem-solving skills",
+        "Curiosity about technology and innovation",
+        "New friendships and a sense of achievement",
+        "A project they are proud to show"
+      ]
+    },
+    "questions": [
+      {
+        "id": "ksa-83016227915782",
+        "title": "What ages are the camps for?",
+        "content": "We design camps for different age groups, from primary school children to teenagers, with content adapted to each group."
+      },
+      {
+        "id": "ksa-83016227915783",
+        "title": "Can companies organize camps for employees' children?",
+        "content": "Yes. Many organizations run HNI camps for employees’ children during school holidays as part of their family and wellbeing programs."
+      },
+      {
+        "id": "ksa-83016227915784",
+        "title": "How long is a camp?",
+        "content": "Camps usually run from one to three weeks, with daily sessions of a few hours."
+      },
+      {
+        "id": "ksa-83016227915785",
+        "title": "Are the camps delivered in Arabic?",
+        "content": "Yes. Camps can be delivered in Arabic, English or both."
+      }
+    ],
+    "enquiry": {
+      "title": "Planning a Youth Camp?",
+      "description": "Tell us about the age group and theme you have in mind, and we will design the camp around it."
+    }
+  }
+}

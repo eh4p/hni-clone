@@ -1,500 +1,415 @@
-import { Column, ContainerRow, TextBlock } from "@/app/components/Sections";
-import Link from "next/link";
-import Image from "next/image";
-import Reveal from "@/app/components/Reveal";
-import { ContactForm } from "@/app/components/Interactions";
+import { Column, ContainerRow, TextBlock, SectionImage, Accordion } from "@/app/components/Sections";
 import { PageFrame } from "@/app/components/PageFrame";
-
-type Field = { label: string; name: string; type: "text" | "email" | "tel"; placeholder?: string };
-const sectors = [
-  "Oil & Gas",
-  "Manufacturing",
-  "Business",
-  "Technology",
-  "Government",
-  "Education",
-  "Health care",
-  "Financial Services",
-  "Agriculture",
-  "Construction",
-  "Retail",
-  "Marketing",
-  "Transport",
-  "Cyber Security",
-  "Banking",
-  "Energy Industry",
-  "Logistics",
-  "Training",
-  "Consulting",
-];
-const enquiryFields: Field[] = [
-  { label: "Name", name: "your-name", type: "text", placeholder: "Please enter your name" },
-  { label: "Your Country", name: "country", type: "text" },
-  { label: "Business Email", name: "your-email", type: "email", placeholder: "Please enter your business email" },
-  { label: "Phone", name: "your-phone", type: "tel", placeholder: "(+022) 123 456 789" },
-  { label: "Company Name", name: "company-name", type: "text", placeholder: "Please enter your Company Name" },
-  { label: "Position", name: "position", type: "text", placeholder: "Please enter your Position" },
-];
-const careerFields: Field[] = [
-  { label: "Name", name: "Name", type: "text", placeholder: "Please enter your name" },
-  { label: "Your Country", name: "country", type: "text" },
-  { label: "Phone", name: "Phone", type: "tel", placeholder: "(+022) 123 456 789" },
-  { label: "Email", name: "Name", type: "email", placeholder: "Please enter your email" },
-];
-function InquiryForm({ id, careers = false }: { id: string; careers?: boolean }) {
-  const fields = careers ? careerFields : enquiryFields;
+import { ContactForm } from "@/app/components/Interactions";
+import Link from "next/link";
+export function GetInTouch() {
   return (
-    <div className="section-row layout-row inner-row row tw:pt-[30px]! tw:pb-[30px]!">
-      <Column>
-        <div className="contact-form no-js" lang="en-US" dir="ltr">
-          <div className="screen-reader-response">
-            <p role="status" aria-live="polite" aria-atomic="true" />
-            <ul></ul>
-          </div>
-          <ContactForm
-            method="post"
-            encType={careers ? "multipart/form-data" : undefined}
-            className="contact-form-form init"
-            aria-label="Contact form"
-            noValidate
-          >
-            <div className="row g-2 custom-form-style-1 mb-2 mb-md-0">
-              {fields.map(({ name, label, placeholder, type }) => {
-                const fieldId = id + "-" + type + "-" + name;
-                const classes =
-                  type === "text"
-                    ? "contact-form-text contact-form-validates-as-required"
-                    : `contact-form-${type} contact-form-validates-as-required contact-form-text contact-form-validates-as-${type}`;
-                return (
-                  <div className="form-group col-md-6 mb-2" key={fieldId}>
-                    <label htmlFor={fieldId}>{label}</label>
-                    <span className="contact-form-form-control-wrap">
-                      <input
-                        id={fieldId}
-                        size={40}
-                        maxLength={400}
-                        className={`contact-form-form-control ${classes}${label === "Name" ? " form-control" : ""}`}
-                        aria-required="true"
-                        aria-invalid="false"
-                        placeholder={placeholder}
-                        type={type}
-                        name={name}
-                      />
-                    </span>
-                  </div>
-                );
-              })}
-              <div className="form-group col-md-12 mb-2">
-                <label htmlFor={id + "-sector"}>Sector</label>
-                <span className="contact-form-form-control-wrap">
-                  <select
-                    id={id + "-sector"}
-                    className="contact-form-form-control contact-form-select contact-form-validates-as-required"
-                    aria-required="true"
-                    aria-invalid="false"
-                    name="Sector"
-                  >
-                    {sectors.map((sector) => (
-                      <option key={sector} value={sector}>
-                        {sector}
-                      </option>
-                    ))}
-                    {!careers && <option value="Other">Other</option>}
-                  </select>
-                </span>
-              </div>
-              <div className="form-group col-md-12 mb-5">
-                <label>
-                  {" "}
-                  {careers ? "Your Message" : "Proposal Scope"} (optional){" "}
-                  <span className="contact-form-form-control-wrap">
-                    <textarea
-                      cols={40}
-                      rows={10}
-                      maxLength={2000}
-                      className="contact-form-form-control contact-form-textarea"
-                      aria-invalid="false"
-                      name="your-message"
-                    ></textarea>
-                  </span>
-                </label>
-              </div>
-              {careers && (
-                <div className="form-group col-md-12 mb-5">
-                  <label htmlFor={id + "-file"}> Upload your CV Here</label>
-                  <span className="contact-form-form-control-wrap">
-                    <input
-                      id={id + "-file"}
-                      size={40}
-                      className="contact-form-form-control contact-form-file"
-                      accept="image/*,.txt,application/pdf"
-                      aria-invalid="false"
-                      type="file"
-                      name="your-file"
-                    />
-                  </span>
-                </div>
-              )}
-            </div>
-            <div className="row g-2">
-              <div className="form-group col-6 mb-0">
-                <input
-                  className={`contact-form-form-control contact-form-submit has-spinner btn w-100 font-weight-bold d-block${careers ? "" : " go-thankyou"}`}
-                  type="submit"
-                  value="Submit"
-                />
-              </div>
-            </div>
-            <div className="contact-form-response-output" aria-hidden="true" />
-          </ContactForm>
-        </div>
-      </Column>
-    </div>
-  );
-}
-
-export function Contact() {
-  return (
-    <PageFrame title="Get in touch" article="post-6574 page type-page hentry">
+    <PageFrame article="post-6574 page type-page hentry" sidebar="category">
       <div className="sections">
-        <div className="section-row layout-row top-row tw:pt-[80px]! site-inner-container design-f46b441">
-          <ContainerRow>
-            <Column>
-              <div className="tabs">
-                <ul role="tablist" className="nav nav-tabs nav-justified">
-                  <li role="presentation" className="nav-item active">
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-hero spacing-6ed7bf9 section-row-has-fill section-row-o-equal-height section-row-flex site-inner-container design-f46b441"
+        >
+          <ContainerRow className="align-items-center">
+            <Column className="col-md-7 spacing-4d46119">
+              <TextBlock className="spacing-dac3a74 design-31c9290">
+                <p style={{ color: "#ffffff", fontSize: "14px" }}>
+                  <Link href="/" style={{ color: "#ffffff" }}>
+                    Home
+                  </Link>{" "}
+                   /  Get in Touch
+                </p>
+              </TextBlock>
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-8267dd9">
+                Contact Us
+              </div>
+              <h1 className="ui-custom_heading ui-do_custom_heading spacing-dac3a74 design-43bb8bd align-left type-6da7de1">
+                Contact HNI Saudi Arabia
+              </h1>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-e64f589 design-43bb8bd align-left type-52e0880">
+                Talk to our Riyadh team about training programs, HR consulting or a custom learning solution for your
+                organization.
+              </p>
+              <div className="section-row layout-row inner-row row section-row-o-equal-height section-row-flex">
+                <Column className="col-md-2-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
                     <Link
-                      prefetch={false}
-                      role="tab"
-                      href="#tab-1419265190-1-66"
-                      id="tab-1419265190-1-66-title"
-                      className="nav-link"
-                      data-bs-toggle="tab"
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ backgroundColor: "#ffffff", color: "#91195A" }}
+                      href="tel:+966551750906"
+                      title="Call +966 55 175 0906"
                     >
-                      <i className="fas fa-user-tie" />
-                      Clients
+                      Call +966 55 175 0906 <i className="ui-btn3-icon fas fa-arrow-right"></i>
                     </Link>
-                  </li>
-                  <li role="presentation" className="nav-item">
-                    <Link
-                      prefetch={false}
-                      role="tab"
-                      href="#tab-1419265190-2-39"
-                      id="tab-1419265190-2-39-title"
-                      className="nav-link"
-                      data-bs-toggle="tab"
-                    >
-                      <i className="fas fa-user-graduate" />
-                      Consultants &amp; Trainers
-                    </Link>
-                  </li>
-                </ul>
-                <div className="tab-content">
-                  <div role="tabpanel" id="tab-1419265190-1-66" className="tab-pane active show fade">
-                    <InquiryForm id="tab-1419265190-1-66" />
                   </div>
-                  <div role="tabpanel" id="tab-1419265190-2-39" className="tab-pane fade">
-                    <InquiryForm id="tab-1419265190-2-39" />
+                </Column>
+                <Column className="col-md-3-5">
+                  <div className="ui-btn3-container ui-btn3-left ui-do_btn">
+                    <Link
+                      className="ui-general ui-btn3 ui-btn3-size-lg ui-btn3-shape-round ui-btn3-style-outline-custom design-a896861 ui-btn3-icon-right btn"
+                      style={{ borderColor: "#ffffff", color: "#ffffff" }}
+                      href="https://wa.me/966551750906"
+                      title="Talk on WhatsApp"
+                      target="_blank"
+                    >
+                      Talk on WhatsApp <i className="ui-btn3-icon fas fa-arrow-right"></i>
+                    </Link>
+                  </div>
+                </Column>
+              </div>
+            </Column>
+            <Column className="col-md-5">
+              <SectionImage
+                className="spacing-b28e1d7 ksa-img-hero"
+                src="/media/2026/12/ksa-get-in-touch-hero-1.webp"
+                alt="An HNI consultant welcoming a client at the Riyadh office reception."
+                width={1200}
+                height={1000}
+              />
+              <p className="ui-custom_heading ui-do_custom_heading spacing-17b78ce design-43bb8bd type-7d8ac97">
+                Al Narjis, Riyadh
+              </p>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-form spacing-fc0df97 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-12">
+              <div className="section-row layout-row inner-row row section-row-o-equal-height section-row-flex">
+                <Column className="col-md-5 spacing-845f637">
+                  <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                    Get in Touch
+                  </div>
+                  <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd align-left type-71e982a">
+                    Let’s Talk About Your Team
+                  </h2>
+                  <ul className="site-info-list list-57472a1 design-ab6b0bf">
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-phone-alt"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Phone</small>
+                        <br />
+                        <strong>
+                          <Link href="tel:+966551750906">+966 55 175 0906</Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fab fa-whatsapp"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>WhatsApp</small>
+                        <br />
+                        <strong>
+                          <Link href="https://wa.me/966551750906" target="_blank" rel="noopener">
+                            +966 55 175 0906
+                          </Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-envelope"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Email</small>
+                        <br />
+                        <strong>
+                          <Link href="mailto:cr@hni.com.sa">cr@hni.com.sa</Link>
+                        </strong>
+                      </div>
+                    </li>
+                    <li className="site-info-list-item design-26e5de5">
+                      <i className="site-info-icon fas fa-map-marker-alt"></i>
+                      <div className="site-info-list-item-desc">
+                        <small>Riyadh Office</small>
+                        <br />
+                        <strong>
+                          <Link
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Abi%20Bakr%20Al%20Siddiq%20Rd%2C%20Al%20Narjis%2C%20Riyadh%2C%20Saudi%20Arabia"
+                            target="_blank"
+                            rel="noopener"
+                          >
+                            Office 1, Building No. 2698, Abi Bakr Al Siddiq Rd., Al Narjis District, Riyadh
+                          </Link>
+                        </strong>
+                      </div>
+                    </li>
+                  </ul>
+                </Column>
+                <Column className="col-md-7 spacing-76fb4f3">
+                  <h3 className="ui-custom_heading ui-do_custom_heading spacing-e65422d design-43bb8bd align-left type-86eeb46">
+                    Send Us a Message
+                  </h3>
+                  <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd align-left type-ebe169f">
+                    Fill in the form and our team will get back to you.
+                  </p>
+                  <TextBlock className="hni-formbox design-31c9290">
+                    <div className="contact-form no-js">
+                      <div className="screen-reader-response">
+                        <p></p>
+                        <ul></ul>
+                      </div>
+                      <ContactForm method="post" className="contact-form-form init" aria-label="Contact form">
+                        <fieldset className="hidden-fields-container"></fieldset>
+                        <div className="row g-2 custom-form-style-1 mb-2 mb-md-0">
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="your-name">Name</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-text contact-form-validates-as-required form-control"
+                                placeholder="Please enter your name"
+                                defaultValue=""
+                                type="text"
+                                id="your-name"
+                                name="your-name"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="country">Your Country</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-text contact-form-validates-as-required"
+                                defaultValue=""
+                                type="text"
+                                id="country"
+                                name="country"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="your-email">Business Email</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-email contact-form-validates-as-required contact-form-text contact-form-validates-as-email"
+                                placeholder="Please enter your business email"
+                                defaultValue=""
+                                type="email"
+                                id="your-email"
+                                name="your-email"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="your-phone">Phone</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-tel contact-form-validates-as-required contact-form-text contact-form-validates-as-tel"
+                                placeholder="+966 5X XXX XXXX"
+                                defaultValue=""
+                                type="tel"
+                                id="your-phone"
+                                name="your-phone"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="company-name">Company Name</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-text contact-form-validates-as-required"
+                                placeholder="Please enter your Company Name"
+                                defaultValue=""
+                                type="text"
+                                id="company-name"
+                                name="company-name"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-6 mb-2">
+                            <label htmlFor="position">Position</label>
+                            <span className="contact-form-form-control-wrap">
+                              <input
+                                required
+                                maxLength={400}
+                                className="contact-form-form-control contact-form-text contact-form-validates-as-required"
+                                placeholder="Please enter your Position"
+                                defaultValue=""
+                                type="text"
+                                id="position"
+                                name="position"
+                              />
+                            </span>
+                          </div>
+                          <div className="form-group col-md-12 mb-2">
+                            <label htmlFor="Sector">Sector</label>
+                            <span className="contact-form-form-control-wrap">
+                              <select
+                                required
+                                className="contact-form-form-control contact-form-select contact-form-validates-as-required"
+                                id="Sector"
+                                name="Sector"
+                              >
+                                <option value="">Select your sector</option>
+                                <option value="Oil &amp; Gas">Oil &amp; Gas</option>
+                                <option value="Manufacturing">Manufacturing</option>
+                                <option value="Business">Business</option>
+                                <option value="Technology">Technology</option>
+                                <option value="Government">Government</option>
+                                <option value="Education">Education</option>
+                                <option value="Health care">Health care</option>
+                                <option value="Financial Services">Financial Services</option>
+                                <option value="Agriculture">Agriculture</option>
+                                <option value="Construction">Construction</option>
+                                <option value="Retail">Retail</option>
+                                <option value="Marketing">Marketing</option>
+                                <option value="Transport">Transport</option>
+                                <option value="Cyber Security">Cyber Security</option>
+                                <option value="Banking">Banking</option>
+                                <option value="Energy Industry">Energy Industry</option>
+                                <option value="Logistics">Logistics</option>
+                                <option value="Training">Training</option>
+                                <option value="Consulting">Consulting</option>
+                                <option value="Other">Other</option>
+                              </select>
+                            </span>
+                          </div>
+                          <div className="form-group col-md-12 mb-5">
+                            <label>
+                              {" "}
+                              Proposal Scope (optional){" "}
+                              <span className="contact-form-form-control-wrap">
+                                <textarea
+                                  cols={40}
+                                  rows={10}
+                                  maxLength={2000}
+                                  className="contact-form-form-control contact-form-textarea"
+                                  name="your-message"
+                                ></textarea>
+                              </span>
+                            </label>
+                          </div>
+                        </div>
+                        <div className="row g-2">
+                          <div className="form-group col-6 mb-0">
+                            <input
+                              className="contact-form-form-control contact-form-submit has-spinner btn w-100 font-weight-bold d-block"
+                              type="submit"
+                              value="Submit"
+                            />
+                          </div>
+                        </div>
+                        <div className="contact-form-response-output" aria-hidden="true"></div>
+                      </ContactForm>
+                    </div>
+                  </TextBlock>
+                </Column>
+              </div>
+            </Column>
+          </ContainerRow>
+        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-map spacing-91d0a52 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-12">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd text-uppercase type-4d73a09">
+                Visit Us
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd type-44bea37">
+                Our Riyadh Office
+              </h2>
+              <p className="ui-custom_heading ui-do_custom_heading spacing-3f75f4a design-43bb8bd type-bcf9f24">
+                Office 1, Building No. 2698, Abi Bakr Al Siddiq Rd., Al Narjis District, Riyadh, Saudi Arabia
+              </p>
+              <div className="block-gmaps_widget block-content_element">
+                <div className="column-content">
+                  <div className="block-map_wraper">
+                    <iframe
+                      src="https://maps.google.com/maps?q=Abi%20Bakr%20Al%20Siddiq%20Rd%2C%20Al%20Narjis%2C%20Riyadh%2C%20Saudi%20Arabia&amp;z=15&amp;output=embed"
+                      width="100%"
+                      height="420"
+                      style={{ border: "0" }}
+                      allowFullScreen
+                      title="Location"
+                    ></iframe>
                   </div>
                 </div>
               </div>
             </Column>
           </ContainerRow>
         </div>
-      </div>
-    </PageFrame>
-  );
-}
-
-export function JoinUs() {
-  return (
-    <PageFrame title="Join Us" article="post-8651 page type-page hentry">
-      <div className="sections">
-        <div className="section-row layout-row top-row tw:pt-[90px]! tw:pb-[40px]! site-inner-container design-f46b441">
-          <ContainerRow className="align-items-center">
-            <Column className="col-md-6">
-              <Reveal as="div" className="section-row layout-row inner-row row" data-appear-animation="fadeInUp">
-                <Column>
-                  <Reveal
-                    as="div"
-                    className="site-u-heading design-ddd1d2b design-3ab3ada"
-                    data-appear-animation="fadeInUp"
-                    data-appear-animation-delay="400"
-                  >
-                    <div className="site-u-main-heading">
-                      <h2 className="tw:[color:var(--site-primary-color)]! tw:mb-[24px]!">Join our team</h2>
-                    </div>
-                  </Reveal>
-                  <div className="site-separator">
-                    <Reveal
-                      as="div"
-                      data-appear-animation="fadeInUp"
-                      className="divider tw:mt-[5px]! tw:mb-[5px]! block-content_element align_left divider-icon-sm divider-left divider-solid divider0a28444df402ecd82ee1a62d08b8d9a3 tw:bg-[#939393]! tw:h-[1px]! tw:w-[100%]!"
-                    >
-                      <i className="far fa-circle" />
-                    </Reveal>
-                  </div>
-                </Column>
-              </Reveal>
-              <TextBlock>
-                <p className="isSelectedEnd">
-                  Join a growing team where collaboration, continuous learning, and professional development are part of
-                  everyday work. At HNI, we value people who bring new ideas, take on challenges, and are looking for
-                  opportunities to grow and make an impact.
-                </p>
-                <p className="isSelectedEnd">
-                  We offer competitive compensation, flexible work arrangements, and opportunities to develop your
-                  skills and progress throughout your career.
-                </p>
+        <div className="section-row-full-width ui-clearfix"></div>
+        <div
+          data-full-width="true"
+          className="section-row layout-row top-row ksa-faq spacing-91d0a52 section-row-has-fill site-inner-container design-f46b441"
+        >
+          <ContainerRow>
+            <Column className="col-md-5 spacing-4d46119">
+              <div className="ui-custom_heading ui-do_custom_heading spacing-9b2fa14 design-43bb8bd align-left text-uppercase type-de024e0">
+                FAQs
+              </div>
+              <h2 className="ui-custom_heading ui-do_custom_heading spacing-587259e design-43bb8bd align-left type-71e982a">
+                Frequently Asked Questions
+              </h2>
+              <TextBlock className="design-31c9290">
                 <p>
-                  <strong>Explore our opportunities and take the next step with HNI.</strong>
+                  Still have a question? <Link href="/get-in-touch/">Talk to our Riyadh team</Link>.
                 </p>
               </TextBlock>
             </Column>
-            <Reveal
-              as="div"
-              className="column col-md-6"
-              data-appear-animation="fadeIn"
-              data-appear-animation-delay="300"
-              data-appear-animation-duration="500"
-            >
-              <div className="column-content column-inner">
-                <div className="block-single_image block-content_element ui-align_left">
-                  <div className="column-content">
-                    <div className="ui-single_image-wrapper">
-                      <Image
-                        loading="eager"
-                        fetchPriority="high"
-                        decoding="async"
-                        width={2528}
-                        height={1696}
-                        src="/media/2026/11/1-7.jpg.jpeg"
-                        className="ui-single_image-img attachment-full"
-                        alt=""
-                        sizes="(max-width: 2528px) 100vw, 2528px"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          </ContainerRow>
-        </div>
-        <div className="section-row layout-row top-row tw:pt-[40px]! tw:bg-[#f7f8f8]! section-row-has-fill site-inner-container design-f46b441">
-          <ContainerRow>
-            <Column>
-              <div className="tabs tabs4928e46bc89899e452c7e2f5f757d5d1">
-                <ul role="tablist" className="nav nav-tabs nav-justified">
-                  <li role="presentation" className="nav-item active">
-                    <Link
-                      prefetch={false}
-                      role="tab"
-                      href="#tab-1419265190-2-39"
-                      id="tab-1419265190-2-39-title"
-                      className="nav-link"
-                      data-bs-toggle="tab"
-                    >
-                      Freelance
-                    </Link>
-                  </li>
-                  <li role="presentation" className="nav-item">
-                    <Link
-                      prefetch={false}
-                      role="tab"
-                      href="#tab-1750933655701-2-4"
-                      id="tab-1750933655701-2-4-title"
-                      className="nav-link"
-                      data-bs-toggle="tab"
-                    >
-                      Internships
-                    </Link>
-                  </li>
-                  <li role="presentation" className="nav-item">
-                    <Link
-                      prefetch={false}
-                      role="tab"
-                      href="#tab-1750933657137-3-7"
-                      id="tab-1750933657137-3-7-title"
-                      className="nav-link"
-                      data-bs-toggle="tab"
-                    >
-                      HNI New Gen Program
-                    </Link>
-                  </li>
-                </ul>
-                <div className="tab-content">
-                  <div role="tabpanel" id="tab-1419265190-2-39" className="tab-pane active show fade">
-                    <Reveal
-                      as="div"
-                      className="section-row layout-row inner-row row tw:mt-[30px]! tw:mb-[12px]!"
-                      data-appear-animation="fadeInUp"
-                    >
-                      <Column>
-                        <Reveal
-                          as="div"
-                          className="site-u-heading design-addb555 design-39713dd"
-                          data-appear-animation="fadeInUp"
-                          data-appear-animation-delay="400"
-                        >
-                          <div className="site-u-main-heading">
-                            <h2 className="tw:[color:var(--site-primary-color)]! tw:mb-[24px]!">Fill the Form</h2>
-                          </div>
-                        </Reveal>
-                        <div className="site-separator">
-                          <Reveal
-                            as="div"
-                            data-appear-animation="fadeInUp"
-                            className="divider tw:mt-[5px]! tw:mb-[5px]! block-content_element align_center divider-icon-sm divider-solid dividerc96c5e496a3e8c49470430260f7e5ada tw:bg-[#c9c9c9]! tw:h-[1px]! tw:w-[100%]!"
-                          >
-                            <i className="far fa-circle" />
-                          </Reveal>
-                        </div>
-                      </Column>
-                    </Reveal>
-                    <InquiryForm id="tab-1419265190-2-39" careers />
-                  </div>
-                  <div role="tabpanel" id="tab-1750933655701-2-4" className="tab-pane fade">
-                    <Reveal
-                      as="div"
-                      className="section-row layout-row inner-row row tw:mt-[30px]! tw:mb-[12px]!"
-                      data-appear-animation="fadeInUp"
-                    >
-                      <Column>
-                        <Reveal
-                          as="div"
-                          className="site-u-heading design-addb555 design-39713dd"
-                          data-appear-animation="fadeInUp"
-                          data-appear-animation-delay="400"
-                        >
-                          <div className="site-u-main-heading">
-                            <h2 className="tw:[color:var(--site-primary-color)]! tw:mb-[24px]!">Fill the Form</h2>
-                          </div>
-                        </Reveal>
-                        <div className="site-separator">
-                          <Reveal
-                            as="div"
-                            data-appear-animation="fadeInUp"
-                            className="divider tw:mt-[5px]! tw:mb-[5px]! block-content_element align_center divider-icon-sm divider-solid dividerc96c5e496a3e8c49470430260f7e5ada tw:bg-[#c9c9c9]! tw:h-[1px]! tw:w-[100%]!"
-                          >
-                            <i className="far fa-circle" />
-                          </Reveal>
-                        </div>
-                      </Column>
-                    </Reveal>
-                    <InquiryForm id="tab-1750933655701-2-4" careers />
-                  </div>
-                  <div role="tabpanel" id="tab-1750933657137-3-7" className="tab-pane fade">
-                    <Reveal
-                      as="div"
-                      className="section-row layout-row inner-row row tw:mt-[30px]! tw:mb-[12px]!"
-                      data-appear-animation="fadeInUp"
-                    >
-                      <Column>
-                        <Reveal
-                          as="div"
-                          className="site-u-heading design-addb555 design-39713dd"
-                          data-appear-animation="fadeInUp"
-                          data-appear-animation-delay="400"
-                        >
-                          <div className="site-u-main-heading">
-                            <h2 className="tw:[color:var(--site-primary-color)]! tw:mb-[24px]!">Fill the Form</h2>
-                          </div>
-                        </Reveal>
-                        <div className="site-separator">
-                          <Reveal
-                            as="div"
-                            data-appear-animation="fadeInUp"
-                            className="divider tw:mt-[5px]! tw:mb-[5px]! block-content_element align_center divider-icon-sm divider-solid dividerc96c5e496a3e8c49470430260f7e5ada tw:bg-[#c9c9c9]! tw:h-[1px]! tw:w-[100%]!"
-                          >
-                            <i className="far fa-circle" />
-                          </Reveal>
-                        </div>
-                      </Column>
-                    </Reveal>
-                    <InquiryForm id="tab-1750933657137-3-7" careers />
-                  </div>
-                </div>
-              </div>
+            <Column className="col-md-7">
+              <Accordion
+                panels={[
+                  {
+                    id: "ksa-82964200610603",
+                    title: "Can you deliver training at our premises?",
+                    content: (
+                      <>
+                        <TextBlock className="design-31c9290">
+                          <p>
+                            Yes. We deliver programs in-house at your premises in Riyadh, Jeddah, Dammam or anywhere in
+                            the Kingdom, at a venue of your choice or live online.
+                          </p>
+                        </TextBlock>
+                      </>
+                    ),
+                  },
+                  {
+                    id: "ksa-82964200610604",
+                    title: "Can I request a proposal for a custom program?",
+                    content: (
+                      <>
+                        <TextBlock className="design-31c9290">
+                          <p>
+                            Yes. Tell us about your team, goals and timeline, and we will prepare a proposal tailored to
+                            your organization.
+                          </p>
+                        </TextBlock>
+                      </>
+                    ),
+                  },
+                  {
+                    id: "ksa-82964200610605",
+                    title: "Do you offer programs in Arabic?",
+                    content: (
+                      <>
+                        <TextBlock className="design-31c9290">
+                          <p>Yes. Programs are delivered in Arabic, English or a bilingual format.</p>
+                        </TextBlock>
+                      </>
+                    ),
+                  },
+                ]}
+              />
             </Column>
           </ContainerRow>
         </div>
-      </div>
-    </PageFrame>
-  );
-}
-
-export function ThankYou() {
-  return (
-    <PageFrame title="Thank You" article="post-24548 page type-page hentry">
-      <div className="sections">
-        <div className="section-row layout-row row top-row design-f46b441">
-          <Column>
-            <div className="block-raw_code block-raw_html block-content_element">
-              <div className="column-content">
-                <section className="hni-ty">
-                  <div className="hni-ty__card">
-                    <div className="hni-ty__icon" aria-hidden="true">
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <span className="hni-ty__dot" />
-                      <div className="hni-ty__circle">
-                        <svg viewBox="0 0 52 52">
-                          <path d="M14 27 l8 8 l16 -18"></path>
-                        </svg>
-                      </div>
-                    </div>
-                    <span className="hni-ty__eyebrow">Message received</span>
-                    <h1>Thank You!</h1>
-                    <p className="hni-ty__lead">
-                      {" "}
-                      We've received your request and truly appreciate you reaching out to HNI. One of our learning
-                      consultants will get back to you shortly.{" "}
-                    </p>
-                    <div className="hni-ty__btns">
-                      <Link className="hni-ty__btn hni-ty__btn--main" href="/">
-                        Back to Home
-                      </Link>
-                      <Link className="hni-ty__btn hni-ty__btn--ghost" href="/trainingprograms/">
-                        Explore Training Programs
-                      </Link>
-                    </div>
-                    <div className="hni-ty__social">
-                      <span>Follow us for the latest from HNI</span>
-                      <div className="share-links">
-                        <Link
-                          target="_blank"
-                          rel="nofollow noopener noreferrer"
-                          className="share-youtube"
-                          href="https://www.youtube.com/@HNI-Learning"
-                          aria-label="Youtube"
-                        ></Link>
-                        <Link
-                          target="_blank"
-                          rel="nofollow noopener noreferrer"
-                          className="share-instagram"
-                          href="https://www.instagram.com/human_network_international/"
-                          aria-label="Instagram"
-                        ></Link>
-                        <Link
-                          target="_blank"
-                          rel="nofollow noopener noreferrer"
-                          className="share-linkedin"
-                          href="http://www.linkedin.com/company/hni-training-&amp;-coaching"
-                          aria-label="LinkedIn"
-                        ></Link>
-                      </div>
-                    </div>
-                  </div>
-                </section>
-              </div>
-            </div>
-          </Column>
-        </div>
+        <div className="section-row-full-width ui-clearfix"></div>
       </div>
     </PageFrame>
   );

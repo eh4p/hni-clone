@@ -1,0 +1,1272 @@
+{
+  "blog": {
+    "title": "Blog",
+    "type": "posts",
+    "gridClass": "site-blogmlpr"
+  },
+  "member": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersepf7",
+    "total": 6,
+    "links": [
+      "/member/shatha-alhashmi/",
+      "/member/andrew-mayo/",
+      "/member/mohamed-gamal/",
+      "/member/ayman-rizk/",
+      "/member/shahenda-elghndokly/",
+      "/member/nadia-ali/"
+    ]
+  },
+  "service": {
+    "title": "Services",
+    "type": "services",
+    "gridClass": "site-serviceseuto",
+    "total": 2,
+    "links": [
+      "/service/hr-consulting/",
+      "/service/e-learning/",
+      "/service/ld-academy/",
+      "/service/content-design-and-gamifications/",
+      "/service/coaching/",
+      "/service/onboarding-programs/"
+    ]
+  },
+  "signatureprograms": {
+    "title": "Signature Programs",
+    "type": "signatureprogramss",
+    "gridClass": "site-signatureprogramssui2f",
+    "total": 3,
+    "links": [
+      "/signatureprograms/leadership-development/",
+      "/signatureprograms/emerging-leaders-program/",
+      "/signatureprograms/first-time-managers/",
+      "/signatureprograms/leadership-with-ai/",
+      "/signatureprograms/fresh-graduates-development/",
+      "/signatureprograms/first-line-supervisors/",
+      "/signatureprograms/first-time-supervisors/",
+      "/signatureprograms/job-readiness-program/",
+      "/signatureprograms/hayakum-tele-sales-development/",
+      "/signatureprograms/business-essentials-bootcamps/",
+      "/signatureprograms/sustainability-youth-camp/",
+      "/signatureprograms/heya-women-development/"
+    ]
+  },
+  "trainingprograms": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssiiyi",
+    "total": 7,
+    "links": [
+      "/trainingprograms/career-development-and-succession-planning/",
+      "/trainingprograms/design-thinking/",
+      "/trainingprograms/performance-management/",
+      "/trainingprograms/the-professional-planning/",
+      "/trainingprograms/the-goal-scorer/",
+      "/trainingprograms/train-the-trainer/",
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/instructional-design-content-development/",
+      "/trainingprograms/creativity-and-innovation/",
+      "/trainingprograms/be-the-coach/",
+      "/trainingprograms/business-acumen/",
+      "/trainingprograms/business-etiquette/",
+      "/trainingprograms/business-writing/",
+      "/trainingprograms/leadership-skills/",
+      "/trainingprograms/report-writing/"
+    ]
+  },
+  "training-programs/business-skills": {
+    "title": "Business Skills",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsssp92",
+    "total": 2,
+    "links": [
+      "/trainingprograms/design-thinking/",
+      "/trainingprograms/the-professional-planning/",
+      "/trainingprograms/the-goal-scorer/",
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/creativity-and-innovation/",
+      "/trainingprograms/business-acumen/",
+      "/trainingprograms/business-etiquette/",
+      "/trainingprograms/business-writing/",
+      "/trainingprograms/report-writing/",
+      "/trainingprograms/effective-meetings/",
+      "/trainingprograms/critical-and-analytical-thinking/",
+      "/trainingprograms/risk-management/",
+      "/trainingprograms/office-management/",
+      "/trainingprograms/customer-experience/",
+      "/trainingprograms/advance-ms-excel/"
+    ]
+  },
+  "training-programs/business-skills/administration-skills": {
+    "title": "Administration Skills",
+    "parents": [
+      {
+        "href": "/training-programs/business-skills/",
+        "label": "Business Skills"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssv4mh",
+    "links": [
+      "/trainingprograms/business-etiquette/",
+      "/trainingprograms/business-writing/",
+      "/trainingprograms/effective-meetings/",
+      "/trainingprograms/office-management/"
+    ]
+  },
+  "training-programs/business-skills/business-skills": {
+    "title": "Business Skills",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss5h5g",
+    "total": 2,
+    "links": [
+      "/trainingprograms/design-thinking/",
+      "/trainingprograms/the-professional-planning/",
+      "/trainingprograms/the-goal-scorer/",
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/creativity-and-innovation/",
+      "/trainingprograms/business-acumen/",
+      "/trainingprograms/business-etiquette/",
+      "/trainingprograms/business-writing/",
+      "/trainingprograms/report-writing/",
+      "/trainingprograms/effective-meetings/",
+      "/trainingprograms/critical-and-analytical-thinking/",
+      "/trainingprograms/risk-management/",
+      "/trainingprograms/office-management/",
+      "/trainingprograms/customer-experience/",
+      "/trainingprograms/advance-ms-excel/"
+    ]
+  },
+  "training-programs/business-skills/business-skills/page/2": {
+    "title": "Business Skills",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss5ixm",
+    "total": 2,
+    "links": [
+      "/trainingprograms/intermediate-ms-excel/",
+      "/trainingprograms/the-sales-achiever/",
+      "/trainingprograms/key-account-management/",
+      "/trainingprograms/digital-marketing/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/ms-powerpoint/"
+    ]
+  },
+  "training-programs/business-skills/customer-service": {
+    "title": "Customer Service",
+    "parents": [
+      {
+        "href": "/training-programs/business-skills/",
+        "label": "Business Skills"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsskx8i",
+    "links": [
+      "/trainingprograms/customer-experience/"
+    ]
+  },
+  "training-programs/business-skills/ms-office": {
+    "title": "Ms Office",
+    "parents": [
+      {
+        "href": "/training-programs/business-skills/",
+        "label": "Business Skills"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss7zv7",
+    "links": [
+      "/trainingprograms/advance-ms-excel/",
+      "/trainingprograms/intermediate-ms-excel/",
+      "/trainingprograms/ms-powerpoint/"
+    ]
+  },
+  "training-programs/business-skills/page/2": {
+    "title": "Business Skills",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssm96n",
+    "total": 2,
+    "links": [
+      "/trainingprograms/intermediate-ms-excel/",
+      "/trainingprograms/the-sales-achiever/",
+      "/trainingprograms/key-account-management/",
+      "/trainingprograms/digital-marketing/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/ms-powerpoint/"
+    ]
+  },
+  "training-programs/business-skills/sales-marketing": {
+    "title": "Sales & Marketing",
+    "parents": [
+      {
+        "href": "/training-programs/business-skills/",
+        "label": "Business Skills"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss931g",
+    "links": [
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/the-sales-achiever/",
+      "/trainingprograms/key-account-management/",
+      "/trainingprograms/digital-marketing/",
+      "/trainingprograms/impressive-presenter/"
+    ]
+  },
+  "training-programs/management-leadership": {
+    "title": "Management & Leadership",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss0ycj",
+    "total": 3,
+    "links": [
+      "/trainingprograms/career-development-and-succession-planning/",
+      "/trainingprograms/design-thinking/",
+      "/trainingprograms/performance-management/",
+      "/trainingprograms/train-the-trainer/",
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/instructional-design-content-development/",
+      "/trainingprograms/be-the-coach/",
+      "/trainingprograms/business-acumen/",
+      "/trainingprograms/leadership-skills/",
+      "/trainingprograms/emotionally-intelligent-leader/",
+      "/trainingprograms/critical-and-analytical-thinking/",
+      "/trainingprograms/build-a-collaborative-team/",
+      "/trainingprograms/personal-branding/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/data-driven-decision-making/"
+    ]
+  },
+  "training-programs/management-leadership/human-resource": {
+    "title": "Human Resource",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss6u4q",
+    "links": [
+      "/trainingprograms/career-development-and-succession-planning/",
+      "/trainingprograms/performance-management/",
+      "/trainingprograms/train-the-trainer/",
+      "/trainingprograms/instructional-design-content-development/",
+      "/trainingprograms/be-the-coach/"
+    ]
+  },
+  "training-programs/management-leadership/leadership-management": {
+    "title": "Leadership & Management",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss5umb",
+    "links": [
+      "/trainingprograms/performance-management/",
+      "/trainingprograms/be-the-coach/",
+      "/trainingprograms/business-acumen/",
+      "/trainingprograms/leadership-skills/",
+      "/trainingprograms/emotionally-intelligent-leader/",
+      "/trainingprograms/build-a-collaborative-team/",
+      "/trainingprograms/personal-branding/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/data-driven-decision-making/",
+      "/trainingprograms/motivating-and-influencing-others/",
+      "/trainingprograms/lead-the-change/",
+      "/trainingprograms/delegation-and-empowerment/",
+      "/trainingprograms/strategic-thinking-and-planning/",
+      "/trainingprograms/resilient-leader/",
+      "/trainingprograms/crisis-management/"
+    ]
+  },
+  "training-programs/management-leadership/operational-excellence": {
+    "title": "Operational Excellence",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssrhh3",
+    "links": [
+      "/trainingprograms/design-thinking/",
+      "/trainingprograms/critical-and-analytical-thinking/",
+      "/trainingprograms/strategic-thinking-and-planning/",
+      "/trainingprograms/crisis-management/",
+      "/trainingprograms/feasibility-study/",
+      "/trainingprograms/driving-an-agile-organization/",
+      "/trainingprograms/operational-excellence/",
+      "/trainingprograms/business-process-reengineering/"
+    ]
+  },
+  "training-programs/management-leadership/page/2": {
+    "title": "Management & Leadership",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssbprq",
+    "total": 3,
+    "links": [
+      "/trainingprograms/motivating-and-influencing-others/",
+      "/trainingprograms/lead-the-change/",
+      "/trainingprograms/delegation-and-empowerment/",
+      "/trainingprograms/strategic-thinking-and-planning/",
+      "/trainingprograms/resilient-leader/",
+      "/trainingprograms/crisis-management/",
+      "/trainingprograms/feasibility-study/",
+      "/trainingprograms/driving-an-agile-organization/",
+      "/trainingprograms/operational-excellence/",
+      "/trainingprograms/business-process-reengineering/",
+      "/trainingprograms/contract-management/",
+      "/trainingprograms/contract-negotiation/",
+      "/trainingprograms/managing-difficult-conversations/",
+      "/trainingprograms/project-management-fundamentals/",
+      "/trainingprograms/project-management-professional-pmp/"
+    ]
+  },
+  "training-programs/management-leadership/page/3": {
+    "title": "Management & Leadership",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssjbb9",
+    "total": 3,
+    "links": [
+      "/trainingprograms/collaboration-and-teamwork/",
+      "/trainingprograms/agile-project-management/",
+      "/trainingprograms/product-management/",
+      "/trainingprograms/team-conflict-management/"
+    ]
+  },
+  "training-programs/management-leadership/procurement-management": {
+    "title": "Procurement Management",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssg7e1",
+    "links": [
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/contract-management/",
+      "/trainingprograms/contract-negotiation/"
+    ]
+  },
+  "training-programs/management-leadership/project-management": {
+    "title": "Project Management",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsssq7k",
+    "links": [
+      "/trainingprograms/powerful-negotations/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/contract-management/",
+      "/trainingprograms/contract-negotiation/",
+      "/trainingprograms/agile-project-management/"
+    ]
+  },
+  "training-programs/management-leadership/team-development": {
+    "title": "Team Development",
+    "parents": [
+      {
+        "href": "/training-programs/management-leadership/",
+        "label": "Management & Leadership"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssi85k",
+    "links": [
+      "/trainingprograms/build-a-collaborative-team/",
+      "/trainingprograms/managing-difficult-conversations/",
+      "/trainingprograms/collaboration-and-teamwork/",
+      "/trainingprograms/team-conflict-management/"
+    ]
+  },
+  "training-programs/professional-development": {
+    "title": "Professional Development",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssq0c0",
+    "total": 2,
+    "links": [
+      "/trainingprograms/effective-communication/",
+      "/trainingprograms/problem-solving-and-decision-making/",
+      "/trainingprograms/power-bi/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/intro-to-digital-transformation/",
+      "/trainingprograms/the-digital-savy/",
+      "/trainingprograms/emotional-intelligence/",
+      "/trainingprograms/business-process-reengineering/",
+      "/trainingprograms/business-coping-with-change/",
+      "/trainingprograms/stress-management/",
+      "/trainingprograms/managing-difficult-conversations/",
+      "/trainingprograms/conflict-handling-master/",
+      "/trainingprograms/collaboration-and-teamwork/",
+      "/trainingprograms/accountability-and-agility/",
+      "/trainingprograms/public-speaking/"
+    ]
+  },
+  "training-programs/professional-development/digital-awareness": {
+    "title": "Digital Awareness",
+    "parents": [
+      {
+        "href": "/training-programs/professional-development/",
+        "label": "Professional Development"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsscky3",
+    "links": [
+      "/trainingprograms/power-bi/",
+      "/trainingprograms/intro-to-digital-transformation/",
+      "/trainingprograms/the-digital-savy/"
+    ]
+  },
+  "training-programs/professional-development/interpersonal-skills": {
+    "title": "Interpersonal Skills",
+    "parents": [
+      {
+        "href": "/training-programs/professional-development/",
+        "label": "Professional Development"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssv4ww",
+    "links": [
+      "/trainingprograms/effective-communication/",
+      "/trainingprograms/problem-solving-and-decision-making/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/emotional-intelligence/",
+      "/trainingprograms/business-coping-with-change/",
+      "/trainingprograms/stress-management/",
+      "/trainingprograms/managing-difficult-conversations/",
+      "/trainingprograms/conflict-handling-master/",
+      "/trainingprograms/collaboration-and-teamwork/",
+      "/trainingprograms/accountability-and-agility/",
+      "/trainingprograms/public-speaking/",
+      "/trainingprograms/resilience/",
+      "/trainingprograms/agile-mindset/"
+    ]
+  },
+  "training-programs/professional-development/page/2": {
+    "title": "Professional Development",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssmp09",
+    "total": 2,
+    "links": [
+      "/trainingprograms/resilience/",
+      "/trainingprograms/agile-mindset/",
+      "/trainingprograms/six-sigma-yellow-belt/",
+      "/trainingprograms/six-sigma-green-belt/",
+      "/trainingprograms/process-management/",
+      "/trainingprograms/quality-control-management/"
+    ]
+  },
+  "training-programs/professional-development/quality-management": {
+    "title": "Quality Management",
+    "parents": [
+      {
+        "href": "/training-programs/professional-development/",
+        "label": "Professional Development"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss0zlc",
+    "links": [
+      "/trainingprograms/business-process-reengineering/",
+      "/trainingprograms/six-sigma-yellow-belt/",
+      "/trainingprograms/six-sigma-green-belt/",
+      "/trainingprograms/process-management/",
+      "/trainingprograms/quality-control-management/"
+    ]
+  },
+  "training-programs/workshops": {
+    "title": "Workshops",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssn4v2",
+    "total": 2,
+    "links": [
+      "/trainingprograms/ai-for-everyone/",
+      "/trainingprograms/ai-for-productivity/",
+      "/trainingprograms/ai-skills-for-business/",
+      "/trainingprograms/ai-for-leaders/",
+      "/trainingprograms/intro-to-claude/",
+      "/trainingprograms/prompt-engineering/",
+      "/trainingprograms/human-ai-collaboration/",
+      "/trainingprograms/ai-for-hr/",
+      "/trainingprograms/introduction-to-ai-in-financial-services/",
+      "/trainingprograms/artificial-intelligence-in-marketing-and-events/",
+      "/trainingprograms/data-analysis-ai-integration/",
+      "/trainingprograms/leading-ai-change-management/",
+      "/trainingprograms/ai-strategy-for-boards-c-suite/",
+      "/trainingprograms/bpmn-2-0-for-process-automation/",
+      "/trainingprograms/ai-in-big-data-analytics/"
+    ]
+  },
+  "training-programs/workshops/ai-programs": {
+    "title": "AI Programs",
+    "parents": [
+      {
+        "href": "/training-programs/workshops/",
+        "label": "Workshops"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsslm6g",
+    "total": 2,
+    "links": [
+      "/trainingprograms/ai-for-everyone/",
+      "/trainingprograms/ai-for-productivity/",
+      "/trainingprograms/ai-skills-for-business/",
+      "/trainingprograms/ai-for-leaders/",
+      "/trainingprograms/intro-to-claude/",
+      "/trainingprograms/prompt-engineering/",
+      "/trainingprograms/human-ai-collaboration/",
+      "/trainingprograms/ai-for-hr/",
+      "/trainingprograms/introduction-to-ai-in-financial-services/",
+      "/trainingprograms/artificial-intelligence-in-marketing-and-events/",
+      "/trainingprograms/data-analysis-ai-integration/",
+      "/trainingprograms/leading-ai-change-management/",
+      "/trainingprograms/ai-strategy-for-boards-c-suite/",
+      "/trainingprograms/bpmn-2-0-for-process-automation/",
+      "/trainingprograms/ai-in-big-data-analytics/"
+    ]
+  },
+  "training-programs/workshops/ai-programs/advanced-level": {
+    "title": "Advanced Level",
+    "parents": [
+      {
+        "href": "/training-programs/workshops/",
+        "label": "Workshops"
+      },
+      {
+        "href": "/training-programs/workshops/ai-programs/",
+        "label": "AI Programs"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssz7xf",
+    "links": [
+      "/trainingprograms/ai-strategy-for-boards-c-suite/",
+      "/trainingprograms/bpmn-2-0-for-process-automation/",
+      "/trainingprograms/ai-in-big-data-analytics/",
+      "/trainingprograms/ai-risk-bias-model-governance/",
+      "/trainingprograms/ai-champion-masterclass/"
+    ]
+  },
+  "training-programs/workshops/ai-programs/basic-level": {
+    "title": "Basic Level",
+    "parents": [
+      {
+        "href": "/training-programs/workshops/",
+        "label": "Workshops"
+      },
+      {
+        "href": "/training-programs/workshops/ai-programs/",
+        "label": "AI Programs"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss44wj",
+    "links": [
+      "/trainingprograms/ai-for-everyone/",
+      "/trainingprograms/ai-for-productivity/",
+      "/trainingprograms/ai-skills-for-business/",
+      "/trainingprograms/ai-for-leaders/",
+      "/trainingprograms/intro-to-claude/"
+    ]
+  },
+  "training-programs/workshops/ai-programs/intermediate-level": {
+    "title": "Intermediate Level",
+    "parents": [
+      {
+        "href": "/training-programs/workshops/",
+        "label": "Workshops"
+      },
+      {
+        "href": "/training-programs/workshops/ai-programs/",
+        "label": "AI Programs"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssidl4",
+    "links": [
+      "/trainingprograms/prompt-engineering/",
+      "/trainingprograms/human-ai-collaboration/",
+      "/trainingprograms/ai-for-hr/",
+      "/trainingprograms/introduction-to-ai-in-financial-services/",
+      "/trainingprograms/artificial-intelligence-in-marketing-and-events/",
+      "/trainingprograms/data-analysis-ai-integration/",
+      "/trainingprograms/leading-ai-change-management/"
+    ]
+  },
+  "training-programs/workshops/ai-programs/page/2": {
+    "title": "AI Programs",
+    "parents": [
+      {
+        "href": "/training-programs/workshops/",
+        "label": "Workshops"
+      }
+    ],
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss6zrn",
+    "total": 2,
+    "links": [
+      "/trainingprograms/ai-risk-bias-model-governance/",
+      "/trainingprograms/ai-champion-masterclass/"
+    ]
+  },
+  "training-programs/workshops/page/2": {
+    "title": "Workshops",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssjxab",
+    "total": 2,
+    "links": [
+      "/trainingprograms/ai-risk-bias-model-governance/",
+      "/trainingprograms/ai-champion-masterclass/"
+    ]
+  },
+  "trainingprograms/page/2": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssgzjm",
+    "total": 7,
+    "links": [
+      "/trainingprograms/emotionally-intelligent-leader/",
+      "/trainingprograms/effective-meetings/",
+      "/trainingprograms/critical-and-analytical-thinking/",
+      "/trainingprograms/risk-management/",
+      "/trainingprograms/effective-communication/",
+      "/trainingprograms/office-management/",
+      "/trainingprograms/customer-experience/",
+      "/trainingprograms/build-a-collaborative-team/",
+      "/trainingprograms/problem-solving-and-decision-making/",
+      "/trainingprograms/personal-branding/",
+      "/trainingprograms/advance-ms-excel/",
+      "/trainingprograms/power-bi/",
+      "/trainingprograms/intermediate-ms-excel/",
+      "/trainingprograms/the-sales-achiever/",
+      "/trainingprograms/key-account-management/"
+    ]
+  },
+  "trainingprograms/page/3": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss3bp9",
+    "total": 7,
+    "links": [
+      "/trainingprograms/digital-marketing/",
+      "/trainingprograms/impressive-presenter/",
+      "/trainingprograms/data-driven-decision-making/",
+      "/trainingprograms/intro-to-digital-transformation/",
+      "/trainingprograms/motivating-and-influencing-others/",
+      "/trainingprograms/lead-the-change/",
+      "/trainingprograms/delegation-and-empowerment/",
+      "/trainingprograms/strategic-thinking-and-planning/",
+      "/trainingprograms/resilient-leader/",
+      "/trainingprograms/crisis-management/",
+      "/trainingprograms/feasibility-study/",
+      "/trainingprograms/driving-an-agile-organization/",
+      "/trainingprograms/the-digital-savy/",
+      "/trainingprograms/operational-excellence/",
+      "/trainingprograms/emotional-intelligence/"
+    ]
+  },
+  "trainingprograms/page/4": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramsssh6q",
+    "total": 7,
+    "links": [
+      "/trainingprograms/business-process-reengineering/",
+      "/trainingprograms/business-coping-with-change/",
+      "/trainingprograms/contract-management/",
+      "/trainingprograms/stress-management/",
+      "/trainingprograms/contract-negotiation/",
+      "/trainingprograms/managing-difficult-conversations/",
+      "/trainingprograms/conflict-handling-master/",
+      "/trainingprograms/project-management-fundamentals/",
+      "/trainingprograms/project-management-professional-pmp/",
+      "/trainingprograms/collaboration-and-teamwork/",
+      "/trainingprograms/agile-project-management/",
+      "/trainingprograms/product-management/",
+      "/trainingprograms/accountability-and-agility/",
+      "/trainingprograms/public-speaking/",
+      "/trainingprograms/team-conflict-management/"
+    ]
+  },
+  "trainingprograms/page/5": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssqpbp",
+    "total": 7,
+    "links": [
+      "/trainingprograms/resilience/",
+      "/trainingprograms/agile-mindset/",
+      "/trainingprograms/six-sigma-yellow-belt/",
+      "/trainingprograms/six-sigma-green-belt/",
+      "/trainingprograms/process-management/",
+      "/trainingprograms/quality-control-management/",
+      "/trainingprograms/ms-powerpoint/",
+      "/trainingprograms/human-resource/",
+      "/trainingprograms/leadership-management/",
+      "/trainingprograms/operational-excellence-list/",
+      "/trainingprograms/procurement-management/",
+      "/trainingprograms/project-management/",
+      "/trainingprograms/team-collaboration/",
+      "/trainingprograms/digital-awareness/",
+      "/trainingprograms/interpersonal-skills/"
+    ]
+  },
+  "trainingprograms/page/6": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramssib8f",
+    "total": 7,
+    "links": [
+      "/trainingprograms/sales-marketing/",
+      "/trainingprograms/quality-management/",
+      "/trainingprograms/ms-office/",
+      "/trainingprograms/administration-skills/",
+      "/trainingprograms/business-skills/",
+      "/trainingprograms/hni-ai-programs/",
+      "/trainingprograms/ai-for-everyone/",
+      "/trainingprograms/ai-for-productivity/",
+      "/trainingprograms/ai-skills-for-business/",
+      "/trainingprograms/ai-for-leaders/",
+      "/trainingprograms/intro-to-claude/",
+      "/trainingprograms/prompt-engineering/",
+      "/trainingprograms/human-ai-collaboration/",
+      "/trainingprograms/ai-for-hr/",
+      "/trainingprograms/introduction-to-ai-in-financial-services/"
+    ]
+  },
+  "trainingprograms/page/7": {
+    "title": "Training Programs",
+    "type": "trainingprogramss",
+    "gridClass": "site-trainingprogramss2n0d",
+    "total": 7,
+    "links": [
+      "/trainingprograms/artificial-intelligence-in-marketing-and-events/",
+      "/trainingprograms/data-analysis-ai-integration/",
+      "/trainingprograms/leading-ai-change-management/",
+      "/trainingprograms/ai-strategy-for-boards-c-suite/",
+      "/trainingprograms/bpmn-2-0-for-process-automation/",
+      "/trainingprograms/ai-in-big-data-analytics/",
+      "/trainingprograms/ai-risk-bias-model-governance/",
+      "/trainingprograms/ai-champion-masterclass/"
+    ]
+  },
+  "signatureprograms/page/2": {
+    "title": "Signature Programs",
+    "type": "signatureprogramss",
+    "gridClass": "site-signatureprogramsscuqq",
+    "total": 3,
+    "links": [
+      "/signatureprograms/hni-connect-communication-skills/",
+      "/signatureprograms/emotion-in-motion-emotional-intelligence/",
+      "/signatureprograms/voice-up-presentation-skills/",
+      "/signatureprograms/the-spark-creativity-innovation/",
+      "/signatureprograms/the-solutionist-problem-solving-decision-making/",
+      "/signatureprograms/time-wise-time-management/",
+      "/signatureprograms/the-power-of-we-teamwork/",
+      "/signatureprograms/the-leaderverse-leadership-skills/",
+      "/signatureprograms/strategix-strategic-planning/",
+      "/signatureprograms/the-coach-craft-coaching-skills/",
+      "/signatureprograms/performance-management-masterclass/",
+      "/signatureprograms/the-service-code-customer-service-skills/"
+    ]
+  },
+  "signatureprograms/page/3": {
+    "title": "Signature Programs",
+    "type": "signatureprogramss",
+    "gridClass": "site-signatureprogramss6nje",
+    "total": 3,
+    "links": [
+      "/signatureprograms/sell-smart-sales-skills/",
+      "/signatureprograms/the-deal-makers-negotiation-skills/",
+      "/signatureprograms/project-management-masterclass/",
+      "/signatureprograms/finance-simplified-finance-for-non-financials/",
+      "/signatureprograms/masterclass-train-the-trainer/",
+      "/signatureprograms/the-shift-change-management-leading-change/"
+    ]
+  },
+  "service/page/2": {
+    "title": "Services",
+    "type": "services",
+    "gridClass": "site-serviceswb4z",
+    "total": 2,
+    "links": [
+      "/service/team-building/",
+      "/service/assessment-centers/",
+      "/service/youth-camps/",
+      "/service/training-needs-analysis/"
+    ]
+  },
+  "member_cat/advisors": {
+    "title": "Advisors",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersuak0",
+    "links": [
+      "/member/shatha-alhashmi/",
+      "/member/andrew-mayo/"
+    ]
+  },
+  "member_cat/ceo": {
+    "title": "CEO",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersak18",
+    "links": [
+      "/member/hanan-nagi/"
+    ]
+  },
+  "member_cat/e-learning": {
+    "title": "E-Learning",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersx3sd",
+    "links": [
+      "/member/mohamed-gamal/",
+      "/member/salma-adel/",
+      "/member/youstena-youssef/"
+    ]
+  },
+  "member_cat/fianance": {
+    "title": "Fianance",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-members9dvs",
+    "links": [
+      "/member/hend-hegazy/",
+      "/member/avainsh-iyer/"
+    ]
+  },
+  "member_cat/hr": {
+    "title": "HR",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-memberstg0x",
+    "links": [
+      "/member/ayman-rizk/",
+      "/member/asmaa-refaat/"
+    ]
+  },
+  "member_cat/ld-experts-ar": {
+    "title": "L&D Experts",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersnnoz",
+    "total": 2,
+    "links": [
+      "/member/shahenda-elghndokly/",
+      "/member/nadia-ali/",
+      "/member/amira-gohnim/",
+      "/member/abdallah-ramzy/",
+      "/member/aya-emad/",
+      "/member/mai-sami/"
+    ]
+  },
+  "member_cat/ld-experts-ar/page/2": {
+    "title": "L&D Experts",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersnpjl",
+    "total": 2,
+    "links": [
+      "/member/ahmed-rabie/",
+      "/member/menna-nashaat/",
+      "/member/maryam-elgaby/",
+      "/member/mona-shaheen/",
+      "/member/mohamed-abdallah/"
+    ]
+  },
+  "member_cat/marcom": {
+    "title": "Marcom",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-members7a05",
+    "links": [
+      "/member/nevine-mohamed/",
+      "/member/marwan-aboleila/",
+      "/member/heba-mohamed/",
+      "/member/engy-barakat/"
+    ]
+  },
+  "member_cat/operations": {
+    "title": "Operations",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersoc41",
+    "links": [
+      "/member/marwa-samy/",
+      "/member/hosam-fawzy/",
+      "/member/nermin-abdelnaser/",
+      "/member/abdullah-alduraywish/"
+    ]
+  },
+  "member_cat/proposal": {
+    "title": "Proposal",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-members5ih4",
+    "links": [
+      "/member/merna-terny/",
+      "/member/merna-medhat/"
+    ]
+  },
+  "member_cat/rd": {
+    "title": "R&D",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersmsge",
+    "links": [
+      "/member/amira-gohnim/",
+      "/member/rasha-ghazi/"
+    ]
+  },
+  "member_cat/resources": {
+    "title": "Resources",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-membersqb4r",
+    "links": [
+      "/member/geroge-mourkus/"
+    ]
+  },
+  "member_cat/sales": {
+    "title": "sales",
+    "parents": [
+      {
+        "href": "/member/",
+        "label": "Member"
+      }
+    ],
+    "type": "members",
+    "gridClass": "site-memberstief",
+    "links": [
+      "/member/tarinm-adel/",
+      "/member/sara-sadat/",
+      "/member/amr-abdelaziz/"
+    ]
+  },
+  "member/page/2": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersu3fv",
+    "total": 6,
+    "links": [
+      "/member/geroge-mourkus/",
+      "/member/amira-gohnim/",
+      "/member/abdallah-ramzy/",
+      "/member/merna-terny/",
+      "/member/nevine-mohamed/",
+      "/member/salma-adel/"
+    ]
+  },
+  "member/page/3": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-members3stz",
+    "total": 6,
+    "links": [
+      "/member/marwa-samy/",
+      "/member/aya-emad/",
+      "/member/tarinm-adel/",
+      "/member/rasha-ghazi/",
+      "/member/merna-medhat/",
+      "/member/mai-sami/"
+    ]
+  },
+  "member/page/4": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersixpq",
+    "total": 6,
+    "links": [
+      "/member/ahmed-rabie/",
+      "/member/hosam-fawzy/",
+      "/member/menna-nashaat/",
+      "/member/asmaa-refaat/",
+      "/member/sara-sadat/",
+      "/member/marwan-aboleila/"
+    ]
+  },
+  "member/page/5": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersly3z",
+    "total": 6,
+    "links": [
+      "/member/nermin-abdelnaser/",
+      "/member/heba-mohamed/",
+      "/member/youstena-youssef/",
+      "/member/amr-abdelaziz/",
+      "/member/maryam-elgaby/",
+      "/member/hend-hegazy/"
+    ]
+  },
+  "member/page/6": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-memberssv2s",
+    "total": 6,
+    "links": [
+      "/member/engy-barakat/",
+      "/member/abdullah-alduraywish/",
+      "/member/avainsh-iyer/",
+      "/member/mona-shaheen/",
+      "/member/mohamed-abdallah/",
+      "/member/hanan-nagi/"
+    ]
+  },
+  "author/adnin-hadeer": {
+    "title": "Author - adnin-hadeer",
+    "current": "adnin-hadeer",
+    "type": "posts",
+    "gridClass": "site-blog2sdv"
+  },
+  "author/aisel-hni": {
+    "title": "Author - Aisel hni",
+    "current": "Aisel hni",
+    "type": "posts",
+    "gridClass": "site-blog1hp0"
+  },
+  "author/aml-mohammed": {
+    "title": "Author - Aml Mohammed",
+    "current": "Aml Mohammed",
+    "type": "posts",
+    "gridClass": "site-blogdyct"
+  },
+  "author/heba-hni": {
+    "title": "Author - mohamed mabrouk",
+    "current": "mohamed mabrouk",
+    "type": "posts",
+    "gridClass": "site-blogphvn"
+  },
+  "author/imholdinguk": {
+    "title": "Author - imholdingUk",
+    "current": "imholdingUk",
+    "type": "posts",
+    "gridClass": "site-blog75py"
+  },
+  "author/mostafaali": {
+    "title": "Author - IM Company",
+    "current": "IM Company",
+    "type": "posts",
+    "gridClass": "site-blogpior"
+  },
+  "author/rana-metwally": {
+    "title": "Author - rana metwally",
+    "current": "rana metwally",
+    "type": "posts",
+    "gridClass": "site-blogryxp"
+  },
+  "author/tamer": {
+    "title": "Author - Tamer Eid",
+    "current": "Tamer Eid",
+    "type": "posts",
+    "gridClass": "site-blogndvk"
+  },
+  "category/blog": {
+    "title": "Blog",
+    "parents": [
+      {
+        "href": "/blog/",
+        "label": "Blog"
+      }
+    ],
+    "type": "posts",
+    "gridClass": "site-blogzdh6"
+  },
+  "category/home": {
+    "title": "Home",
+    "parents": [
+      {
+        "href": "/blog/",
+        "label": "Blog"
+      }
+    ],
+    "type": "posts",
+    "gridClass": "site-blogvuf3"
+  },
+  "category/news": {
+    "title": "News",
+    "parents": [
+      {
+        "href": "/blog/",
+        "label": "Blog"
+      }
+    ],
+    "type": "posts",
+    "gridClass": "site-bloge14a"
+  },
+  "category/news/hni-news": {
+    "title": "HNI News",
+    "parents": [
+      {
+        "href": "/blog/",
+        "label": "Blog"
+      },
+      {
+        "href": "/category/news/",
+        "label": "News"
+      }
+    ],
+    "type": "posts",
+    "gridClass": "site-blogt3ep"
+  },
+  "ar/member/page/2": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersdysa",
+    "total": 6,
+    "links": [
+      "/ar/member/geroge-mourkus/",
+      "/ar/member/amira-gohnim/",
+      "/ar/member/abdallah-ramzy/",
+      "/ar/member/merna-terny/",
+      "/ar/member/nevine-mohamed/",
+      "/ar/member/salma-adel/"
+    ]
+  },
+  "ar/member/page/3": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-members6eub",
+    "total": 6,
+    "links": [
+      "/ar/member/marwa-samy/",
+      "/ar/member/aya-emad/",
+      "/ar/member/tarinm-adel/",
+      "/ar/member/rasha-ghazi/",
+      "/ar/member/merna-medhat/",
+      "/ar/member/mai-sami/"
+    ]
+  },
+  "ar/member/page/4": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersy8xy",
+    "total": 6,
+    "links": [
+      "/ar/member/ahmed-rabie/",
+      "/ar/member/hosam-fawzy/",
+      "/ar/member/menna-nashaat/",
+      "/ar/member/asmaa-refaat/",
+      "/ar/member/sara-sadat/",
+      "/ar/member/marwan-aboleila/"
+    ]
+  },
+  "ar/member/page/5": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-memberskvk5",
+    "total": 6,
+    "links": [
+      "/ar/member/nermin-abdelnaser/",
+      "/ar/member/heba-mohamed/",
+      "/ar/member/youstena-youssef/",
+      "/ar/member/amr-abdelaziz/",
+      "/ar/member/maryam-elgaby/",
+      "/ar/member/hend-hegazy/"
+    ]
+  },
+  "ar/member/page/6": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-members2xbz",
+    "total": 6,
+    "links": [
+      "/ar/member/engy-barakat/",
+      "/ar/member/abdullah-alduraywish/",
+      "/ar/member/avainsh-iyer/",
+      "/ar/member/mona-shaheen/",
+      "/ar/member/mohamed-abdallah/",
+      "/ar/member/hanan-nagi/"
+    ]
+  },
+  "ar/member": {
+    "title": "Member",
+    "type": "members",
+    "gridClass": "site-membersv43y",
+    "total": 6,
+    "links": [
+      "/ar/member/shatha-alhashmi/",
+      "/ar/member/andrew-mayo/",
+      "/ar/member/mohamed-gamal/",
+      "/ar/member/ayman-rizk/",
+      "/ar/member/shahenda-elghndokly/",
+      "/ar/member/nadia-ali/"
+    ]
+  }
+}
